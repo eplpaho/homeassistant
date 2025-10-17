@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "minor_version": 8,
+  "key": "core.area_registry",
+  "data": {
+    "areas": [
+      {
+        "aliases": [],
+        "floor_id": null,
+        "humidity_entity_id": null,
+        "icon": null,
+        "id": "vardagsrum",
+        "labels": [],
+        "name": "Vardagsrum",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2025-10-14T12:28:51.467937+00:00",
+        "modified_at": "2025-10-14T12:28:51.467948+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": null,
+        "humidity_entity_id": null,
+        "icon": null,
+        "id": "kok",
+        "labels": [],
+        "name": "Kök",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2025-10-14T12:28:51.468424+00:00",
+        "modified_at": "2025-10-14T12:28:51.468431+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": null,
+        "humidity_entity_id": null,
+        "icon": null,
+        "id": "sovrum",
+        "labels": [],
+        "name": "Sovrum",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2025-10-14T12:28:51.468685+00:00",
+        "modified_at": "2025-10-14T12:28:51.468689+00:00"
+      }
+    ]
+  }
+}

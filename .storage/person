@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "minor_version": 1,
+  "key": "person",
+  "data": {
+    "items": [
+      {
+        "id": "patrik_hollstrom",
+        "name": "Patrik Hollström",
+        "user_id": "620012969b7147528d5ccddfca7a0726",
+        "device_trackers": []
+      },
+      {
+        "id": "pathol",
+        "name": "pathol",
+        "device_trackers": [
+          "device_tracker.palles_iphone_14"
+        ],
+        "user_id": "47c70e94428543dc9b12348baead1c73",
+        "picture": null
+      },
+      {
+        "id": "annhol",
+        "name": "annhol",
+        "device_trackers": [],
+        "user_id": "f1327453d87e476181f60ad4250bf746",
+        "picture": null
+      }
+    ]
+  }
+}

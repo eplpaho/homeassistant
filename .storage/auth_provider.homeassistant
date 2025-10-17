@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "auth_provider.homeassistant",
+  "data": {
+    "users": [
+      {
+        "username": "patrik.hollstrom@outlook.com",
+        "password": "JDJiJDEyJEdELy4xbHlBNE1vblUwVjZDcC45VU9ESHJnUEVFV1FBUU5zT29iMDJXZUNlOG45WHRNS1dx"
+      },
+      {
+        "username": "pathol",
+        "password": "JDJiJDEyJGtVNllNcUZISkNyektBSjZhMXBKLi5CWktORVJNY29ZRExOc3hxMzR1amxjN3piR1Q1UFd1"
+      },
+      {
+        "username": "annhol",
+        "password": "JDJiJDEyJGNlR2wxLlgxS1hpaEM2ZFRoQzFBQmV4WTNYWHl2WnlpaG9Bd01MZGEwSW5sdEhiN0RTNmd1"
+      }
+    ]
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "core.restore_state",
+  "data": [
+    {
+      "state": {"entity_id":"update.home_assistant_supervisor_update","state":"off","attributes":{"auto_update":true,"display_precision":0,"installed_version":"2025.10.0","in_progress":false,"latest_version":"2025.10.0","release_summary":null,"release_url":"https://github.com/home-assistant/supervisor/releases/tag/2025.10.0","skipped_version":null,"title":"Home Assistant Supervisor","update_percentage":null,"entity_picture":"https://brands.home-assistant.io/hassio/icon.png","friendly_name":"Home Assistant Supervisor Uppdatering","supported_features":1},"last_changed":"2025-10-17T06:44:55.743085+00:00","last_reported":"2025-10-17T06:44:55.743085+00:00","last_updated":"2025-10-17T06:44:55.743085+00:00","context":{"id":"01K7REM49ZWFJ8GKQZFD8FR194","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+    },
+    {
+      "state": {"entity_id":"update.home_assistant_core_update","state":"off","attributes":{"auto_update":false,"display_precision":0,"installed_version":"2025.10.2","in_progress":false,"latest_version":"2025.10.2","release_summary":null,"release_url":"https://www.home-assistant.io/latest-release-notes/","skipped_version":null,"title":"Home Assistant Core","update_percentage":null,"entity_picture":"https://brands.home-assistant.io/homeassistant/icon.png","friendly_name":"Home Assistant Core Uppdatering","supported_features":11},"last_changed":"2025-10-17T06:44:55.744653+00:00","last_reported":"2025-10-17T06:44:55.744653+00:00","last_updated":"2025-10-17T06:44:55.744653+00:00","context":{"id":"01K7REM4A0ZQX7XXXMZVTC67B9","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+    },
+    {
+      "state": {"entity_id":"update.advanced_ssh_web_terminal_uppdatering","state":"off","attributes":{"auto_update":false,"display_precision":0,"installed_version":"21.0.4","in_progress":false,"latest_version":"21.0.4","release_summary":null,"release_url":null,"skipped_version":null,"title":"Advanced SSH & Web Terminal","update_percentage":null,"entity_picture":"/api/hassio/addons/a0d7b954_ssh/icon","friendly_name":"Advanced SSH & Web Terminal Uppdatering","supported_features":25},"last_changed":"2025-10-17T06:44:55.745759+00:00","last_reported":"2025-10-17T06:44:55.745759+00:00","last_updated":"2025-10-17T06:44:55.745759+00:00","context":{"id":"01K7REM4A1NJ9Z212XMPNEEM53","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+    },
+    {
+      "state": {"entity_id":"update.home_assistant_operating_system_update","state":"off","attributes":{"auto_update":false,"display_precision":0,"installed_version":"16.2","in_progress":false,"latest_version":"16.2","release_summary":null,"release_url":"https://github.com/home-assistant/operating-system/releases/tag/16.2","skipped_version":null,"title":"Home Assistant Operating System","update_percentage":null,"entity_picture":"https://brands.home-assistant.io/homeassistant/icon.png","friendly_name":"Home Assistant Operating System Uppdatering","supported_features":11},"last_changed":"2025-10-17T06:44:55.746770+00:00","last_reported":"2025-10-17T06:44:55.746770+00:00","last_updated":"2025-10-17T06:44:55.746770+00:00","context":{"id":"01K7REM4A2JWXXMAZP88PAQNQA","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+    },
+    {
+      "state": {"entity_id":"conversation.home_assistant","state":"2025-10-17T05:46:57.466781+00:00","attributes":{"friendly_name":"Home Assistant","supported_features":1},"last_changed":"2025-10-17T06:46:14.150651+00:00","last_reported":"2025-10-17T06:46:14.150651+00:00","last_updated":"2025-10-17T06:46:14.150651+00:00","context":{"id":"01K7REPGW6NPVAZECH0JJ1S2NE","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+    },
+    {
+      "state": {"entity_id":"event.backup_automatic_backup","state":"unknown","attributes":{"event_types":["completed","failed","in_progress"],"event_type":null,"friendly_name":"Backup Automatisk säkerhetskopiering"},"last_changed":"2025-10-17T06:46:14.462426+00:00","last_reported":"2025-10-17T06:46:14.462426+00:00","last_updated":"2025-10-17T06:46:14.462426+00:00","context":{"id":"01K7REPH5YW14B7APJRR9KMZ74","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "last_event_type": null,
+        "last_event_attributes": null
+      },
+      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+    },
+    {
+      "state": {"entity_id":"person.patrik_hollstrom","state":"unknown","attributes":{"editable":true,"id":"patrik_hollstrom","device_trackers":[],"user_id":"620012969b7147528d5ccddfca7a0726","friendly_name":"Patrik Hollström"},"last_changed":"2025-10-17T06:46:22.415638+00:00","last_reported":"2025-10-17T06:46:40.393779+00:00","last_updated":"2025-10-17T06:46:40.393779+00:00","context":{"id":"01K7REQAG9Q662TTVCXPSKR1ZK","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+    },
+    {
+      "state": {"entity_id":"person.pathol","state":"not_home","attributes":{"editable":true,"id":"pathol","device_trackers":["device_tracker.palles_iphone_14"],"latitude":64.74049798657661,"longitude":20.910848136167772,"gps_accuracy":10,"source":"device_tracker.palles_iphone_14","user_id":"47c70e94428543dc9b12348baead1c73","friendly_name":"pathol"},"last_changed":"2025-10-17T06:46:22.418141+00:00","last_reported":"2025-10-17T07:37:12.405071+00:00","last_updated":"2025-10-17T07:37:12.405071+00:00","context":{"id":"01K7RHKVEN6NYYWZN20PMG20CM","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+    },
+    {
+      "state": {"entity_id":"person.annhol","state":"unknown","attributes":{"editable":true,"id":"annhol","device_trackers":[],"user_id":"f1327453d87e476181f60ad4250bf746","friendly_name":"annhol"},"last_changed":"2025-10-17T06:46:22.419156+00:00","last_reported":"2025-10-17T06:46:40.396326+00:00","last_updated":"2025-10-17T06:46:40.396326+00:00","context":{"id":"01K7REQAGC9H000XK3W261V6Y7","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+    },
+    {
+      "state": {"entity_id":"device_tracker.palles_iphone_14","state":"not_home","attributes":{"source_type":"gps","battery_level":85,"latitude":64.74049798657661,"longitude":20.910848136167772,"gps_accuracy":10,"altitude":36.817757902441215,"vertical_accuracy":30,"friendly_name":"Palles-iphone-14"},"last_changed":"2025-10-17T07:37:12.404047+00:00","last_reported":"2025-10-17T07:37:12.404047+00:00","last_updated":"2025-10-17T07:37:12.404047+00:00","context":{"id":"01K7RHKVEMRMFQ800X2PNZY239","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.palles_iphone_14_activity","state":"Unknown","attributes":{"Confidence":"High","Types":["Unknown"],"icon":"mdi:help-circle","friendly_name":"Palles-iphone-14 Activity"},"last_changed":"2025-10-17T07:24:19.229366+00:00","last_reported":"2025-10-17T07:24:19.310896+00:00","last_updated":"2025-10-17T07:24:19.229366+00:00","context":{"id":"01K7RGW8CXGPN36WC1YAK2PTA4","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "Unknown",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.palles_iphone_14_floors_ascended","state":"3","attributes":{"unit_of_measurement":"floors","icon":"mdi:stairs-up","friendly_name":"Palles-iphone-14 Floors Ascended"},"last_changed":"2025-10-17T07:37:12.495705+00:00","last_reported":"2025-10-17T07:37:12.495705+00:00","last_updated":"2025-10-17T07:37:12.495705+00:00","context":{"id":"01K7RHKVHFPYZ1P0TH7P1ZM4CD","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": 3,
+        "native_unit_of_measurement": "floors"
+      },
+      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.palles_iphone_14_steps","state":"1616","attributes":{"unit_of_measurement":"steps","icon":"mdi:walk","friendly_name":"Palles-iphone-14 Steps"},"last_changed":"2025-10-17T07:37:12.496656+00:00","last_reported":"2025-10-17T07:37:12.496656+00:00","last_updated":"2025-10-17T07:37:12.496656+00:00","context":{"id":"01K7RHKVHGX5BKP14XX7A1J0R8","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": 1616,
+        "native_unit_of_measurement": "steps"
+      },
+      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.palles_iphone_14_floors_descended","state":"2","attributes":{"unit_of_measurement":"floors","icon":"mdi:stairs-down","friendly_name":"Palles-iphone-14 Floors Descended"},"last_changed":"2025-10-17T07:22:22.948717+00:00","last_reported":"2025-10-17T07:24:19.311829+00:00","last_updated":"2025-10-17T07:22:22.948717+00:00","context":{"id":"01K7RGRPV4ESHRSSXPGPAMWXH2","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": 2,
+        "native_unit_of_measurement": "floors"
+      },
+      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.palles_iphone_14_battery_level","state":"85","attributes":{"unit_of_measurement":"%","device_class":"battery","icon":"mdi:battery-80","friendly_name":"Palles-iphone-14 Battery Level"},"last_changed":"2025-10-17T07:22:22.950159+00:00","last_reported":"2025-10-17T07:24:19.312709+00:00","last_updated":"2025-10-17T07:22:22.950159+00:00","context":{"id":"01K7RGRPV61M2CPZWF8NJ0YD57","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": 85,
+        "native_unit_of_measurement": "%"
+      },
+      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.palles_iphone_14_battery_state","state":"Not Charging","attributes":{"Low Power Mode":false,"icon":"mdi:battery-80","friendly_name":"Palles-iphone-14 Battery State"},"last_changed":"2025-10-17T06:46:39.892369+00:00","last_reported":"2025-10-17T07:24:19.312984+00:00","last_updated":"2025-10-17T07:22:22.950687+00:00","context":{"id":"01K7RGRPV6Z0QMF1J5BVSQV19G","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "Not Charging",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.palles_iphone_14_storage","state":"11.88","attributes":{"Available":"7,24 GB","Available (Important)":"25,34 GB","Available (Opportunistic)":"7,59 GB","Total":"63,87 GB","unit_of_measurement":"% available","icon":"mdi:database","friendly_name":"Palles-iphone-14 Storage"},"last_changed":"2025-10-17T07:37:12.498452+00:00","last_reported":"2025-10-17T07:37:12.498452+00:00","last_updated":"2025-10-17T07:37:12.498452+00:00","context":{"id":"01K7RHKVHJ2QX1CVQ6KE4MTKZB","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "11.88",
+        "native_unit_of_measurement": "% available"
+      },
+      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.palles_iphone_14_ssid","state":"hollstrom_private","attributes":{"icon":"mdi:wifi","friendly_name":"Palles-iphone-14 SSID"},"last_changed":"2025-10-17T07:24:19.313680+00:00","last_reported":"2025-10-17T07:24:19.313680+00:00","last_updated":"2025-10-17T07:24:19.313680+00:00","context":{"id":"01K7RGW8FH3K2WGCHZB70E7Y74","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "hollstrom_private",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.palles_iphone_14_bssid","state":"7c:10:c9:cd:f6:3c","attributes":{"icon":"mdi:wifi-star","friendly_name":"Palles-iphone-14 BSSID"},"last_changed":"2025-10-17T07:24:19.314134+00:00","last_reported":"2025-10-17T07:24:19.314134+00:00","last_updated":"2025-10-17T07:24:19.314134+00:00","context":{"id":"01K7RGW8FJZC1M7P6GFTHW671A","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "7c:10:c9:cd:f6:3c",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.palles_iphone_14_connection_type","state":"Wi-Fi","attributes":{"icon":"mdi:wifi","friendly_name":"Palles-iphone-14 Connection Type"},"last_changed":"2025-10-17T07:24:19.241927+00:00","last_reported":"2025-10-17T07:24:19.314586+00:00","last_updated":"2025-10-17T07:24:19.241927+00:00","context":{"id":"01K7RGW8D9DZ7EJCPJ2EYA3HAZ","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "Wi-Fi",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.palles_iphone_14_sim_2","state":"--","attributes":{"Allows VoIP":true,"Carrier ID":"0000000100000002","Carrier Name":"--","ISO Country Code":"--","Mobile Country Code":"65535","Mobile Network Code":"65535","icon":"mdi:sim","friendly_name":"Palles-iphone-14 SIM 2"},"last_changed":"2025-10-17T06:46:39.896717+00:00","last_reported":"2025-10-17T06:46:39.896717+00:00","last_updated":"2025-10-17T06:46:39.896717+00:00","context":{"id":"01K7REQA0RPE00ZSCZDDSFQRK0","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "--",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.palles_iphone_14_sim_1","state":"--","attributes":{"Allows VoIP":true,"Carrier ID":"0000000100000001","Carrier Name":"--","Current Radio Technology":"5G Non-Standalone","ISO Country Code":"--","Mobile Country Code":"65535","Mobile Network Code":"65535","icon":"mdi:sim","friendly_name":"Palles-iphone-14 SIM 1"},"last_changed":"2025-10-17T06:46:39.897927+00:00","last_reported":"2025-10-17T06:46:39.897927+00:00","last_updated":"2025-10-17T06:46:39.897927+00:00","context":{"id":"01K7REQA0SPVGSAGC92B6DKCKJ","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "--",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.palles_iphone_14_geocoded_location","state":"Balettgatan 28\n931 65 Skellefteå\nSverige","attributes":{"Administrative Area":"Västerbottens län","Areas Of Interest":"N/A","Country":"Sverige","Inland Water":"N/A","ISO Country Code":"SE","Locality":"Skellefteå","Location":[64.74049798657661,20.910848136167772],"Name":"Balettgatan 28","Ocean":"N/A","Postal Code":"931 65","Sub Administrative Area":"Skellefteå","Sub Locality":"Skellefteå Landsdistrikt","Sub Thoroughfare":"28","Thoroughfare":"Balettgatan","Time Zone":"Europe/Stockholm","Zones":[],"icon":"mdi:map","friendly_name":"Palles-iphone-14 Geocoded Location"},"last_changed":"2025-10-17T06:46:39.898762+00:00","last_reported":"2025-10-17T07:37:12.500852+00:00","last_updated":"2025-10-17T07:37:12.500852+00:00","context":{"id":"01K7RHKVHM2ZWQRYP5JD3FPCTD","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "Balettgatan 28\n931 65 Skellefteå\nSverige",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.palles_iphone_14_last_update_trigger","state":"Background Fetch","attributes":{"icon":"mdi:cellphone-wireless","friendly_name":"Palles-iphone-14 Last Update Trigger"},"last_changed":"2025-10-17T07:37:12.509032+00:00","last_reported":"2025-10-17T07:37:12.509032+00:00","last_updated":"2025-10-17T07:37:12.509032+00:00","context":{"id":"01K7RHKVHXHVJP1Q9NKEESTKWQ","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "Background Fetch",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.palles_iphone_14_app_version","state":"2025.10.0","attributes":{"icon":"mdi:cellphone","friendly_name":"Palles-iphone-14 App Version"},"last_changed":"2025-10-17T06:46:39.901148+00:00","last_reported":"2025-10-17T06:46:39.901148+00:00","last_updated":"2025-10-17T06:46:39.901148+00:00","context":{"id":"01K7REQA0XVRBDCE8JPEJB331F","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "2025.10.0",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.palles_iphone_14_location_permission","state":"Authorized Always","attributes":{"icon":"mdi:map","friendly_name":"Palles-iphone-14 Location permission"},"last_changed":"2025-10-17T06:46:39.903937+00:00","last_reported":"2025-10-17T06:46:39.903937+00:00","last_updated":"2025-10-17T06:46:39.903937+00:00","context":{"id":"01K7REQA0ZVP70CQVFP2FXT3M1","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "Authorized Always",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.palles_iphone_14_audio_output","state":"Built-in Speaker","attributes":{"icon":"mdi:volume-high","friendly_name":"Palles-iphone-14 Audio Output"},"last_changed":"2025-10-17T07:22:52.264684+00:00","last_reported":"2025-10-17T07:24:19.316901+00:00","last_updated":"2025-10-17T07:22:52.264684+00:00","context":{"id":"01K7RGSKF8AVQNQ62CSRQDTS79","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "Built-in Speaker",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.palles_iphone_14_average_active_pace","state":"2","attributes":{"unit_of_measurement":"m/s","icon":"mdi:speedometer","friendly_name":"Palles-iphone-14 Average Active Pace"},"last_changed":"2025-10-17T07:37:12.497034+00:00","last_reported":"2025-10-17T07:37:12.497034+00:00","last_updated":"2025-10-17T07:37:12.497034+00:00","context":{"id":"01K7RHKVHHNY8Y9CEAMCCQD9WM","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": 2,
+        "native_unit_of_measurement": "m/s"
+      },
+      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.palles_iphone_14_distance","state":"1030","attributes":{"unit_of_measurement":"m","icon":"mdi:hiking","friendly_name":"Palles-iphone-14 Distance"},"last_changed":"2025-10-17T07:37:12.495047+00:00","last_reported":"2025-10-17T07:37:12.495047+00:00","last_updated":"2025-10-17T07:37:12.495047+00:00","context":{"id":"01K7RHKVHFJBN5E9M561STXY3E","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": 1030,
+        "native_unit_of_measurement": "m"
+      },
+      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+    },
+    {
+      "state": {"entity_id":"tts.google_translate_en_com","state":"unknown","attributes":{"friendly_name":"Google Translate en com"},"last_changed":"2025-10-17T06:46:40.134270+00:00","last_reported":"2025-10-17T06:46:40.134270+00:00","last_updated":"2025-10-17T06:46:40.134270+00:00","context":{"id":"01K7REQA86DEM3EN21XD66RZA2","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+    },
+    {
+      "state": {"entity_id":"input_boolean.sdgf","state":"off","attributes":{"editable":true,"icon":"mdi:account","friendly_name":"sdgf"},"last_changed":"2025-10-15T18:07:47.294166+00:00","last_reported":"2025-10-15T18:08:22.354603+00:00","last_updated":"2025-10-15T18:07:47.294166+00:00","context":{"id":"01K7MGX1JXKTQK9XSDZKEMPPGY","parent_id":null,"user_id":"620012969b7147528d5ccddfca7a0726"}},
+      "extra_data": null,
+      "last_seen": "2025-10-16T05:16:44.644628+00:00"
+    }
+  ]
+}

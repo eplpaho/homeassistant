@@ -1,0 +1,3 @@
+2025-10-17 08:46:32.843 WARNING (MainThread) [homeassistant.setup] Setup of stream is taking over 10 seconds.
+2025-10-17 10:32:15.146 ERROR (MainThread) [homeassistant.components.hassio.handler] Timeout on /ingress/validate_session request
+2025-10-17 10:32:19.403 ERROR (MainThread) [homeassistant.components.hassio] Failed to to call /ingress/validate_session - 
