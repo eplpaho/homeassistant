@@ -12,6 +12,15 @@
         "show_in_sidebar": true,
         "require_admin": false,
         "mode": "storage"
+      },
+      {
+        "id": "dashboard_balettgatan28",
+        "show_in_sidebar": true,
+        "icon": "mdi:home",
+        "title": "Balettgatan28",
+        "require_admin": false,
+        "mode": "storage",
+        "url_path": "dashboard-balettgatan28"
       }
     ]
   }

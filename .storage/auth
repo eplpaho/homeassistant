@@ -58,6 +58,17 @@
         "name": "annhol",
         "system_generated": false,
         "local_only": false
+      },
+      {
+        "id": "e70220dce3cf439d85c6cbc16458f602",
+        "group_ids": [
+          "system-users"
+        ],
+        "is_owner": false,
+        "is_active": true,
+        "name": "mqott",
+        "system_generated": false,
+        "local_only": true
       }
     ],
     "groups": [
@@ -101,6 +112,15 @@
         "data": {
           "username": "annhol"
         }
+      },
+      {
+        "id": "2575db57d36f4cc7a19b07b793b9b909",
+        "user_id": "e70220dce3cf439d85c6cbc16458f602",
+        "auth_provider_type": "homeassistant",
+        "auth_provider_id": null,
+        "data": {
+          "username": "mqott"
+        }
       }
     ],
     "refresh_tokens": [
@@ -132,7 +152,7 @@
         "access_token_expiration": 1800.0,
         "token": "445eed538995412544fe50590b16d0507974adfe2a681f3d7d719a9cba3234c7bf8d76d5ccaf1cedf319908532c0b2d908aa76ef59a8937e4d65b9531a0926b1",
         "jwt_key": "d6455c22c3d1b7d4c47dda54a260d04f0d142381b3da102319739fdecdc63700bb57436985e75f5ecdfcbbb1e8663a0b8f01df6fd9fef8836ada485fecaa1305",
-        "last_used_at": "2025-10-17T08:16:46.138081+00:00",
+        "last_used_at": "2025-10-24T05:15:39.957544+00:00",
         "last_used_ip": "172.30.32.2",
         "expire_at": null,
         "credential_id": null,
@@ -149,9 +169,9 @@
         "access_token_expiration": 1800.0,
         "token": "046650e0fe2015b1db8a0be12a5cb02ca76b403adc5d05534c14acf6faab7fbe40e172a1b527e533ac1377053cb858cf679381f10a9dabc1f0d7537038807605",
         "jwt_key": "d6c8377e4ab2bcddf93f77fb5b6cc2e29fa69f63597632bd35d70173fed858df3c691b22e34603255a610e3a9ae3123c9c0cf74bb65b14fc76ce7cecd378db39",
-        "last_used_at": "2025-10-17T08:31:43.976012+00:00",
+        "last_used_at": "2025-10-24T05:14:34.642115+00:00",
         "last_used_ip": "192.168.50.9",
-        "expire_at": 1768465903.976012,
+        "expire_at": 1769058874.642115,
         "credential_id": "5871fb5139c74249968e099fe15ee3c3",
         "version": "2025.10.2"
       },
@@ -166,11 +186,28 @@
         "access_token_expiration": 1800.0,
         "token": "6ce7852c244fdd5c1f50e60b38ac10e02385f5746a0f5a1aba20ff8e91c311ce0738700e28326dd8d290e47cc000d1890e8f3bb52fc4d691cd1ad56030229713",
         "jwt_key": "2c53ee59d4b9ad0d5f582eed84493c3bff952de87360b44f476163a5dfd0b3d7b280389810d805251a227bb2c414928aa973e95424bda3ddc48f594e0d2d10a5",
-        "last_used_at": "2025-10-17T07:22:23.127064+00:00",
-        "last_used_ip": "192.168.50.148",
-        "expire_at": 1768461743.127064,
+        "last_used_at": "2025-10-24T04:44:49.050260+00:00",
+        "last_used_ip": "10.8.0.6",
+        "expire_at": 1769057089.05026,
         "credential_id": "1dc52ef2dc464bc48f2274bdfcc9bbf6",
         "version": "2025.10.2"
+      },
+      {
+        "id": "8ac4eb0afd8c4529853fe3a61207c509",
+        "user_id": "f1327453d87e476181f60ad4250bf746",
+        "client_id": "https://home-assistant.io/iOS",
+        "client_name": null,
+        "client_icon": null,
+        "token_type": "normal",
+        "created_at": "2025-10-24T04:57:15.396808+00:00",
+        "access_token_expiration": 1800.0,
+        "token": "9480bf966e53a715f363f1495ace1eb64ee05e3ba0f404bc235c71e6c7bad02b3ed0e4d978e0ce59cfe7decc5eda4440a6587c06ed9ea1c0be86140dd9377182",
+        "jwt_key": "bd4ef35e612d7616b873fe4171f11f8e91c188cd7eba8315672c5ed9ebef0c99134a4df7ffab713fa1676862c3c94975e08b0b29b49283602307478ca2b04e53",
+        "last_used_at": "2025-10-24T04:57:15.397353+00:00",
+        "last_used_ip": "192.168.50.199",
+        "expire_at": 1769057835.397353,
+        "credential_id": "4b0d395fcbd146f7a07e74e067665204",
+        "version": "2025.10.3"
       }
     ]
   }

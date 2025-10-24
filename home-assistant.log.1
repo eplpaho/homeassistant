@@ -1,0 +1,1252 @@
+2025-10-20 13:09:27.427 WARNING (MainThread) [homeassistant.helpers.translation] Failed to load integration for translation: Integration 'MQTT' not found.
+2025-10-20 13:12:59.686 WARNING (MainThread) [zigpy_znp.zigbee.application] Your network is using the insecure Zigbee2MQTT network key!
+2025-10-20 13:15:05.934 INFO (MainThread) [zigpy_znp.zigbee.application] Permitting joins for 254 seconds
+2025-10-20 13:15:05.938 DEBUG (MainThread) [zigpy_znp.api] Sending request: ZDO.MgmtPermitJoinReq.Req(AddrMode=<AddrMode.NWK: 2>, Dst=0x0000, Duration=254, TCSignificance=1)
+2025-10-20 13:15:05.952 DEBUG (MainThread) [zigpy_znp.api] Received command: ZDO.MgmtPermitJoinReq.Rsp(Status=<Status.SUCCESS: 0>)
+2025-10-20 13:15:05.956 DEBUG (MainThread) [zigpy_znp.api] Received command: ZDO.MgmtPermitJoinRsp.Callback(Src=0x0000, Status=<Status.SUCCESS: 0>)
+2025-10-20 13:15:05.960 DEBUG (MainThread) [zigpy_znp.api] Received command: ZDO.MsgCbIncoming.Callback(Src=0x0000, IsBroadcast=<Bool.false: 0>, ClusterId=32822, SecurityUse=0, TSN=3, MacDst=0x0000, Data=b'\x00')
+2025-10-20 13:15:05.964 DEBUG (MainThread) [zigpy.application] Received a packet: ZigbeePacket(timestamp=datetime.datetime(2025, 10, 20, 11, 15, 5, 964060, tzinfo=datetime.timezone.utc), priority=None, src=AddrModeAddress(addr_mode=<AddrMode.NWK: 2>, address=0x0000), src_ep=0, dst=AddrModeAddress(addr_mode=<AddrMode.NWK: 2>, address=0x0000), dst_ep=0, source_route=None, extended_timeout=False, tsn=3, profile_id=0, cluster_id=32822, data=Serialized[b'\x03\x00'], tx_options=<TransmitOptions.NONE: 0>, radius=0, non_member_radius=0, lqi=None, rssi=None)
+2025-10-20 13:15:05.975 DEBUG (MainThread) [zigpy.zdo] [0x0000:zdo] ZDO request ZDOCmd.Mgmt_Permit_Joining_rsp: [<Status.SUCCESS: 0>]
+2025-10-20 13:15:05.975 DEBUG (MainThread) [zigpy.zdo] [0x0000:zdo] No handler for ZDO request:ZDOCmd.Mgmt_Permit_Joining_rsp([<Status.SUCCESS: 0>])
+2025-10-20 13:15:07.786 DEBUG (MainThread) [zha.decorators] [<Task pending name='device-availability-checker_DeviceAvailabilityChecker' coro=<periodic.<locals>.scheduler.<locals>.wrapper() running at /usr/local/lib/python3.13/site-packages/zha/decorators.py:78> cb=[set.remove()]>] executing periodic task [zha.application.helpers::DeviceAvailabilityChecker.check_device_availability]
+2025-10-20 13:15:07.787 DEBUG (MainThread) [zha.application.helpers] Device availability checker interval starting
+2025-10-20 13:15:07.787 DEBUG (MainThread) [zha.application.helpers] Checking device availability
+2025-10-20 13:15:07.788 DEBUG (MainThread) [zha.application.helpers] Device availability checker interval finished
+2025-10-20 13:15:10.787 DEBUG (MainThread) [zha.decorators] [<Task pending name='global-updater_GlobalUpdater' coro=<periodic.<locals>.scheduler.<locals>.wrapper() running at /usr/local/lib/python3.13/site-packages/zha/decorators.py:78> cb=[set.remove()]>] executing periodic task [zha.application.helpers::GlobalUpdater.update_listeners]
+2025-10-20 13:15:10.787 DEBUG (MainThread) [zha.application.helpers] Global updater interval starting
+2025-10-20 13:15:10.788 DEBUG (MainThread) [zha.application.helpers] Global updater interval finished
+2025-10-20 13:15:18.373 DEBUG (MainThread) [zigpy.application] Feeding watchdog
+2025-10-20 13:15:18.374 DEBUG (MainThread) [zigpy_znp.api] Sending request: SYS.Ping.Req()
+2025-10-20 13:15:18.390 DEBUG (MainThread) [zigpy_znp.api] Received command: SYS.Ping.Rsp(Capabilities=<MTCapabilities.SYS|AF|ZDO|UTIL|GP|APP_CNF: 1625>)
+2025-10-20 13:15:48.390 DEBUG (MainThread) [zigpy_znp.api] Received command: SYS.Ping.Rsp(Capabilities=<MTCapabilities.SYS|AF|ZDO|UTIL|GP|APP_CNF: 1625>)
+2025-10-20 13:15:48.391 DEBUG (MainThread) [zigpy_znp.api] Command was not handled
+2025-10-20 13:15:48.395 DEBUG (MainThread) [zigpy.application] Feeding watchdog
+2025-10-20 13:15:48.395 DEBUG (MainThread) [zigpy_znp.api] Sending request: SYS.Ping.Req()
+2025-10-20 13:15:48.406 DEBUG (MainThread) [zigpy_znp.api] Received command: SYS.Ping.Rsp(Capabilities=<MTCapabilities.SYS|AF|ZDO|UTIL|GP|APP_CNF: 1625>)
+2025-10-20 13:15:49.790 DEBUG (MainThread) [zha.decorators] [<Task pending name='device-availability-checker_DeviceAvailabilityChecker' coro=<periodic.<locals>.scheduler.<locals>.wrapper() running at /usr/local/lib/python3.13/site-packages/zha/decorators.py:78> cb=[set.remove()]>] executing periodic task [zha.application.helpers::DeviceAvailabilityChecker.check_device_availability]
+2025-10-20 13:15:49.790 DEBUG (MainThread) [zha.application.helpers] Device availability checker interval starting
+2025-10-20 13:15:49.791 DEBUG (MainThread) [zha.application.helpers] Checking device availability
+2025-10-20 13:15:49.791 DEBUG (MainThread) [zha.application.helpers] Device availability checker interval finished
+2025-10-20 13:15:55.790 DEBUG (MainThread) [zha.decorators] [<Task pending name='global-updater_GlobalUpdater' coro=<periodic.<locals>.scheduler.<locals>.wrapper() running at /usr/local/lib/python3.13/site-packages/zha/decorators.py:78> cb=[set.remove()]>] executing periodic task [zha.application.helpers::GlobalUpdater.update_listeners]
+2025-10-20 13:15:55.790 DEBUG (MainThread) [zha.application.helpers] Global updater interval starting
+2025-10-20 13:15:55.791 DEBUG (MainThread) [zha.application.helpers] Global updater interval finished
+2025-10-20 13:16:18.408 DEBUG (MainThread) [zigpy_znp.api] Received command: SYS.Ping.Rsp(Capabilities=<MTCapabilities.SYS|AF|ZDO|UTIL|GP|APP_CNF: 1625>)
+2025-10-20 13:16:18.408 DEBUG (MainThread) [zigpy_znp.api] Command was not handled
+2025-10-20 13:16:18.409 DEBUG (MainThread) [zigpy.application] Feeding watchdog
+2025-10-20 13:16:18.409 DEBUG (MainThread) [zigpy_znp.api] Sending request: SYS.Ping.Req()
+2025-10-20 13:16:18.418 DEBUG (MainThread) [zigpy_znp.api] Received command: SYS.Ping.Rsp(Capabilities=<MTCapabilities.SYS|AF|ZDO|UTIL|GP|APP_CNF: 1625>)
+2025-10-20 13:16:31.792 DEBUG (MainThread) [zha.decorators] [<Task pending name='device-availability-checker_DeviceAvailabilityChecker' coro=<periodic.<locals>.scheduler.<locals>.wrapper() running at /usr/local/lib/python3.13/site-packages/zha/decorators.py:78> cb=[set.remove()]>] executing periodic task [zha.application.helpers::DeviceAvailabilityChecker.check_device_availability]
+2025-10-20 13:16:31.793 DEBUG (MainThread) [zha.application.helpers] Device availability checker interval starting
+2025-10-20 13:16:31.793 DEBUG (MainThread) [zha.application.helpers] Checking device availability
+2025-10-20 13:16:31.793 DEBUG (MainThread) [zha.application.helpers] Device availability checker interval finished
+2025-10-20 13:16:40.793 DEBUG (MainThread) [zha.decorators] [<Task pending name='global-updater_GlobalUpdater' coro=<periodic.<locals>.scheduler.<locals>.wrapper() running at /usr/local/lib/python3.13/site-packages/zha/decorators.py:78> cb=[set.remove()]>] executing periodic task [zha.application.helpers::GlobalUpdater.update_listeners]
+2025-10-20 13:16:40.793 DEBUG (MainThread) [zha.application.helpers] Global updater interval starting
+2025-10-20 13:16:40.794 DEBUG (MainThread) [zha.application.helpers] Global updater interval finished
+2025-10-20 13:16:48.421 DEBUG (MainThread) [zigpy.application] Feeding watchdog
+2025-10-20 13:16:48.421 DEBUG (MainThread) [zigpy_znp.api] Sending request: SYS.Ping.Req()
+2025-10-20 13:16:48.425 DEBUG (MainThread) [zigpy_znp.api] Received command: SYS.Ping.Rsp(Capabilities=<MTCapabilities.SYS|AF|ZDO|UTIL|GP|APP_CNF: 1625>)
+2025-10-20 13:16:48.437 DEBUG (MainThread) [zigpy_znp.api] Received command: SYS.Ping.Rsp(Capabilities=<MTCapabilities.SYS|AF|ZDO|UTIL|GP|APP_CNF: 1625>)
+2025-10-20 13:16:48.437 DEBUG (MainThread) [zigpy_znp.api] Command was not handled
+2025-10-20 13:17:13.795 DEBUG (MainThread) [zha.decorators] [<Task pending name='device-availability-checker_DeviceAvailabilityChecker' coro=<periodic.<locals>.scheduler.<locals>.wrapper() running at /usr/local/lib/python3.13/site-packages/zha/decorators.py:78> cb=[set.remove()]>] executing periodic task [zha.application.helpers::DeviceAvailabilityChecker.check_device_availability]
+2025-10-20 13:17:13.795 DEBUG (MainThread) [zha.application.helpers] Device availability checker interval starting
+2025-10-20 13:17:13.796 DEBUG (MainThread) [zha.application.helpers] Checking device availability
+2025-10-20 13:17:13.796 DEBUG (MainThread) [zha.application.helpers] Device availability checker interval finished
+2025-10-20 13:17:18.428 DEBUG (MainThread) [zigpy.application] Feeding watchdog
+2025-10-20 13:17:18.429 DEBUG (MainThread) [zigpy_znp.api] Sending request: SYS.Ping.Req()
+2025-10-20 13:17:18.441 DEBUG (MainThread) [zigpy_znp.api] Received command: SYS.Ping.Rsp(Capabilities=<MTCapabilities.SYS|AF|ZDO|UTIL|GP|APP_CNF: 1625>)
+2025-10-20 13:17:25.795 DEBUG (MainThread) [zha.decorators] [<Task pending name='global-updater_GlobalUpdater' coro=<periodic.<locals>.scheduler.<locals>.wrapper() running at /usr/local/lib/python3.13/site-packages/zha/decorators.py:78> cb=[set.remove()]>] executing periodic task [zha.application.helpers::GlobalUpdater.update_listeners]
+2025-10-20 13:17:25.796 DEBUG (MainThread) [zha.application.helpers] Global updater interval starting
+2025-10-20 13:17:25.796 DEBUG (MainThread) [zha.application.helpers] Global updater interval finished
+2025-10-20 13:17:48.443 DEBUG (MainThread) [zigpy_znp.api] Received command: SYS.Ping.Rsp(Capabilities=<MTCapabilities.SYS|AF|ZDO|UTIL|GP|APP_CNF: 1625>)
+2025-10-20 13:17:48.443 DEBUG (MainThread) [zigpy_znp.api] Command was not handled
+2025-10-20 13:17:48.444 DEBUG (MainThread) [zigpy.application] Feeding watchdog
+2025-10-20 13:17:48.444 DEBUG (MainThread) [zigpy_znp.api] Sending request: SYS.Ping.Req()
+2025-10-20 13:17:48.458 DEBUG (MainThread) [zigpy_znp.api] Received command: SYS.Ping.Rsp(Capabilities=<MTCapabilities.SYS|AF|ZDO|UTIL|GP|APP_CNF: 1625>)
+2025-10-20 13:17:55.798 DEBUG (MainThread) [zha.decorators] [<Task pending name='device-availability-checker_DeviceAvailabilityChecker' coro=<periodic.<locals>.scheduler.<locals>.wrapper() running at /usr/local/lib/python3.13/site-packages/zha/decorators.py:78> cb=[set.remove()]>] executing periodic task [zha.application.helpers::DeviceAvailabilityChecker.check_device_availability]
+2025-10-20 13:17:55.798 DEBUG (MainThread) [zha.application.helpers] Device availability checker interval starting
+2025-10-20 13:17:55.799 DEBUG (MainThread) [zha.application.helpers] Checking device availability
+2025-10-20 13:17:55.799 DEBUG (MainThread) [zha.application.helpers] Device availability checker interval finished
+2025-10-20 13:18:10.798 DEBUG (MainThread) [zha.decorators] [<Task pending name='global-updater_GlobalUpdater' coro=<periodic.<locals>.scheduler.<locals>.wrapper() running at /usr/local/lib/python3.13/site-packages/zha/decorators.py:78> cb=[set.remove()]>] executing periodic task [zha.application.helpers::GlobalUpdater.update_listeners]
+2025-10-20 13:18:10.798 DEBUG (MainThread) [zha.application.helpers] Global updater interval starting
+2025-10-20 13:18:10.798 DEBUG (MainThread) [zha.application.helpers] Global updater interval finished
+2025-10-20 13:18:18.461 DEBUG (MainThread) [zigpy.application] Feeding watchdog
+2025-10-20 13:18:18.462 DEBUG (MainThread) [zigpy_znp.api] Sending request: SYS.Ping.Req()
+2025-10-20 13:18:18.464 DEBUG (MainThread) [zigpy.serial] Connection lost: ConnectionResetError(104, 'Connection reset by peer')
+2025-10-20 13:18:18.468 DEBUG (MainThread) [zigpy_znp.api] We were disconnected from socket://192.168.50.130:6638: [Errno 104] Connection reset by peer
+2025-10-20 13:18:18.468 DEBUG (MainThread) [zigpy.application] Connection to the radio has been lost: ConnectionResetError(104, 'Connection reset by peer')
+2025-10-20 13:18:18.468 DEBUG (MainThread) [zha.application.gateway] Connection to the radio was lost: ConnectionResetError(104, 'Connection reset by peer')
+2025-10-20 13:18:18.469 DEBUG (MainThread) [zha] Emitting event connection_lost with data ConnectionLostEvent(event_type='zha_gateway_message', event='connection_lost', exception=ConnectionResetError(104, 'Connection reset by peer')) (1 listeners)
+2025-10-20 13:18:18.469 DEBUG (MainThread) [zha] (ZHAGatewayProxy) handling event protocol for event: ConnectionLostEvent(event_type='zha_gateway_message', event='connection_lost', exception=ConnectionResetError(104, 'Connection reset by peer'))
+2025-10-20 13:18:18.469 DEBUG (MainThread) [homeassistant.components.zha.helpers] Connection to the radio was lost: ConnectionLostEvent(event_type='zha_gateway_message', event='connection_lost', exception=ConnectionResetError(104, 'Connection reset by peer'))
+2025-10-20 13:18:18.474 DEBUG (MainThread) [zha.application.helpers] stopping global updater
+2025-10-20 13:18:18.474 DEBUG (MainThread) [zha.application.helpers] global updater stopped
+2025-10-20 13:18:18.474 DEBUG (MainThread) [zha.application.helpers] stopping device availability checker
+2025-10-20 13:18:18.475 DEBUG (MainThread) [zha.application.helpers] device availability checker stopped
+2025-10-20 13:18:18.475 DEBUG (MainThread) [zha.application.gateway] Shutting down ZHA ControllerApplication
+2025-10-20 13:18:18.476 DEBUG (MainThread) [zigpy_znp.api] Sending request: SYS.ResetReq.Req(Type=<ResetType.Soft: 1>)
+2025-10-20 13:18:18.484 DEBUG (MainThread) [zigpy_znp.api] Request has no response, not waiting for one.
+2025-10-20 13:18:18.485 WARNING (MainThread) [zigpy_znp.zigbee.application] Failed to reset before disconnect: 'NoneType' object has no attribute 'write'
+2025-10-20 13:18:18.492 DEBUG (MainThread) [zigpy.serial] Waiting for serial port to close
+2025-10-20 13:18:18.838 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Ledvance(url='https://api.update.ledvance.com/v1/zigbee/firmwares', manufacturer_ids=(4489, 4364))
+2025-10-20 13:18:18.841 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Sonoff(url=None, manufacturer_ids=(4742,))
+2025-10-20 13:18:18.843 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Inovelli(url=None, manufacturer_ids=(4655,))
+2025-10-20 13:18:18.848 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: ThirdReality(url=None, manufacturer_ids=(4659, 4877, 5127))
+2025-10-20 13:18:18.876 DEBUG (MainThread) [zigpy.appdb] Current database version is v13 (table version v13)
+2025-10-20 13:18:18.880 DEBUG (MainThread) [zigpy.appdb] Loading application state
+2025-10-20 13:18:18.903 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:18:18.904 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:18:18.909 DEBUG (MainThread) [zigpy.quirks.registry] Checking quirks for Texas Instruments Coordinator (00:12:4b:00:25:8c:ec:61)
+2025-10-20 13:18:18.909 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee_io.XBeeSensor'>
+2025-10-20 13:18:18.910 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:18:18.910 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee3_io.XBee3Sensor'>
+2025-10-20 13:18:18.910 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:18:18.910 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.tuya.ts0201.MoesTemperatureHumidtySensorWithScreen'>
+2025-10-20 13:18:18.911 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:18.911 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.tag_v4.SmartThingsTagV4'>
+2025-10-20 13:18:18.911 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:18.911 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.multi.SmartthingsMultiPurposeSensor'>
+2025-10-20 13:18:18.912 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:18.912 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.netvox.z308e3ed.Z308E3ED'>
+2025-10-20 13:18:18.912 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:18.912 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.gledopto.soposhgu10.SoposhGU10'>
+2025-10-20 13:18:18.913 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {11, 13} {1, 2}
+2025-10-20 13:18:18.925 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:18:18.926 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:18:18.962 DEBUG (MainThread) [zigpy.backups] Adding a new backup NetworkBackup(version=1, backup_time=datetime.datetime(2025, 10, 20, 11, 14, 48, 301739, tzinfo=datetime.timezone.utc), network_info=NetworkInfo(extended_pan_id=13:40:9a:6d:d0:c0:2f:73, pan_id=0xA829, nwk_update_id=0, nwk_manager_id=0x0000, channel=25, channel_mask=<Channels.CHANNEL_25: 33554432>, security_level=5, network_key=Key(key=ac:0a:ae:f5:11:97:8f:d1:bc:e2:d4:64:09:f0:25:a4, tx_counter=1250, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), tc_link_key=Key(key=5a:69:67:42:65:65:41:6c:6c:69:61:6e:63:65:30:39, tx_counter=0, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), key_table=[], children=[], nwk_addresses={}, stack_specific={'zstack': {'tclk_seed': '59bf3deba2c4f65d2fe6651c95b0f20b'}}, metadata={'zstack': {'TransportRev': 2, 'ProductId': 1, 'MajorRel': 2, 'MinorRel': 7, 'MaintRel': 1, 'CodeRevision': 20221226, 'BootloaderBuildType': 0, 'BootloaderRevision': None}}, source='zigpy-znp@0.14.1'), node_info=NodeInfo(nwk=0x0000, ieee=00:12:4b:00:25:8c:ec:61, logical_type=<LogicalType.Coordinator: 0>, model='CC2652', manufacturer='Texas Instruments', version='Z-Stack 20221226'))
+2025-10-20 13:18:19.975 DEBUG (MainThread) [homeassistant.components.zha] Trigger cache: {'3fd49b59f2fe9c2c02152eaa20101f39': ('00:12:4b:00:25:8c:ec:61', {('device_offline', 'device_offline'): {'device_event_type': 'device_offline'}})}
+2025-10-20 13:18:19.978 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Ledvance(url='https://api.update.ledvance.com/v1/zigbee/firmwares', manufacturer_ids=(4489, 4364))
+2025-10-20 13:18:19.978 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Sonoff(url=None, manufacturer_ids=(4742,))
+2025-10-20 13:18:19.979 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Inovelli(url=None, manufacturer_ids=(4655,))
+2025-10-20 13:18:19.979 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: ThirdReality(url=None, manufacturer_ids=(4659, 4877, 5127))
+2025-10-20 13:18:20.001 DEBUG (MainThread) [zigpy.appdb] Current database version is v13 (table version v13)
+2025-10-20 13:18:20.005 DEBUG (MainThread) [zigpy.appdb] Loading application state
+2025-10-20 13:18:20.025 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:18:20.025 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:18:20.029 DEBUG (MainThread) [zigpy.quirks.registry] Checking quirks for Texas Instruments Coordinator (00:12:4b:00:25:8c:ec:61)
+2025-10-20 13:18:20.031 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee_io.XBeeSensor'>
+2025-10-20 13:18:20.031 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:18:20.031 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee3_io.XBee3Sensor'>
+2025-10-20 13:18:20.031 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:18:20.031 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.tuya.ts0201.MoesTemperatureHumidtySensorWithScreen'>
+2025-10-20 13:18:20.032 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:20.032 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.tag_v4.SmartThingsTagV4'>
+2025-10-20 13:18:20.032 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:20.032 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.multi.SmartthingsMultiPurposeSensor'>
+2025-10-20 13:18:20.033 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:20.033 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.netvox.z308e3ed.Z308E3ED'>
+2025-10-20 13:18:20.033 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:20.033 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.gledopto.soposhgu10.SoposhGU10'>
+2025-10-20 13:18:20.033 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {11, 13} {1, 2}
+2025-10-20 13:18:20.047 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:18:20.047 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:18:20.073 DEBUG (MainThread) [zigpy.backups] Adding a new backup NetworkBackup(version=1, backup_time=datetime.datetime(2025, 10, 20, 11, 14, 48, 301739, tzinfo=datetime.timezone.utc), network_info=NetworkInfo(extended_pan_id=13:40:9a:6d:d0:c0:2f:73, pan_id=0xA829, nwk_update_id=0, nwk_manager_id=0x0000, channel=25, channel_mask=<Channels.CHANNEL_25: 33554432>, security_level=5, network_key=Key(key=ac:0a:ae:f5:11:97:8f:d1:bc:e2:d4:64:09:f0:25:a4, tx_counter=1250, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), tc_link_key=Key(key=5a:69:67:42:65:65:41:6c:6c:69:61:6e:63:65:30:39, tx_counter=0, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), key_table=[], children=[], nwk_addresses={}, stack_specific={'zstack': {'tclk_seed': '59bf3deba2c4f65d2fe6651c95b0f20b'}}, metadata={'zstack': {'TransportRev': 2, 'ProductId': 1, 'MajorRel': 2, 'MinorRel': 7, 'MaintRel': 1, 'CodeRevision': 20221226, 'BootloaderBuildType': 0, 'BootloaderRevision': None}}, source='zigpy-znp@0.14.1'), node_info=NodeInfo(nwk=0x0000, ieee=00:12:4b:00:25:8c:ec:61, logical_type=<LogicalType.Coordinator: 0>, model='CC2652', manufacturer='Texas Instruments', version='Z-Stack 20221226'))
+2025-10-20 13:18:20.074 DEBUG (MainThread) [zigpy.serial] Opening a serial connection to 'socket://192.168.50.130:6638' (baudrate=115200, xonxoff=False, rtscts=False)
+2025-10-20 13:18:20.079 DEBUG (MainThread) [zigpy_znp.api] Connection to socket://192.168.50.130:6638 failed, cleaning up
+2025-10-20 13:18:20.080 DEBUG (MainThread) [zha.application.helpers] stopping global updater
+2025-10-20 13:18:20.080 DEBUG (MainThread) [zha.application.helpers] global updater stopped
+2025-10-20 13:18:20.080 DEBUG (MainThread) [zha.application.helpers] stopping device availability checker
+2025-10-20 13:18:20.081 DEBUG (MainThread) [zha.application.helpers] device availability checker stopped
+2025-10-20 13:18:20.081 DEBUG (MainThread) [zha.application.gateway] Shutting down ZHA ControllerApplication
+2025-10-20 13:18:25.391 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Ledvance(url='https://api.update.ledvance.com/v1/zigbee/firmwares', manufacturer_ids=(4489, 4364))
+2025-10-20 13:18:25.391 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Sonoff(url=None, manufacturer_ids=(4742,))
+2025-10-20 13:18:25.391 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Inovelli(url=None, manufacturer_ids=(4655,))
+2025-10-20 13:18:25.392 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: ThirdReality(url=None, manufacturer_ids=(4659, 4877, 5127))
+2025-10-20 13:18:25.418 DEBUG (MainThread) [zigpy.appdb] Current database version is v13 (table version v13)
+2025-10-20 13:18:25.422 DEBUG (MainThread) [zigpy.appdb] Loading application state
+2025-10-20 13:18:25.442 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:18:25.442 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:18:25.446 DEBUG (MainThread) [zigpy.quirks.registry] Checking quirks for Texas Instruments Coordinator (00:12:4b:00:25:8c:ec:61)
+2025-10-20 13:18:25.447 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee_io.XBeeSensor'>
+2025-10-20 13:18:25.447 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:18:25.447 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee3_io.XBee3Sensor'>
+2025-10-20 13:18:25.448 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:18:25.448 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.tuya.ts0201.MoesTemperatureHumidtySensorWithScreen'>
+2025-10-20 13:18:25.448 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:25.448 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.tag_v4.SmartThingsTagV4'>
+2025-10-20 13:18:25.449 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:25.449 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.multi.SmartthingsMultiPurposeSensor'>
+2025-10-20 13:18:25.449 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:25.449 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.netvox.z308e3ed.Z308E3ED'>
+2025-10-20 13:18:25.449 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:25.450 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.gledopto.soposhgu10.SoposhGU10'>
+2025-10-20 13:18:25.450 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {11, 13} {1, 2}
+2025-10-20 13:18:25.462 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:18:25.463 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:18:25.492 DEBUG (MainThread) [zigpy.backups] Adding a new backup NetworkBackup(version=1, backup_time=datetime.datetime(2025, 10, 20, 11, 14, 48, 301739, tzinfo=datetime.timezone.utc), network_info=NetworkInfo(extended_pan_id=13:40:9a:6d:d0:c0:2f:73, pan_id=0xA829, nwk_update_id=0, nwk_manager_id=0x0000, channel=25, channel_mask=<Channels.CHANNEL_25: 33554432>, security_level=5, network_key=Key(key=ac:0a:ae:f5:11:97:8f:d1:bc:e2:d4:64:09:f0:25:a4, tx_counter=1250, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), tc_link_key=Key(key=5a:69:67:42:65:65:41:6c:6c:69:61:6e:63:65:30:39, tx_counter=0, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), key_table=[], children=[], nwk_addresses={}, stack_specific={'zstack': {'tclk_seed': '59bf3deba2c4f65d2fe6651c95b0f20b'}}, metadata={'zstack': {'TransportRev': 2, 'ProductId': 1, 'MajorRel': 2, 'MinorRel': 7, 'MaintRel': 1, 'CodeRevision': 20221226, 'BootloaderBuildType': 0, 'BootloaderRevision': None}}, source='zigpy-znp@0.14.1'), node_info=NodeInfo(nwk=0x0000, ieee=00:12:4b:00:25:8c:ec:61, logical_type=<LogicalType.Coordinator: 0>, model='CC2652', manufacturer='Texas Instruments', version='Z-Stack 20221226'))
+2025-10-20 13:18:26.503 DEBUG (MainThread) [homeassistant.components.zha] Trigger cache: {'3fd49b59f2fe9c2c02152eaa20101f39': ('00:12:4b:00:25:8c:ec:61', {('device_offline', 'device_offline'): {'device_event_type': 'device_offline'}})}
+2025-10-20 13:18:26.506 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Ledvance(url='https://api.update.ledvance.com/v1/zigbee/firmwares', manufacturer_ids=(4489, 4364))
+2025-10-20 13:18:26.507 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Sonoff(url=None, manufacturer_ids=(4742,))
+2025-10-20 13:18:26.507 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Inovelli(url=None, manufacturer_ids=(4655,))
+2025-10-20 13:18:26.507 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: ThirdReality(url=None, manufacturer_ids=(4659, 4877, 5127))
+2025-10-20 13:18:26.533 DEBUG (MainThread) [zigpy.appdb] Current database version is v13 (table version v13)
+2025-10-20 13:18:26.537 DEBUG (MainThread) [zigpy.appdb] Loading application state
+2025-10-20 13:18:26.556 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:18:26.556 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:18:26.560 DEBUG (MainThread) [zigpy.quirks.registry] Checking quirks for Texas Instruments Coordinator (00:12:4b:00:25:8c:ec:61)
+2025-10-20 13:18:26.561 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee_io.XBeeSensor'>
+2025-10-20 13:18:26.561 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:18:26.561 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee3_io.XBee3Sensor'>
+2025-10-20 13:18:26.562 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:18:26.562 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.tuya.ts0201.MoesTemperatureHumidtySensorWithScreen'>
+2025-10-20 13:18:26.562 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:26.562 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.tag_v4.SmartThingsTagV4'>
+2025-10-20 13:18:26.562 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:26.563 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.multi.SmartthingsMultiPurposeSensor'>
+2025-10-20 13:18:26.563 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:26.563 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.netvox.z308e3ed.Z308E3ED'>
+2025-10-20 13:18:26.563 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:26.563 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.gledopto.soposhgu10.SoposhGU10'>
+2025-10-20 13:18:26.564 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {11, 13} {1, 2}
+2025-10-20 13:18:26.579 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:18:26.579 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:18:26.606 DEBUG (MainThread) [zigpy.backups] Adding a new backup NetworkBackup(version=1, backup_time=datetime.datetime(2025, 10, 20, 11, 14, 48, 301739, tzinfo=datetime.timezone.utc), network_info=NetworkInfo(extended_pan_id=13:40:9a:6d:d0:c0:2f:73, pan_id=0xA829, nwk_update_id=0, nwk_manager_id=0x0000, channel=25, channel_mask=<Channels.CHANNEL_25: 33554432>, security_level=5, network_key=Key(key=ac:0a:ae:f5:11:97:8f:d1:bc:e2:d4:64:09:f0:25:a4, tx_counter=1250, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), tc_link_key=Key(key=5a:69:67:42:65:65:41:6c:6c:69:61:6e:63:65:30:39, tx_counter=0, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), key_table=[], children=[], nwk_addresses={}, stack_specific={'zstack': {'tclk_seed': '59bf3deba2c4f65d2fe6651c95b0f20b'}}, metadata={'zstack': {'TransportRev': 2, 'ProductId': 1, 'MajorRel': 2, 'MinorRel': 7, 'MaintRel': 1, 'CodeRevision': 20221226, 'BootloaderBuildType': 0, 'BootloaderRevision': None}}, source='zigpy-znp@0.14.1'), node_info=NodeInfo(nwk=0x0000, ieee=00:12:4b:00:25:8c:ec:61, logical_type=<LogicalType.Coordinator: 0>, model='CC2652', manufacturer='Texas Instruments', version='Z-Stack 20221226'))
+2025-10-20 13:18:26.607 DEBUG (MainThread) [zigpy.serial] Opening a serial connection to 'socket://192.168.50.130:6638' (baudrate=115200, xonxoff=False, rtscts=False)
+2025-10-20 13:18:26.612 DEBUG (MainThread) [zigpy_znp.api] Connection to socket://192.168.50.130:6638 failed, cleaning up
+2025-10-20 13:18:26.612 DEBUG (MainThread) [zha.application.helpers] stopping global updater
+2025-10-20 13:18:26.612 DEBUG (MainThread) [zha.application.helpers] global updater stopped
+2025-10-20 13:18:26.613 DEBUG (MainThread) [zha.application.helpers] stopping device availability checker
+2025-10-20 13:18:26.613 DEBUG (MainThread) [zha.application.helpers] device availability checker stopped
+2025-10-20 13:18:26.613 DEBUG (MainThread) [zha.application.gateway] Shutting down ZHA ControllerApplication
+2025-10-20 13:18:36.983 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Ledvance(url='https://api.update.ledvance.com/v1/zigbee/firmwares', manufacturer_ids=(4489, 4364))
+2025-10-20 13:18:36.983 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Sonoff(url=None, manufacturer_ids=(4742,))
+2025-10-20 13:18:36.983 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Inovelli(url=None, manufacturer_ids=(4655,))
+2025-10-20 13:18:36.984 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: ThirdReality(url=None, manufacturer_ids=(4659, 4877, 5127))
+2025-10-20 13:18:37.006 DEBUG (MainThread) [zigpy.appdb] Current database version is v13 (table version v13)
+2025-10-20 13:18:37.011 DEBUG (MainThread) [zigpy.appdb] Loading application state
+2025-10-20 13:18:37.034 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:18:37.034 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:18:37.038 DEBUG (MainThread) [zigpy.quirks.registry] Checking quirks for Texas Instruments Coordinator (00:12:4b:00:25:8c:ec:61)
+2025-10-20 13:18:37.039 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee_io.XBeeSensor'>
+2025-10-20 13:18:37.039 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:18:37.039 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee3_io.XBee3Sensor'>
+2025-10-20 13:18:37.040 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:18:37.040 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.tuya.ts0201.MoesTemperatureHumidtySensorWithScreen'>
+2025-10-20 13:18:37.040 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:37.040 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.tag_v4.SmartThingsTagV4'>
+2025-10-20 13:18:37.041 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:37.041 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.multi.SmartthingsMultiPurposeSensor'>
+2025-10-20 13:18:37.041 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:37.041 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.netvox.z308e3ed.Z308E3ED'>
+2025-10-20 13:18:37.042 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:37.042 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.gledopto.soposhgu10.SoposhGU10'>
+2025-10-20 13:18:37.042 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {11, 13} {1, 2}
+2025-10-20 13:18:37.056 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:18:37.056 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:18:37.082 DEBUG (MainThread) [zigpy.backups] Adding a new backup NetworkBackup(version=1, backup_time=datetime.datetime(2025, 10, 20, 11, 14, 48, 301739, tzinfo=datetime.timezone.utc), network_info=NetworkInfo(extended_pan_id=13:40:9a:6d:d0:c0:2f:73, pan_id=0xA829, nwk_update_id=0, nwk_manager_id=0x0000, channel=25, channel_mask=<Channels.CHANNEL_25: 33554432>, security_level=5, network_key=Key(key=ac:0a:ae:f5:11:97:8f:d1:bc:e2:d4:64:09:f0:25:a4, tx_counter=1250, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), tc_link_key=Key(key=5a:69:67:42:65:65:41:6c:6c:69:61:6e:63:65:30:39, tx_counter=0, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), key_table=[], children=[], nwk_addresses={}, stack_specific={'zstack': {'tclk_seed': '59bf3deba2c4f65d2fe6651c95b0f20b'}}, metadata={'zstack': {'TransportRev': 2, 'ProductId': 1, 'MajorRel': 2, 'MinorRel': 7, 'MaintRel': 1, 'CodeRevision': 20221226, 'BootloaderBuildType': 0, 'BootloaderRevision': None}}, source='zigpy-znp@0.14.1'), node_info=NodeInfo(nwk=0x0000, ieee=00:12:4b:00:25:8c:ec:61, logical_type=<LogicalType.Coordinator: 0>, model='CC2652', manufacturer='Texas Instruments', version='Z-Stack 20221226'))
+2025-10-20 13:18:38.095 DEBUG (MainThread) [homeassistant.components.zha] Trigger cache: {'3fd49b59f2fe9c2c02152eaa20101f39': ('00:12:4b:00:25:8c:ec:61', {('device_offline', 'device_offline'): {'device_event_type': 'device_offline'}})}
+2025-10-20 13:18:38.098 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Ledvance(url='https://api.update.ledvance.com/v1/zigbee/firmwares', manufacturer_ids=(4489, 4364))
+2025-10-20 13:18:38.098 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Sonoff(url=None, manufacturer_ids=(4742,))
+2025-10-20 13:18:38.098 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Inovelli(url=None, manufacturer_ids=(4655,))
+2025-10-20 13:18:38.098 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: ThirdReality(url=None, manufacturer_ids=(4659, 4877, 5127))
+2025-10-20 13:18:38.121 DEBUG (MainThread) [zigpy.appdb] Current database version is v13 (table version v13)
+2025-10-20 13:18:38.126 DEBUG (MainThread) [zigpy.appdb] Loading application state
+2025-10-20 13:18:38.144 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:18:38.145 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:18:38.149 DEBUG (MainThread) [zigpy.quirks.registry] Checking quirks for Texas Instruments Coordinator (00:12:4b:00:25:8c:ec:61)
+2025-10-20 13:18:38.149 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee_io.XBeeSensor'>
+2025-10-20 13:18:38.150 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:18:38.150 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee3_io.XBee3Sensor'>
+2025-10-20 13:18:38.150 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:18:38.150 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.tuya.ts0201.MoesTemperatureHumidtySensorWithScreen'>
+2025-10-20 13:18:38.151 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:38.151 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.tag_v4.SmartThingsTagV4'>
+2025-10-20 13:18:38.151 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:38.151 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.multi.SmartthingsMultiPurposeSensor'>
+2025-10-20 13:18:38.151 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:38.152 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.netvox.z308e3ed.Z308E3ED'>
+2025-10-20 13:18:38.152 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:38.152 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.gledopto.soposhgu10.SoposhGU10'>
+2025-10-20 13:18:38.152 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {11, 13} {1, 2}
+2025-10-20 13:18:38.179 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:18:38.179 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:18:38.199 DEBUG (MainThread) [zigpy.backups] Adding a new backup NetworkBackup(version=1, backup_time=datetime.datetime(2025, 10, 20, 11, 14, 48, 301739, tzinfo=datetime.timezone.utc), network_info=NetworkInfo(extended_pan_id=13:40:9a:6d:d0:c0:2f:73, pan_id=0xA829, nwk_update_id=0, nwk_manager_id=0x0000, channel=25, channel_mask=<Channels.CHANNEL_25: 33554432>, security_level=5, network_key=Key(key=ac:0a:ae:f5:11:97:8f:d1:bc:e2:d4:64:09:f0:25:a4, tx_counter=1250, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), tc_link_key=Key(key=5a:69:67:42:65:65:41:6c:6c:69:61:6e:63:65:30:39, tx_counter=0, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), key_table=[], children=[], nwk_addresses={}, stack_specific={'zstack': {'tclk_seed': '59bf3deba2c4f65d2fe6651c95b0f20b'}}, metadata={'zstack': {'TransportRev': 2, 'ProductId': 1, 'MajorRel': 2, 'MinorRel': 7, 'MaintRel': 1, 'CodeRevision': 20221226, 'BootloaderBuildType': 0, 'BootloaderRevision': None}}, source='zigpy-znp@0.14.1'), node_info=NodeInfo(nwk=0x0000, ieee=00:12:4b:00:25:8c:ec:61, logical_type=<LogicalType.Coordinator: 0>, model='CC2652', manufacturer='Texas Instruments', version='Z-Stack 20221226'))
+2025-10-20 13:18:38.200 DEBUG (MainThread) [zigpy.serial] Opening a serial connection to 'socket://192.168.50.130:6638' (baudrate=115200, xonxoff=False, rtscts=False)
+2025-10-20 13:18:38.205 DEBUG (MainThread) [zigpy_znp.api] Connection to socket://192.168.50.130:6638 failed, cleaning up
+2025-10-20 13:18:38.205 DEBUG (MainThread) [zha.application.helpers] stopping global updater
+2025-10-20 13:18:38.205 DEBUG (MainThread) [zha.application.helpers] global updater stopped
+2025-10-20 13:18:38.205 DEBUG (MainThread) [zha.application.helpers] stopping device availability checker
+2025-10-20 13:18:38.205 DEBUG (MainThread) [zha.application.helpers] device availability checker stopped
+2025-10-20 13:18:38.206 DEBUG (MainThread) [zha.application.gateway] Shutting down ZHA ControllerApplication
+2025-10-20 13:18:58.720 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Ledvance(url='https://api.update.ledvance.com/v1/zigbee/firmwares', manufacturer_ids=(4489, 4364))
+2025-10-20 13:18:58.720 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Sonoff(url=None, manufacturer_ids=(4742,))
+2025-10-20 13:18:58.721 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Inovelli(url=None, manufacturer_ids=(4655,))
+2025-10-20 13:18:58.721 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: ThirdReality(url=None, manufacturer_ids=(4659, 4877, 5127))
+2025-10-20 13:18:58.746 DEBUG (MainThread) [zigpy.appdb] Current database version is v13 (table version v13)
+2025-10-20 13:18:58.750 DEBUG (MainThread) [zigpy.appdb] Loading application state
+2025-10-20 13:18:58.769 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:18:58.770 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:18:58.774 DEBUG (MainThread) [zigpy.quirks.registry] Checking quirks for Texas Instruments Coordinator (00:12:4b:00:25:8c:ec:61)
+2025-10-20 13:18:58.775 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee_io.XBeeSensor'>
+2025-10-20 13:18:58.775 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:18:58.775 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee3_io.XBee3Sensor'>
+2025-10-20 13:18:58.776 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:18:58.776 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.tuya.ts0201.MoesTemperatureHumidtySensorWithScreen'>
+2025-10-20 13:18:58.776 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:58.776 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.tag_v4.SmartThingsTagV4'>
+2025-10-20 13:18:58.777 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:58.777 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.multi.SmartthingsMultiPurposeSensor'>
+2025-10-20 13:18:58.777 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:58.777 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.netvox.z308e3ed.Z308E3ED'>
+2025-10-20 13:18:58.777 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:58.778 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.gledopto.soposhgu10.SoposhGU10'>
+2025-10-20 13:18:58.778 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {11, 13} {1, 2}
+2025-10-20 13:18:58.792 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:18:58.792 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:18:58.823 DEBUG (MainThread) [zigpy.backups] Adding a new backup NetworkBackup(version=1, backup_time=datetime.datetime(2025, 10, 20, 11, 14, 48, 301739, tzinfo=datetime.timezone.utc), network_info=NetworkInfo(extended_pan_id=13:40:9a:6d:d0:c0:2f:73, pan_id=0xA829, nwk_update_id=0, nwk_manager_id=0x0000, channel=25, channel_mask=<Channels.CHANNEL_25: 33554432>, security_level=5, network_key=Key(key=ac:0a:ae:f5:11:97:8f:d1:bc:e2:d4:64:09:f0:25:a4, tx_counter=1250, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), tc_link_key=Key(key=5a:69:67:42:65:65:41:6c:6c:69:61:6e:63:65:30:39, tx_counter=0, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), key_table=[], children=[], nwk_addresses={}, stack_specific={'zstack': {'tclk_seed': '59bf3deba2c4f65d2fe6651c95b0f20b'}}, metadata={'zstack': {'TransportRev': 2, 'ProductId': 1, 'MajorRel': 2, 'MinorRel': 7, 'MaintRel': 1, 'CodeRevision': 20221226, 'BootloaderBuildType': 0, 'BootloaderRevision': None}}, source='zigpy-znp@0.14.1'), node_info=NodeInfo(nwk=0x0000, ieee=00:12:4b:00:25:8c:ec:61, logical_type=<LogicalType.Coordinator: 0>, model='CC2652', manufacturer='Texas Instruments', version='Z-Stack 20221226'))
+2025-10-20 13:18:59.833 DEBUG (MainThread) [homeassistant.components.zha] Trigger cache: {'3fd49b59f2fe9c2c02152eaa20101f39': ('00:12:4b:00:25:8c:ec:61', {('device_offline', 'device_offline'): {'device_event_type': 'device_offline'}})}
+2025-10-20 13:18:59.836 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Ledvance(url='https://api.update.ledvance.com/v1/zigbee/firmwares', manufacturer_ids=(4489, 4364))
+2025-10-20 13:18:59.836 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Sonoff(url=None, manufacturer_ids=(4742,))
+2025-10-20 13:18:59.837 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Inovelli(url=None, manufacturer_ids=(4655,))
+2025-10-20 13:18:59.837 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: ThirdReality(url=None, manufacturer_ids=(4659, 4877, 5127))
+2025-10-20 13:18:59.862 DEBUG (MainThread) [zigpy.appdb] Current database version is v13 (table version v13)
+2025-10-20 13:18:59.866 DEBUG (MainThread) [zigpy.appdb] Loading application state
+2025-10-20 13:18:59.886 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:18:59.887 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:18:59.892 DEBUG (MainThread) [zigpy.quirks.registry] Checking quirks for Texas Instruments Coordinator (00:12:4b:00:25:8c:ec:61)
+2025-10-20 13:18:59.893 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee_io.XBeeSensor'>
+2025-10-20 13:18:59.893 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:18:59.893 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee3_io.XBee3Sensor'>
+2025-10-20 13:18:59.893 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:18:59.894 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.tuya.ts0201.MoesTemperatureHumidtySensorWithScreen'>
+2025-10-20 13:18:59.894 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:59.894 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.tag_v4.SmartThingsTagV4'>
+2025-10-20 13:18:59.894 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:59.894 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.multi.SmartthingsMultiPurposeSensor'>
+2025-10-20 13:18:59.895 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:59.895 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.netvox.z308e3ed.Z308E3ED'>
+2025-10-20 13:18:59.895 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:18:59.895 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.gledopto.soposhgu10.SoposhGU10'>
+2025-10-20 13:18:59.895 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {11, 13} {1, 2}
+2025-10-20 13:18:59.904 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:18:59.905 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:18:59.935 DEBUG (MainThread) [zigpy.backups] Adding a new backup NetworkBackup(version=1, backup_time=datetime.datetime(2025, 10, 20, 11, 14, 48, 301739, tzinfo=datetime.timezone.utc), network_info=NetworkInfo(extended_pan_id=13:40:9a:6d:d0:c0:2f:73, pan_id=0xA829, nwk_update_id=0, nwk_manager_id=0x0000, channel=25, channel_mask=<Channels.CHANNEL_25: 33554432>, security_level=5, network_key=Key(key=ac:0a:ae:f5:11:97:8f:d1:bc:e2:d4:64:09:f0:25:a4, tx_counter=1250, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), tc_link_key=Key(key=5a:69:67:42:65:65:41:6c:6c:69:61:6e:63:65:30:39, tx_counter=0, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), key_table=[], children=[], nwk_addresses={}, stack_specific={'zstack': {'tclk_seed': '59bf3deba2c4f65d2fe6651c95b0f20b'}}, metadata={'zstack': {'TransportRev': 2, 'ProductId': 1, 'MajorRel': 2, 'MinorRel': 7, 'MaintRel': 1, 'CodeRevision': 20221226, 'BootloaderBuildType': 0, 'BootloaderRevision': None}}, source='zigpy-znp@0.14.1'), node_info=NodeInfo(nwk=0x0000, ieee=00:12:4b:00:25:8c:ec:61, logical_type=<LogicalType.Coordinator: 0>, model='CC2652', manufacturer='Texas Instruments', version='Z-Stack 20221226'))
+2025-10-20 13:18:59.936 DEBUG (MainThread) [zigpy.serial] Opening a serial connection to 'socket://192.168.50.130:6638' (baudrate=115200, xonxoff=False, rtscts=False)
+2025-10-20 13:18:59.941 DEBUG (MainThread) [zigpy_znp.api] Connection to socket://192.168.50.130:6638 failed, cleaning up
+2025-10-20 13:18:59.941 DEBUG (MainThread) [zha.application.helpers] stopping global updater
+2025-10-20 13:18:59.941 DEBUG (MainThread) [zha.application.helpers] global updater stopped
+2025-10-20 13:18:59.942 DEBUG (MainThread) [zha.application.helpers] stopping device availability checker
+2025-10-20 13:18:59.942 DEBUG (MainThread) [zha.application.helpers] device availability checker stopped
+2025-10-20 13:18:59.942 DEBUG (MainThread) [zha.application.gateway] Shutting down ZHA ControllerApplication
+2025-10-20 13:19:40.568 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Ledvance(url='https://api.update.ledvance.com/v1/zigbee/firmwares', manufacturer_ids=(4489, 4364))
+2025-10-20 13:19:40.570 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Sonoff(url=None, manufacturer_ids=(4742,))
+2025-10-20 13:19:40.570 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Inovelli(url=None, manufacturer_ids=(4655,))
+2025-10-20 13:19:40.570 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: ThirdReality(url=None, manufacturer_ids=(4659, 4877, 5127))
+2025-10-20 13:19:40.596 DEBUG (MainThread) [zigpy.appdb] Current database version is v13 (table version v13)
+2025-10-20 13:19:40.601 DEBUG (MainThread) [zigpy.appdb] Loading application state
+2025-10-20 13:19:40.618 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:19:40.619 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:19:40.625 DEBUG (MainThread) [zigpy.quirks.registry] Checking quirks for Texas Instruments Coordinator (00:12:4b:00:25:8c:ec:61)
+2025-10-20 13:19:40.625 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee_io.XBeeSensor'>
+2025-10-20 13:19:40.626 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:19:40.626 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee3_io.XBee3Sensor'>
+2025-10-20 13:19:40.626 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:19:40.626 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.tuya.ts0201.MoesTemperatureHumidtySensorWithScreen'>
+2025-10-20 13:19:40.627 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:19:40.627 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.tag_v4.SmartThingsTagV4'>
+2025-10-20 13:19:40.627 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:19:40.627 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.multi.SmartthingsMultiPurposeSensor'>
+2025-10-20 13:19:40.627 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:19:40.628 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.netvox.z308e3ed.Z308E3ED'>
+2025-10-20 13:19:40.628 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:19:40.628 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.gledopto.soposhgu10.SoposhGU10'>
+2025-10-20 13:19:40.628 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {11, 13} {1, 2}
+2025-10-20 13:19:40.645 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:19:40.646 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:19:40.667 DEBUG (MainThread) [zigpy.backups] Adding a new backup NetworkBackup(version=1, backup_time=datetime.datetime(2025, 10, 20, 11, 14, 48, 301739, tzinfo=datetime.timezone.utc), network_info=NetworkInfo(extended_pan_id=13:40:9a:6d:d0:c0:2f:73, pan_id=0xA829, nwk_update_id=0, nwk_manager_id=0x0000, channel=25, channel_mask=<Channels.CHANNEL_25: 33554432>, security_level=5, network_key=Key(key=ac:0a:ae:f5:11:97:8f:d1:bc:e2:d4:64:09:f0:25:a4, tx_counter=1250, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), tc_link_key=Key(key=5a:69:67:42:65:65:41:6c:6c:69:61:6e:63:65:30:39, tx_counter=0, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), key_table=[], children=[], nwk_addresses={}, stack_specific={'zstack': {'tclk_seed': '59bf3deba2c4f65d2fe6651c95b0f20b'}}, metadata={'zstack': {'TransportRev': 2, 'ProductId': 1, 'MajorRel': 2, 'MinorRel': 7, 'MaintRel': 1, 'CodeRevision': 20221226, 'BootloaderBuildType': 0, 'BootloaderRevision': None}}, source='zigpy-znp@0.14.1'), node_info=NodeInfo(nwk=0x0000, ieee=00:12:4b:00:25:8c:ec:61, logical_type=<LogicalType.Coordinator: 0>, model='CC2652', manufacturer='Texas Instruments', version='Z-Stack 20221226'))
+2025-10-20 13:19:41.677 DEBUG (MainThread) [homeassistant.components.zha] Trigger cache: {'3fd49b59f2fe9c2c02152eaa20101f39': ('00:12:4b:00:25:8c:ec:61', {('device_offline', 'device_offline'): {'device_event_type': 'device_offline'}})}
+2025-10-20 13:19:41.680 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Ledvance(url='https://api.update.ledvance.com/v1/zigbee/firmwares', manufacturer_ids=(4489, 4364))
+2025-10-20 13:19:41.680 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Sonoff(url=None, manufacturer_ids=(4742,))
+2025-10-20 13:19:41.681 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Inovelli(url=None, manufacturer_ids=(4655,))
+2025-10-20 13:19:41.681 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: ThirdReality(url=None, manufacturer_ids=(4659, 4877, 5127))
+2025-10-20 13:19:41.705 DEBUG (MainThread) [zigpy.appdb] Current database version is v13 (table version v13)
+2025-10-20 13:19:41.710 DEBUG (MainThread) [zigpy.appdb] Loading application state
+2025-10-20 13:19:41.741 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:19:41.741 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:19:41.746 DEBUG (MainThread) [zigpy.quirks.registry] Checking quirks for Texas Instruments Coordinator (00:12:4b:00:25:8c:ec:61)
+2025-10-20 13:19:41.747 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee_io.XBeeSensor'>
+2025-10-20 13:19:41.747 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:19:41.747 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee3_io.XBee3Sensor'>
+2025-10-20 13:19:41.747 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:19:41.748 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.tuya.ts0201.MoesTemperatureHumidtySensorWithScreen'>
+2025-10-20 13:19:41.748 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:19:41.748 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.tag_v4.SmartThingsTagV4'>
+2025-10-20 13:19:41.748 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:19:41.748 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.multi.SmartthingsMultiPurposeSensor'>
+2025-10-20 13:19:41.749 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:19:41.749 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.netvox.z308e3ed.Z308E3ED'>
+2025-10-20 13:19:41.749 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:19:41.749 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.gledopto.soposhgu10.SoposhGU10'>
+2025-10-20 13:19:41.749 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {11, 13} {1, 2}
+2025-10-20 13:19:41.766 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:19:41.766 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:19:41.797 DEBUG (MainThread) [zigpy.backups] Adding a new backup NetworkBackup(version=1, backup_time=datetime.datetime(2025, 10, 20, 11, 14, 48, 301739, tzinfo=datetime.timezone.utc), network_info=NetworkInfo(extended_pan_id=13:40:9a:6d:d0:c0:2f:73, pan_id=0xA829, nwk_update_id=0, nwk_manager_id=0x0000, channel=25, channel_mask=<Channels.CHANNEL_25: 33554432>, security_level=5, network_key=Key(key=ac:0a:ae:f5:11:97:8f:d1:bc:e2:d4:64:09:f0:25:a4, tx_counter=1250, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), tc_link_key=Key(key=5a:69:67:42:65:65:41:6c:6c:69:61:6e:63:65:30:39, tx_counter=0, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), key_table=[], children=[], nwk_addresses={}, stack_specific={'zstack': {'tclk_seed': '59bf3deba2c4f65d2fe6651c95b0f20b'}}, metadata={'zstack': {'TransportRev': 2, 'ProductId': 1, 'MajorRel': 2, 'MinorRel': 7, 'MaintRel': 1, 'CodeRevision': 20221226, 'BootloaderBuildType': 0, 'BootloaderRevision': None}}, source='zigpy-znp@0.14.1'), node_info=NodeInfo(nwk=0x0000, ieee=00:12:4b:00:25:8c:ec:61, logical_type=<LogicalType.Coordinator: 0>, model='CC2652', manufacturer='Texas Instruments', version='Z-Stack 20221226'))
+2025-10-20 13:19:41.799 DEBUG (MainThread) [zigpy.serial] Opening a serial connection to 'socket://192.168.50.130:6638' (baudrate=115200, xonxoff=False, rtscts=False)
+2025-10-20 13:19:41.801 DEBUG (MainThread) [zigpy_znp.api] Connection to socket://192.168.50.130:6638 failed, cleaning up
+2025-10-20 13:19:41.802 DEBUG (MainThread) [zha.application.helpers] stopping global updater
+2025-10-20 13:19:41.802 DEBUG (MainThread) [zha.application.helpers] global updater stopped
+2025-10-20 13:19:41.802 DEBUG (MainThread) [zha.application.helpers] stopping device availability checker
+2025-10-20 13:19:41.802 DEBUG (MainThread) [zha.application.helpers] device availability checker stopped
+2025-10-20 13:19:41.803 DEBUG (MainThread) [zha.application.gateway] Shutting down ZHA ControllerApplication
+2025-10-20 13:19:49.673 ERROR (MainThread) [homeassistant.components.websocket_api.http.connection] [140065032977152] Error handling message: Unknown error (unknown_error) Patrik Hollström from 192.168.50.9 (Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0)
+Traceback (most recent call last):
+  File "/usr/src/homeassistant/homeassistant/components/websocket_api/decorators.py", line 28, in _handle_async_response
+    await func(hass, connection, msg)
+  File "/usr/src/homeassistant/homeassistant/components/zha/websocket_api.py", line 325, in websocket_permit_devices
+    zha_gateway_proxy = get_zha_gateway_proxy(hass)
+  File "/usr/src/homeassistant/homeassistant/components/zha/helpers.py", line 1096, in get_zha_gateway_proxy
+    raise ValueError("No gateway object exists")
+ValueError: No gateway object exists
+2025-10-20 13:21:02.154 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Ledvance(url='https://api.update.ledvance.com/v1/zigbee/firmwares', manufacturer_ids=(4489, 4364))
+2025-10-20 13:21:02.154 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Sonoff(url=None, manufacturer_ids=(4742,))
+2025-10-20 13:21:02.154 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Inovelli(url=None, manufacturer_ids=(4655,))
+2025-10-20 13:21:02.154 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: ThirdReality(url=None, manufacturer_ids=(4659, 4877, 5127))
+2025-10-20 13:21:02.179 DEBUG (MainThread) [zigpy.appdb] Current database version is v13 (table version v13)
+2025-10-20 13:21:02.184 DEBUG (MainThread) [zigpy.appdb] Loading application state
+2025-10-20 13:21:02.202 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:21:02.202 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:21:02.205 DEBUG (MainThread) [zigpy.quirks.registry] Checking quirks for Texas Instruments Coordinator (00:12:4b:00:25:8c:ec:61)
+2025-10-20 13:21:02.205 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee_io.XBeeSensor'>
+2025-10-20 13:21:02.205 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:21:02.205 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee3_io.XBee3Sensor'>
+2025-10-20 13:21:02.206 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:21:02.206 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.tuya.ts0201.MoesTemperatureHumidtySensorWithScreen'>
+2025-10-20 13:21:02.206 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:21:02.206 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.tag_v4.SmartThingsTagV4'>
+2025-10-20 13:21:02.206 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:21:02.207 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.multi.SmartthingsMultiPurposeSensor'>
+2025-10-20 13:21:02.207 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:21:02.207 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.netvox.z308e3ed.Z308E3ED'>
+2025-10-20 13:21:02.207 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:21:02.207 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.gledopto.soposhgu10.SoposhGU10'>
+2025-10-20 13:21:02.208 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {11, 13} {1, 2}
+2025-10-20 13:21:02.223 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:21:02.224 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:21:02.254 DEBUG (MainThread) [zigpy.backups] Adding a new backup NetworkBackup(version=1, backup_time=datetime.datetime(2025, 10, 20, 11, 14, 48, 301739, tzinfo=datetime.timezone.utc), network_info=NetworkInfo(extended_pan_id=13:40:9a:6d:d0:c0:2f:73, pan_id=0xA829, nwk_update_id=0, nwk_manager_id=0x0000, channel=25, channel_mask=<Channels.CHANNEL_25: 33554432>, security_level=5, network_key=Key(key=ac:0a:ae:f5:11:97:8f:d1:bc:e2:d4:64:09:f0:25:a4, tx_counter=1250, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), tc_link_key=Key(key=5a:69:67:42:65:65:41:6c:6c:69:61:6e:63:65:30:39, tx_counter=0, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), key_table=[], children=[], nwk_addresses={}, stack_specific={'zstack': {'tclk_seed': '59bf3deba2c4f65d2fe6651c95b0f20b'}}, metadata={'zstack': {'TransportRev': 2, 'ProductId': 1, 'MajorRel': 2, 'MinorRel': 7, 'MaintRel': 1, 'CodeRevision': 20221226, 'BootloaderBuildType': 0, 'BootloaderRevision': None}}, source='zigpy-znp@0.14.1'), node_info=NodeInfo(nwk=0x0000, ieee=00:12:4b:00:25:8c:ec:61, logical_type=<LogicalType.Coordinator: 0>, model='CC2652', manufacturer='Texas Instruments', version='Z-Stack 20221226'))
+2025-10-20 13:21:03.264 DEBUG (MainThread) [homeassistant.components.zha] Trigger cache: {'3fd49b59f2fe9c2c02152eaa20101f39': ('00:12:4b:00:25:8c:ec:61', {('device_offline', 'device_offline'): {'device_event_type': 'device_offline'}})}
+2025-10-20 13:21:03.267 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Ledvance(url='https://api.update.ledvance.com/v1/zigbee/firmwares', manufacturer_ids=(4489, 4364))
+2025-10-20 13:21:03.268 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Sonoff(url=None, manufacturer_ids=(4742,))
+2025-10-20 13:21:03.268 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Inovelli(url=None, manufacturer_ids=(4655,))
+2025-10-20 13:21:03.268 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: ThirdReality(url=None, manufacturer_ids=(4659, 4877, 5127))
+2025-10-20 13:21:03.292 DEBUG (MainThread) [zigpy.appdb] Current database version is v13 (table version v13)
+2025-10-20 13:21:03.296 DEBUG (MainThread) [zigpy.appdb] Loading application state
+2025-10-20 13:21:03.313 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:21:03.314 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:21:03.319 DEBUG (MainThread) [zigpy.quirks.registry] Checking quirks for Texas Instruments Coordinator (00:12:4b:00:25:8c:ec:61)
+2025-10-20 13:21:03.320 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee_io.XBeeSensor'>
+2025-10-20 13:21:03.320 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:21:03.320 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee3_io.XBee3Sensor'>
+2025-10-20 13:21:03.320 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:21:03.321 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.tuya.ts0201.MoesTemperatureHumidtySensorWithScreen'>
+2025-10-20 13:21:03.321 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:21:03.321 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.tag_v4.SmartThingsTagV4'>
+2025-10-20 13:21:03.321 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:21:03.321 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.multi.SmartthingsMultiPurposeSensor'>
+2025-10-20 13:21:03.322 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:21:03.322 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.netvox.z308e3ed.Z308E3ED'>
+2025-10-20 13:21:03.322 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:21:03.322 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.gledopto.soposhgu10.SoposhGU10'>
+2025-10-20 13:21:03.322 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {11, 13} {1, 2}
+2025-10-20 13:21:03.340 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:21:03.341 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:21:03.361 DEBUG (MainThread) [zigpy.backups] Adding a new backup NetworkBackup(version=1, backup_time=datetime.datetime(2025, 10, 20, 11, 14, 48, 301739, tzinfo=datetime.timezone.utc), network_info=NetworkInfo(extended_pan_id=13:40:9a:6d:d0:c0:2f:73, pan_id=0xA829, nwk_update_id=0, nwk_manager_id=0x0000, channel=25, channel_mask=<Channels.CHANNEL_25: 33554432>, security_level=5, network_key=Key(key=ac:0a:ae:f5:11:97:8f:d1:bc:e2:d4:64:09:f0:25:a4, tx_counter=1250, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), tc_link_key=Key(key=5a:69:67:42:65:65:41:6c:6c:69:61:6e:63:65:30:39, tx_counter=0, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), key_table=[], children=[], nwk_addresses={}, stack_specific={'zstack': {'tclk_seed': '59bf3deba2c4f65d2fe6651c95b0f20b'}}, metadata={'zstack': {'TransportRev': 2, 'ProductId': 1, 'MajorRel': 2, 'MinorRel': 7, 'MaintRel': 1, 'CodeRevision': 20221226, 'BootloaderBuildType': 0, 'BootloaderRevision': None}}, source='zigpy-znp@0.14.1'), node_info=NodeInfo(nwk=0x0000, ieee=00:12:4b:00:25:8c:ec:61, logical_type=<LogicalType.Coordinator: 0>, model='CC2652', manufacturer='Texas Instruments', version='Z-Stack 20221226'))
+2025-10-20 13:21:03.362 DEBUG (MainThread) [zigpy.serial] Opening a serial connection to 'socket://192.168.50.130:6638' (baudrate=115200, xonxoff=False, rtscts=False)
+2025-10-20 13:21:03.365 DEBUG (MainThread) [zigpy_znp.api] Connection to socket://192.168.50.130:6638 failed, cleaning up
+2025-10-20 13:21:03.366 DEBUG (MainThread) [zha.application.helpers] stopping global updater
+2025-10-20 13:21:03.366 DEBUG (MainThread) [zha.application.helpers] global updater stopped
+2025-10-20 13:21:03.366 DEBUG (MainThread) [zha.application.helpers] stopping device availability checker
+2025-10-20 13:21:03.366 DEBUG (MainThread) [zha.application.helpers] device availability checker stopped
+2025-10-20 13:21:03.367 DEBUG (MainThread) [zha.application.gateway] Shutting down ZHA ControllerApplication
+2025-10-20 13:22:23.965 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Ledvance(url='https://api.update.ledvance.com/v1/zigbee/firmwares', manufacturer_ids=(4489, 4364))
+2025-10-20 13:22:23.965 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Sonoff(url=None, manufacturer_ids=(4742,))
+2025-10-20 13:22:23.965 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Inovelli(url=None, manufacturer_ids=(4655,))
+2025-10-20 13:22:23.965 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: ThirdReality(url=None, manufacturer_ids=(4659, 4877, 5127))
+2025-10-20 13:22:23.992 DEBUG (MainThread) [zigpy.appdb] Current database version is v13 (table version v13)
+2025-10-20 13:22:23.996 DEBUG (MainThread) [zigpy.appdb] Loading application state
+2025-10-20 13:22:24.015 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:22:24.016 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:22:24.020 DEBUG (MainThread) [zigpy.quirks.registry] Checking quirks for Texas Instruments Coordinator (00:12:4b:00:25:8c:ec:61)
+2025-10-20 13:22:24.020 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee_io.XBeeSensor'>
+2025-10-20 13:22:24.020 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:22:24.021 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee3_io.XBee3Sensor'>
+2025-10-20 13:22:24.021 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:22:24.021 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.tuya.ts0201.MoesTemperatureHumidtySensorWithScreen'>
+2025-10-20 13:22:24.021 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:22:24.021 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.tag_v4.SmartThingsTagV4'>
+2025-10-20 13:22:24.022 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:22:24.022 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.multi.SmartthingsMultiPurposeSensor'>
+2025-10-20 13:22:24.022 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:22:24.022 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.netvox.z308e3ed.Z308E3ED'>
+2025-10-20 13:22:24.022 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:22:24.022 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.gledopto.soposhgu10.SoposhGU10'>
+2025-10-20 13:22:24.023 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {11, 13} {1, 2}
+2025-10-20 13:22:24.038 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:22:24.038 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:22:24.064 DEBUG (MainThread) [zigpy.backups] Adding a new backup NetworkBackup(version=1, backup_time=datetime.datetime(2025, 10, 20, 11, 14, 48, 301739, tzinfo=datetime.timezone.utc), network_info=NetworkInfo(extended_pan_id=13:40:9a:6d:d0:c0:2f:73, pan_id=0xA829, nwk_update_id=0, nwk_manager_id=0x0000, channel=25, channel_mask=<Channels.CHANNEL_25: 33554432>, security_level=5, network_key=Key(key=ac:0a:ae:f5:11:97:8f:d1:bc:e2:d4:64:09:f0:25:a4, tx_counter=1250, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), tc_link_key=Key(key=5a:69:67:42:65:65:41:6c:6c:69:61:6e:63:65:30:39, tx_counter=0, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), key_table=[], children=[], nwk_addresses={}, stack_specific={'zstack': {'tclk_seed': '59bf3deba2c4f65d2fe6651c95b0f20b'}}, metadata={'zstack': {'TransportRev': 2, 'ProductId': 1, 'MajorRel': 2, 'MinorRel': 7, 'MaintRel': 1, 'CodeRevision': 20221226, 'BootloaderBuildType': 0, 'BootloaderRevision': None}}, source='zigpy-znp@0.14.1'), node_info=NodeInfo(nwk=0x0000, ieee=00:12:4b:00:25:8c:ec:61, logical_type=<LogicalType.Coordinator: 0>, model='CC2652', manufacturer='Texas Instruments', version='Z-Stack 20221226'))
+2025-10-20 13:22:25.074 DEBUG (MainThread) [homeassistant.components.zha] Trigger cache: {'3fd49b59f2fe9c2c02152eaa20101f39': ('00:12:4b:00:25:8c:ec:61', {('device_offline', 'device_offline'): {'device_event_type': 'device_offline'}})}
+2025-10-20 13:22:25.077 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Ledvance(url='https://api.update.ledvance.com/v1/zigbee/firmwares', manufacturer_ids=(4489, 4364))
+2025-10-20 13:22:25.077 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Sonoff(url=None, manufacturer_ids=(4742,))
+2025-10-20 13:22:25.077 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Inovelli(url=None, manufacturer_ids=(4655,))
+2025-10-20 13:22:25.077 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: ThirdReality(url=None, manufacturer_ids=(4659, 4877, 5127))
+2025-10-20 13:22:25.101 DEBUG (MainThread) [zigpy.appdb] Current database version is v13 (table version v13)
+2025-10-20 13:22:25.106 DEBUG (MainThread) [zigpy.appdb] Loading application state
+2025-10-20 13:22:25.123 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:22:25.124 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:22:25.128 DEBUG (MainThread) [zigpy.quirks.registry] Checking quirks for Texas Instruments Coordinator (00:12:4b:00:25:8c:ec:61)
+2025-10-20 13:22:25.128 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee_io.XBeeSensor'>
+2025-10-20 13:22:25.129 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:22:25.129 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee3_io.XBee3Sensor'>
+2025-10-20 13:22:25.129 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:22:25.129 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.tuya.ts0201.MoesTemperatureHumidtySensorWithScreen'>
+2025-10-20 13:22:25.129 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:22:25.130 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.tag_v4.SmartThingsTagV4'>
+2025-10-20 13:22:25.130 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:22:25.130 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.multi.SmartthingsMultiPurposeSensor'>
+2025-10-20 13:22:25.130 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:22:25.130 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.netvox.z308e3ed.Z308E3ED'>
+2025-10-20 13:22:25.131 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:22:25.131 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.gledopto.soposhgu10.SoposhGU10'>
+2025-10-20 13:22:25.131 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {11, 13} {1, 2}
+2025-10-20 13:22:25.144 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:22:25.145 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:22:25.171 DEBUG (MainThread) [zigpy.backups] Adding a new backup NetworkBackup(version=1, backup_time=datetime.datetime(2025, 10, 20, 11, 14, 48, 301739, tzinfo=datetime.timezone.utc), network_info=NetworkInfo(extended_pan_id=13:40:9a:6d:d0:c0:2f:73, pan_id=0xA829, nwk_update_id=0, nwk_manager_id=0x0000, channel=25, channel_mask=<Channels.CHANNEL_25: 33554432>, security_level=5, network_key=Key(key=ac:0a:ae:f5:11:97:8f:d1:bc:e2:d4:64:09:f0:25:a4, tx_counter=1250, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), tc_link_key=Key(key=5a:69:67:42:65:65:41:6c:6c:69:61:6e:63:65:30:39, tx_counter=0, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), key_table=[], children=[], nwk_addresses={}, stack_specific={'zstack': {'tclk_seed': '59bf3deba2c4f65d2fe6651c95b0f20b'}}, metadata={'zstack': {'TransportRev': 2, 'ProductId': 1, 'MajorRel': 2, 'MinorRel': 7, 'MaintRel': 1, 'CodeRevision': 20221226, 'BootloaderBuildType': 0, 'BootloaderRevision': None}}, source='zigpy-znp@0.14.1'), node_info=NodeInfo(nwk=0x0000, ieee=00:12:4b:00:25:8c:ec:61, logical_type=<LogicalType.Coordinator: 0>, model='CC2652', manufacturer='Texas Instruments', version='Z-Stack 20221226'))
+2025-10-20 13:22:25.172 DEBUG (MainThread) [zigpy.serial] Opening a serial connection to 'socket://192.168.50.130:6638' (baudrate=115200, xonxoff=False, rtscts=False)
+2025-10-20 13:22:25.177 DEBUG (MainThread) [zigpy_znp.api] Connection to socket://192.168.50.130:6638 failed, cleaning up
+2025-10-20 13:22:25.177 DEBUG (MainThread) [zha.application.helpers] stopping global updater
+2025-10-20 13:22:25.178 DEBUG (MainThread) [zha.application.helpers] global updater stopped
+2025-10-20 13:22:25.178 DEBUG (MainThread) [zha.application.helpers] stopping device availability checker
+2025-10-20 13:22:25.185 DEBUG (MainThread) [zha.application.helpers] device availability checker stopped
+2025-10-20 13:22:25.185 DEBUG (MainThread) [zha.application.gateway] Shutting down ZHA ControllerApplication
+2025-10-20 13:23:45.623 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Ledvance(url='https://api.update.ledvance.com/v1/zigbee/firmwares', manufacturer_ids=(4489, 4364))
+2025-10-20 13:23:45.624 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Sonoff(url=None, manufacturer_ids=(4742,))
+2025-10-20 13:23:45.624 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Inovelli(url=None, manufacturer_ids=(4655,))
+2025-10-20 13:23:45.624 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: ThirdReality(url=None, manufacturer_ids=(4659, 4877, 5127))
+2025-10-20 13:23:45.652 DEBUG (MainThread) [zigpy.appdb] Current database version is v13 (table version v13)
+2025-10-20 13:23:45.657 DEBUG (MainThread) [zigpy.appdb] Loading application state
+2025-10-20 13:23:45.678 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:23:45.678 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:23:45.685 DEBUG (MainThread) [zigpy.quirks.registry] Checking quirks for Texas Instruments Coordinator (00:12:4b:00:25:8c:ec:61)
+2025-10-20 13:23:45.686 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee_io.XBeeSensor'>
+2025-10-20 13:23:45.686 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:23:45.687 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee3_io.XBee3Sensor'>
+2025-10-20 13:23:45.687 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:23:45.687 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.tuya.ts0201.MoesTemperatureHumidtySensorWithScreen'>
+2025-10-20 13:23:45.687 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:23:45.687 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.tag_v4.SmartThingsTagV4'>
+2025-10-20 13:23:45.688 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:23:45.688 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.multi.SmartthingsMultiPurposeSensor'>
+2025-10-20 13:23:45.688 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:23:45.688 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.netvox.z308e3ed.Z308E3ED'>
+2025-10-20 13:23:45.688 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:23:45.689 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.gledopto.soposhgu10.SoposhGU10'>
+2025-10-20 13:23:45.689 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {11, 13} {1, 2}
+2025-10-20 13:23:45.705 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:23:45.706 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:23:45.733 DEBUG (MainThread) [zigpy.backups] Adding a new backup NetworkBackup(version=1, backup_time=datetime.datetime(2025, 10, 20, 11, 14, 48, 301739, tzinfo=datetime.timezone.utc), network_info=NetworkInfo(extended_pan_id=13:40:9a:6d:d0:c0:2f:73, pan_id=0xA829, nwk_update_id=0, nwk_manager_id=0x0000, channel=25, channel_mask=<Channels.CHANNEL_25: 33554432>, security_level=5, network_key=Key(key=ac:0a:ae:f5:11:97:8f:d1:bc:e2:d4:64:09:f0:25:a4, tx_counter=1250, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), tc_link_key=Key(key=5a:69:67:42:65:65:41:6c:6c:69:61:6e:63:65:30:39, tx_counter=0, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), key_table=[], children=[], nwk_addresses={}, stack_specific={'zstack': {'tclk_seed': '59bf3deba2c4f65d2fe6651c95b0f20b'}}, metadata={'zstack': {'TransportRev': 2, 'ProductId': 1, 'MajorRel': 2, 'MinorRel': 7, 'MaintRel': 1, 'CodeRevision': 20221226, 'BootloaderBuildType': 0, 'BootloaderRevision': None}}, source='zigpy-znp@0.14.1'), node_info=NodeInfo(nwk=0x0000, ieee=00:12:4b:00:25:8c:ec:61, logical_type=<LogicalType.Coordinator: 0>, model='CC2652', manufacturer='Texas Instruments', version='Z-Stack 20221226'))
+2025-10-20 13:23:46.745 DEBUG (MainThread) [homeassistant.components.zha] Trigger cache: {'3fd49b59f2fe9c2c02152eaa20101f39': ('00:12:4b:00:25:8c:ec:61', {('device_offline', 'device_offline'): {'device_event_type': 'device_offline'}})}
+2025-10-20 13:23:46.747 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Ledvance(url='https://api.update.ledvance.com/v1/zigbee/firmwares', manufacturer_ids=(4489, 4364))
+2025-10-20 13:23:46.748 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Sonoff(url=None, manufacturer_ids=(4742,))
+2025-10-20 13:23:46.748 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Inovelli(url=None, manufacturer_ids=(4655,))
+2025-10-20 13:23:46.748 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: ThirdReality(url=None, manufacturer_ids=(4659, 4877, 5127))
+2025-10-20 13:23:46.775 DEBUG (MainThread) [zigpy.appdb] Current database version is v13 (table version v13)
+2025-10-20 13:23:46.779 DEBUG (MainThread) [zigpy.appdb] Loading application state
+2025-10-20 13:23:46.800 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:23:46.800 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:23:46.805 DEBUG (MainThread) [zigpy.quirks.registry] Checking quirks for Texas Instruments Coordinator (00:12:4b:00:25:8c:ec:61)
+2025-10-20 13:23:46.805 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee_io.XBeeSensor'>
+2025-10-20 13:23:46.805 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:23:46.806 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee3_io.XBee3Sensor'>
+2025-10-20 13:23:46.806 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:23:46.806 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.tuya.ts0201.MoesTemperatureHumidtySensorWithScreen'>
+2025-10-20 13:23:46.806 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:23:46.806 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.tag_v4.SmartThingsTagV4'>
+2025-10-20 13:23:46.807 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:23:46.807 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.multi.SmartthingsMultiPurposeSensor'>
+2025-10-20 13:23:46.807 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:23:46.807 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.netvox.z308e3ed.Z308E3ED'>
+2025-10-20 13:23:46.807 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:23:46.807 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.gledopto.soposhgu10.SoposhGU10'>
+2025-10-20 13:23:46.808 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {11, 13} {1, 2}
+2025-10-20 13:23:46.820 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:23:46.820 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:23:46.850 DEBUG (MainThread) [zigpy.backups] Adding a new backup NetworkBackup(version=1, backup_time=datetime.datetime(2025, 10, 20, 11, 14, 48, 301739, tzinfo=datetime.timezone.utc), network_info=NetworkInfo(extended_pan_id=13:40:9a:6d:d0:c0:2f:73, pan_id=0xA829, nwk_update_id=0, nwk_manager_id=0x0000, channel=25, channel_mask=<Channels.CHANNEL_25: 33554432>, security_level=5, network_key=Key(key=ac:0a:ae:f5:11:97:8f:d1:bc:e2:d4:64:09:f0:25:a4, tx_counter=1250, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), tc_link_key=Key(key=5a:69:67:42:65:65:41:6c:6c:69:61:6e:63:65:30:39, tx_counter=0, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), key_table=[], children=[], nwk_addresses={}, stack_specific={'zstack': {'tclk_seed': '59bf3deba2c4f65d2fe6651c95b0f20b'}}, metadata={'zstack': {'TransportRev': 2, 'ProductId': 1, 'MajorRel': 2, 'MinorRel': 7, 'MaintRel': 1, 'CodeRevision': 20221226, 'BootloaderBuildType': 0, 'BootloaderRevision': None}}, source='zigpy-znp@0.14.1'), node_info=NodeInfo(nwk=0x0000, ieee=00:12:4b:00:25:8c:ec:61, logical_type=<LogicalType.Coordinator: 0>, model='CC2652', manufacturer='Texas Instruments', version='Z-Stack 20221226'))
+2025-10-20 13:23:46.851 DEBUG (MainThread) [zigpy.serial] Opening a serial connection to 'socket://192.168.50.130:6638' (baudrate=115200, xonxoff=False, rtscts=False)
+2025-10-20 13:23:46.856 DEBUG (MainThread) [zigpy_znp.api] Connection to socket://192.168.50.130:6638 failed, cleaning up
+2025-10-20 13:23:46.857 DEBUG (MainThread) [zha.application.helpers] stopping global updater
+2025-10-20 13:23:46.857 DEBUG (MainThread) [zha.application.helpers] global updater stopped
+2025-10-20 13:23:46.857 DEBUG (MainThread) [zha.application.helpers] stopping device availability checker
+2025-10-20 13:23:46.857 DEBUG (MainThread) [zha.application.helpers] device availability checker stopped
+2025-10-20 13:23:46.857 DEBUG (MainThread) [zha.application.gateway] Shutting down ZHA ControllerApplication
+2025-10-20 13:24:21.641 ERROR (MainThread) [homeassistant.components.websocket_api.http.connection] [140065032977152] Error handling message: Unknown error (unknown_error) Patrik Hollström from 192.168.50.9 (Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0)
+Traceback (most recent call last):
+  File "/usr/src/homeassistant/homeassistant/components/websocket_api/decorators.py", line 28, in _handle_async_response
+    await func(hass, connection, msg)
+  File "/usr/src/homeassistant/homeassistant/components/zha/websocket_api.py", line 463, in websocket_get_device
+    zha_gateway_proxy = get_zha_gateway_proxy(hass)
+  File "/usr/src/homeassistant/homeassistant/components/zha/helpers.py", line 1096, in get_zha_gateway_proxy
+    raise ValueError("No gateway object exists")
+ValueError: No gateway object exists
+2025-10-20 13:24:21.650 ERROR (MainThread) [homeassistant.components.websocket_api.http.connection] [140065032977152] Error handling message: Unknown error (unknown_error) Patrik Hollström from 192.168.50.9 (Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0)
+Traceback (most recent call last):
+  File "/usr/src/homeassistant/homeassistant/components/websocket_api/decorators.py", line 28, in _handle_async_response
+    await func(hass, connection, msg)
+  File "/usr/src/homeassistant/homeassistant/components/zha/websocket_api.py", line 463, in websocket_get_device
+    zha_gateway_proxy = get_zha_gateway_proxy(hass)
+  File "/usr/src/homeassistant/homeassistant/components/zha/helpers.py", line 1096, in get_zha_gateway_proxy
+    raise ValueError("No gateway object exists")
+ValueError: No gateway object exists
+2025-10-20 13:25:07.305 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Ledvance(url='https://api.update.ledvance.com/v1/zigbee/firmwares', manufacturer_ids=(4489, 4364))
+2025-10-20 13:25:07.305 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Sonoff(url=None, manufacturer_ids=(4742,))
+2025-10-20 13:25:07.306 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Inovelli(url=None, manufacturer_ids=(4655,))
+2025-10-20 13:25:07.306 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: ThirdReality(url=None, manufacturer_ids=(4659, 4877, 5127))
+2025-10-20 13:25:07.330 DEBUG (MainThread) [zigpy.appdb] Current database version is v13 (table version v13)
+2025-10-20 13:25:07.335 DEBUG (MainThread) [zigpy.appdb] Loading application state
+2025-10-20 13:25:07.353 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:25:07.353 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:25:07.358 DEBUG (MainThread) [zigpy.quirks.registry] Checking quirks for Texas Instruments Coordinator (00:12:4b:00:25:8c:ec:61)
+2025-10-20 13:25:07.359 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee_io.XBeeSensor'>
+2025-10-20 13:25:07.359 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:25:07.359 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee3_io.XBee3Sensor'>
+2025-10-20 13:25:07.360 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:25:07.360 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.tuya.ts0201.MoesTemperatureHumidtySensorWithScreen'>
+2025-10-20 13:25:07.360 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:25:07.360 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.tag_v4.SmartThingsTagV4'>
+2025-10-20 13:25:07.360 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:25:07.361 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.multi.SmartthingsMultiPurposeSensor'>
+2025-10-20 13:25:07.361 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:25:07.361 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.netvox.z308e3ed.Z308E3ED'>
+2025-10-20 13:25:07.361 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:25:07.361 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.gledopto.soposhgu10.SoposhGU10'>
+2025-10-20 13:25:07.361 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {11, 13} {1, 2}
+2025-10-20 13:25:07.374 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:25:07.375 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:25:07.405 DEBUG (MainThread) [zigpy.backups] Adding a new backup NetworkBackup(version=1, backup_time=datetime.datetime(2025, 10, 20, 11, 14, 48, 301739, tzinfo=datetime.timezone.utc), network_info=NetworkInfo(extended_pan_id=13:40:9a:6d:d0:c0:2f:73, pan_id=0xA829, nwk_update_id=0, nwk_manager_id=0x0000, channel=25, channel_mask=<Channels.CHANNEL_25: 33554432>, security_level=5, network_key=Key(key=ac:0a:ae:f5:11:97:8f:d1:bc:e2:d4:64:09:f0:25:a4, tx_counter=1250, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), tc_link_key=Key(key=5a:69:67:42:65:65:41:6c:6c:69:61:6e:63:65:30:39, tx_counter=0, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), key_table=[], children=[], nwk_addresses={}, stack_specific={'zstack': {'tclk_seed': '59bf3deba2c4f65d2fe6651c95b0f20b'}}, metadata={'zstack': {'TransportRev': 2, 'ProductId': 1, 'MajorRel': 2, 'MinorRel': 7, 'MaintRel': 1, 'CodeRevision': 20221226, 'BootloaderBuildType': 0, 'BootloaderRevision': None}}, source='zigpy-znp@0.14.1'), node_info=NodeInfo(nwk=0x0000, ieee=00:12:4b:00:25:8c:ec:61, logical_type=<LogicalType.Coordinator: 0>, model='CC2652', manufacturer='Texas Instruments', version='Z-Stack 20221226'))
+2025-10-20 13:25:08.415 DEBUG (MainThread) [homeassistant.components.zha] Trigger cache: {'3fd49b59f2fe9c2c02152eaa20101f39': ('00:12:4b:00:25:8c:ec:61', {('device_offline', 'device_offline'): {'device_event_type': 'device_offline'}})}
+2025-10-20 13:25:08.418 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Ledvance(url='https://api.update.ledvance.com/v1/zigbee/firmwares', manufacturer_ids=(4489, 4364))
+2025-10-20 13:25:08.418 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Sonoff(url=None, manufacturer_ids=(4742,))
+2025-10-20 13:25:08.418 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Inovelli(url=None, manufacturer_ids=(4655,))
+2025-10-20 13:25:08.418 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: ThirdReality(url=None, manufacturer_ids=(4659, 4877, 5127))
+2025-10-20 13:25:08.443 DEBUG (MainThread) [zigpy.appdb] Current database version is v13 (table version v13)
+2025-10-20 13:25:08.448 DEBUG (MainThread) [zigpy.appdb] Loading application state
+2025-10-20 13:25:08.464 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:25:08.465 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:25:08.470 DEBUG (MainThread) [zigpy.quirks.registry] Checking quirks for Texas Instruments Coordinator (00:12:4b:00:25:8c:ec:61)
+2025-10-20 13:25:08.470 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee_io.XBeeSensor'>
+2025-10-20 13:25:08.470 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:25:08.471 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee3_io.XBee3Sensor'>
+2025-10-20 13:25:08.471 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:25:08.471 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.tuya.ts0201.MoesTemperatureHumidtySensorWithScreen'>
+2025-10-20 13:25:08.471 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:25:08.472 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.tag_v4.SmartThingsTagV4'>
+2025-10-20 13:25:08.472 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:25:08.472 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.multi.SmartthingsMultiPurposeSensor'>
+2025-10-20 13:25:08.472 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:25:08.472 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.netvox.z308e3ed.Z308E3ED'>
+2025-10-20 13:25:08.472 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:25:08.473 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.gledopto.soposhgu10.SoposhGU10'>
+2025-10-20 13:25:08.473 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {11, 13} {1, 2}
+2025-10-20 13:25:08.485 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:25:08.485 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:25:08.514 DEBUG (MainThread) [zigpy.backups] Adding a new backup NetworkBackup(version=1, backup_time=datetime.datetime(2025, 10, 20, 11, 14, 48, 301739, tzinfo=datetime.timezone.utc), network_info=NetworkInfo(extended_pan_id=13:40:9a:6d:d0:c0:2f:73, pan_id=0xA829, nwk_update_id=0, nwk_manager_id=0x0000, channel=25, channel_mask=<Channels.CHANNEL_25: 33554432>, security_level=5, network_key=Key(key=ac:0a:ae:f5:11:97:8f:d1:bc:e2:d4:64:09:f0:25:a4, tx_counter=1250, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), tc_link_key=Key(key=5a:69:67:42:65:65:41:6c:6c:69:61:6e:63:65:30:39, tx_counter=0, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), key_table=[], children=[], nwk_addresses={}, stack_specific={'zstack': {'tclk_seed': '59bf3deba2c4f65d2fe6651c95b0f20b'}}, metadata={'zstack': {'TransportRev': 2, 'ProductId': 1, 'MajorRel': 2, 'MinorRel': 7, 'MaintRel': 1, 'CodeRevision': 20221226, 'BootloaderBuildType': 0, 'BootloaderRevision': None}}, source='zigpy-znp@0.14.1'), node_info=NodeInfo(nwk=0x0000, ieee=00:12:4b:00:25:8c:ec:61, logical_type=<LogicalType.Coordinator: 0>, model='CC2652', manufacturer='Texas Instruments', version='Z-Stack 20221226'))
+2025-10-20 13:25:08.515 DEBUG (MainThread) [zigpy.serial] Opening a serial connection to 'socket://192.168.50.130:6638' (baudrate=115200, xonxoff=False, rtscts=False)
+2025-10-20 13:25:08.519 DEBUG (MainThread) [zigpy_znp.api] Connection to socket://192.168.50.130:6638 failed, cleaning up
+2025-10-20 13:25:08.520 DEBUG (MainThread) [zha.application.helpers] stopping global updater
+2025-10-20 13:25:08.520 DEBUG (MainThread) [zha.application.helpers] global updater stopped
+2025-10-20 13:25:08.520 DEBUG (MainThread) [zha.application.helpers] stopping device availability checker
+2025-10-20 13:25:08.520 DEBUG (MainThread) [zha.application.helpers] device availability checker stopped
+2025-10-20 13:25:08.520 DEBUG (MainThread) [zha.application.gateway] Shutting down ZHA ControllerApplication
+2025-10-20 13:25:14.500 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Ledvance(url='https://api.update.ledvance.com/v1/zigbee/firmwares', manufacturer_ids=(4489, 4364))
+2025-10-20 13:25:14.501 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Sonoff(url=None, manufacturer_ids=(4742,))
+2025-10-20 13:25:14.501 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Inovelli(url=None, manufacturer_ids=(4655,))
+2025-10-20 13:25:14.501 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: ThirdReality(url=None, manufacturer_ids=(4659, 4877, 5127))
+2025-10-20 13:25:14.523 DEBUG (MainThread) [zigpy.appdb] Current database version is v13 (table version v13)
+2025-10-20 13:25:14.526 DEBUG (MainThread) [zigpy.appdb] Loading application state
+2025-10-20 13:25:14.544 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:25:14.545 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:25:14.549 DEBUG (MainThread) [zigpy.quirks.registry] Checking quirks for Texas Instruments Coordinator (00:12:4b:00:25:8c:ec:61)
+2025-10-20 13:25:14.550 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee_io.XBeeSensor'>
+2025-10-20 13:25:14.550 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:25:14.550 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee3_io.XBee3Sensor'>
+2025-10-20 13:25:14.551 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:25:14.551 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.tuya.ts0201.MoesTemperatureHumidtySensorWithScreen'>
+2025-10-20 13:25:14.551 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:25:14.551 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.tag_v4.SmartThingsTagV4'>
+2025-10-20 13:25:14.551 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:25:14.552 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.multi.SmartthingsMultiPurposeSensor'>
+2025-10-20 13:25:14.552 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:25:14.552 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.netvox.z308e3ed.Z308E3ED'>
+2025-10-20 13:25:14.552 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:25:14.552 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.gledopto.soposhgu10.SoposhGU10'>
+2025-10-20 13:25:14.553 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {11, 13} {1, 2}
+2025-10-20 13:25:14.568 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:25:14.569 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:25:14.592 DEBUG (MainThread) [zigpy.backups] Adding a new backup NetworkBackup(version=1, backup_time=datetime.datetime(2025, 10, 20, 11, 14, 48, 301739, tzinfo=datetime.timezone.utc), network_info=NetworkInfo(extended_pan_id=13:40:9a:6d:d0:c0:2f:73, pan_id=0xA829, nwk_update_id=0, nwk_manager_id=0x0000, channel=25, channel_mask=<Channels.CHANNEL_25: 33554432>, security_level=5, network_key=Key(key=ac:0a:ae:f5:11:97:8f:d1:bc:e2:d4:64:09:f0:25:a4, tx_counter=1250, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), tc_link_key=Key(key=5a:69:67:42:65:65:41:6c:6c:69:61:6e:63:65:30:39, tx_counter=0, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), key_table=[], children=[], nwk_addresses={}, stack_specific={'zstack': {'tclk_seed': '59bf3deba2c4f65d2fe6651c95b0f20b'}}, metadata={'zstack': {'TransportRev': 2, 'ProductId': 1, 'MajorRel': 2, 'MinorRel': 7, 'MaintRel': 1, 'CodeRevision': 20221226, 'BootloaderBuildType': 0, 'BootloaderRevision': None}}, source='zigpy-znp@0.14.1'), node_info=NodeInfo(nwk=0x0000, ieee=00:12:4b:00:25:8c:ec:61, logical_type=<LogicalType.Coordinator: 0>, model='CC2652', manufacturer='Texas Instruments', version='Z-Stack 20221226'))
+2025-10-20 13:26:07.878 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Ledvance(url='https://api.update.ledvance.com/v1/zigbee/firmwares', manufacturer_ids=(4489, 4364))
+2025-10-20 13:26:07.878 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Sonoff(url=None, manufacturer_ids=(4742,))
+2025-10-20 13:26:07.879 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Inovelli(url=None, manufacturer_ids=(4655,))
+2025-10-20 13:26:07.879 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: ThirdReality(url=None, manufacturer_ids=(4659, 4877, 5127))
+2025-10-20 13:26:07.903 DEBUG (MainThread) [zigpy.appdb] Current database version is v13 (table version v13)
+2025-10-20 13:26:07.906 DEBUG (MainThread) [zigpy.appdb] Loading application state
+2025-10-20 13:26:07.925 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:26:07.925 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:26:07.932 DEBUG (MainThread) [zigpy.quirks.registry] Checking quirks for Texas Instruments Coordinator (00:12:4b:00:25:8c:ec:61)
+2025-10-20 13:26:07.932 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee_io.XBeeSensor'>
+2025-10-20 13:26:07.933 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:26:07.933 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee3_io.XBee3Sensor'>
+2025-10-20 13:26:07.933 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:26:07.933 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.tuya.ts0201.MoesTemperatureHumidtySensorWithScreen'>
+2025-10-20 13:26:07.933 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:26:07.934 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.tag_v4.SmartThingsTagV4'>
+2025-10-20 13:26:07.934 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:26:07.934 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.multi.SmartthingsMultiPurposeSensor'>
+2025-10-20 13:26:07.934 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:26:07.934 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.netvox.z308e3ed.Z308E3ED'>
+2025-10-20 13:26:07.935 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:26:07.935 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.gledopto.soposhgu10.SoposhGU10'>
+2025-10-20 13:26:07.935 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {11, 13} {1, 2}
+2025-10-20 13:26:07.955 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:26:07.955 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:26:07.979 DEBUG (MainThread) [zigpy.backups] Adding a new backup NetworkBackup(version=1, backup_time=datetime.datetime(2025, 10, 20, 11, 14, 48, 301739, tzinfo=datetime.timezone.utc), network_info=NetworkInfo(extended_pan_id=13:40:9a:6d:d0:c0:2f:73, pan_id=0xA829, nwk_update_id=0, nwk_manager_id=0x0000, channel=25, channel_mask=<Channels.CHANNEL_25: 33554432>, security_level=5, network_key=Key(key=ac:0a:ae:f5:11:97:8f:d1:bc:e2:d4:64:09:f0:25:a4, tx_counter=1250, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), tc_link_key=Key(key=5a:69:67:42:65:65:41:6c:6c:69:61:6e:63:65:30:39, tx_counter=0, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), key_table=[], children=[], nwk_addresses={}, stack_specific={'zstack': {'tclk_seed': '59bf3deba2c4f65d2fe6651c95b0f20b'}}, metadata={'zstack': {'TransportRev': 2, 'ProductId': 1, 'MajorRel': 2, 'MinorRel': 7, 'MaintRel': 1, 'CodeRevision': 20221226, 'BootloaderBuildType': 0, 'BootloaderRevision': None}}, source='zigpy-znp@0.14.1'), node_info=NodeInfo(nwk=0x0000, ieee=00:12:4b:00:25:8c:ec:61, logical_type=<LogicalType.Coordinator: 0>, model='CC2652', manufacturer='Texas Instruments', version='Z-Stack 20221226'))
+2025-10-20 13:26:08.989 DEBUG (MainThread) [homeassistant.components.zha] Trigger cache: {'3fd49b59f2fe9c2c02152eaa20101f39': ('00:12:4b:00:25:8c:ec:61', {('device_offline', 'device_offline'): {'device_event_type': 'device_offline'}})}
+2025-10-20 13:26:08.992 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Ledvance(url='https://api.update.ledvance.com/v1/zigbee/firmwares', manufacturer_ids=(4489, 4364))
+2025-10-20 13:26:08.993 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Sonoff(url=None, manufacturer_ids=(4742,))
+2025-10-20 13:26:08.993 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Inovelli(url=None, manufacturer_ids=(4655,))
+2025-10-20 13:26:08.993 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: ThirdReality(url=None, manufacturer_ids=(4659, 4877, 5127))
+2025-10-20 13:26:09.018 DEBUG (MainThread) [zigpy.appdb] Current database version is v13 (table version v13)
+2025-10-20 13:26:09.022 DEBUG (MainThread) [zigpy.appdb] Loading application state
+2025-10-20 13:26:09.041 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:26:09.042 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:26:09.044 DEBUG (MainThread) [zigpy.quirks.registry] Checking quirks for Texas Instruments Coordinator (00:12:4b:00:25:8c:ec:61)
+2025-10-20 13:26:09.044 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee_io.XBeeSensor'>
+2025-10-20 13:26:09.045 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:26:09.045 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee3_io.XBee3Sensor'>
+2025-10-20 13:26:09.045 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:26:09.045 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.tuya.ts0201.MoesTemperatureHumidtySensorWithScreen'>
+2025-10-20 13:26:09.045 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:26:09.046 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.tag_v4.SmartThingsTagV4'>
+2025-10-20 13:26:09.046 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:26:09.046 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.multi.SmartthingsMultiPurposeSensor'>
+2025-10-20 13:26:09.046 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:26:09.046 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.netvox.z308e3ed.Z308E3ED'>
+2025-10-20 13:26:09.047 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:26:09.047 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.gledopto.soposhgu10.SoposhGU10'>
+2025-10-20 13:26:09.047 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {11, 13} {1, 2}
+2025-10-20 13:26:09.088 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:26:09.089 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:26:09.116 DEBUG (MainThread) [zigpy.backups] Adding a new backup NetworkBackup(version=1, backup_time=datetime.datetime(2025, 10, 20, 11, 14, 48, 301739, tzinfo=datetime.timezone.utc), network_info=NetworkInfo(extended_pan_id=13:40:9a:6d:d0:c0:2f:73, pan_id=0xA829, nwk_update_id=0, nwk_manager_id=0x0000, channel=25, channel_mask=<Channels.CHANNEL_25: 33554432>, security_level=5, network_key=Key(key=ac:0a:ae:f5:11:97:8f:d1:bc:e2:d4:64:09:f0:25:a4, tx_counter=1250, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), tc_link_key=Key(key=5a:69:67:42:65:65:41:6c:6c:69:61:6e:63:65:30:39, tx_counter=0, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), key_table=[], children=[], nwk_addresses={}, stack_specific={'zstack': {'tclk_seed': '59bf3deba2c4f65d2fe6651c95b0f20b'}}, metadata={'zstack': {'TransportRev': 2, 'ProductId': 1, 'MajorRel': 2, 'MinorRel': 7, 'MaintRel': 1, 'CodeRevision': 20221226, 'BootloaderBuildType': 0, 'BootloaderRevision': None}}, source='zigpy-znp@0.14.1'), node_info=NodeInfo(nwk=0x0000, ieee=00:12:4b:00:25:8c:ec:61, logical_type=<LogicalType.Coordinator: 0>, model='CC2652', manufacturer='Texas Instruments', version='Z-Stack 20221226'))
+2025-10-20 13:26:09.117 DEBUG (MainThread) [zigpy.serial] Opening a serial connection to 'socket://192.168.50.130:6638' (baudrate=115200, xonxoff=False, rtscts=False)
+2025-10-20 13:26:09.123 DEBUG (MainThread) [zigpy_znp.api] Connection to socket://192.168.50.130:6638 failed, cleaning up
+2025-10-20 13:26:09.123 DEBUG (MainThread) [zha.application.helpers] stopping global updater
+2025-10-20 13:26:09.123 DEBUG (MainThread) [zha.application.helpers] global updater stopped
+2025-10-20 13:26:09.123 DEBUG (MainThread) [zha.application.helpers] stopping device availability checker
+2025-10-20 13:26:09.124 DEBUG (MainThread) [zha.application.helpers] device availability checker stopped
+2025-10-20 13:26:09.124 DEBUG (MainThread) [zha.application.gateway] Shutting down ZHA ControllerApplication
+2025-10-20 13:26:14.564 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Ledvance(url='https://api.update.ledvance.com/v1/zigbee/firmwares', manufacturer_ids=(4489, 4364))
+2025-10-20 13:26:14.565 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Sonoff(url=None, manufacturer_ids=(4742,))
+2025-10-20 13:26:14.565 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Inovelli(url=None, manufacturer_ids=(4655,))
+2025-10-20 13:26:14.565 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: ThirdReality(url=None, manufacturer_ids=(4659, 4877, 5127))
+2025-10-20 13:26:14.591 DEBUG (MainThread) [zigpy.appdb] Current database version is v13 (table version v13)
+2025-10-20 13:26:14.595 DEBUG (MainThread) [zigpy.appdb] Loading application state
+2025-10-20 13:26:14.614 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:26:14.615 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:26:14.620 DEBUG (MainThread) [zigpy.quirks.registry] Checking quirks for Texas Instruments Coordinator (00:12:4b:00:25:8c:ec:61)
+2025-10-20 13:26:14.621 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee_io.XBeeSensor'>
+2025-10-20 13:26:14.621 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:26:14.621 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee3_io.XBee3Sensor'>
+2025-10-20 13:26:14.621 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:26:14.622 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.tuya.ts0201.MoesTemperatureHumidtySensorWithScreen'>
+2025-10-20 13:26:14.622 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:26:14.622 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.tag_v4.SmartThingsTagV4'>
+2025-10-20 13:26:14.622 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:26:14.622 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.multi.SmartthingsMultiPurposeSensor'>
+2025-10-20 13:26:14.623 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:26:14.623 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.netvox.z308e3ed.Z308E3ED'>
+2025-10-20 13:26:14.623 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:26:14.623 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.gledopto.soposhgu10.SoposhGU10'>
+2025-10-20 13:26:14.623 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {11, 13} {1, 2}
+2025-10-20 13:26:14.632 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:26:14.632 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:26:14.662 DEBUG (MainThread) [zigpy.backups] Adding a new backup NetworkBackup(version=1, backup_time=datetime.datetime(2025, 10, 20, 11, 14, 48, 301739, tzinfo=datetime.timezone.utc), network_info=NetworkInfo(extended_pan_id=13:40:9a:6d:d0:c0:2f:73, pan_id=0xA829, nwk_update_id=0, nwk_manager_id=0x0000, channel=25, channel_mask=<Channels.CHANNEL_25: 33554432>, security_level=5, network_key=Key(key=ac:0a:ae:f5:11:97:8f:d1:bc:e2:d4:64:09:f0:25:a4, tx_counter=1250, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), tc_link_key=Key(key=5a:69:67:42:65:65:41:6c:6c:69:61:6e:63:65:30:39, tx_counter=0, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), key_table=[], children=[], nwk_addresses={}, stack_specific={'zstack': {'tclk_seed': '59bf3deba2c4f65d2fe6651c95b0f20b'}}, metadata={'zstack': {'TransportRev': 2, 'ProductId': 1, 'MajorRel': 2, 'MinorRel': 7, 'MaintRel': 1, 'CodeRevision': 20221226, 'BootloaderBuildType': 0, 'BootloaderRevision': None}}, source='zigpy-znp@0.14.1'), node_info=NodeInfo(nwk=0x0000, ieee=00:12:4b:00:25:8c:ec:61, logical_type=<LogicalType.Coordinator: 0>, model='CC2652', manufacturer='Texas Instruments', version='Z-Stack 20221226'))
+2025-10-20 13:26:15.674 DEBUG (MainThread) [homeassistant.components.zha] Trigger cache: {'3fd49b59f2fe9c2c02152eaa20101f39': ('00:12:4b:00:25:8c:ec:61', {('device_offline', 'device_offline'): {'device_event_type': 'device_offline'}})}
+2025-10-20 13:26:15.677 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Ledvance(url='https://api.update.ledvance.com/v1/zigbee/firmwares', manufacturer_ids=(4489, 4364))
+2025-10-20 13:26:15.677 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Sonoff(url=None, manufacturer_ids=(4742,))
+2025-10-20 13:26:15.677 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Inovelli(url=None, manufacturer_ids=(4655,))
+2025-10-20 13:26:15.678 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: ThirdReality(url=None, manufacturer_ids=(4659, 4877, 5127))
+2025-10-20 13:26:15.701 DEBUG (MainThread) [zigpy.appdb] Current database version is v13 (table version v13)
+2025-10-20 13:26:15.705 DEBUG (MainThread) [zigpy.appdb] Loading application state
+2025-10-20 13:26:15.723 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:26:15.724 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:26:15.728 DEBUG (MainThread) [zigpy.quirks.registry] Checking quirks for Texas Instruments Coordinator (00:12:4b:00:25:8c:ec:61)
+2025-10-20 13:26:15.729 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee_io.XBeeSensor'>
+2025-10-20 13:26:15.729 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:26:15.729 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee3_io.XBee3Sensor'>
+2025-10-20 13:26:15.729 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:26:15.730 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.tuya.ts0201.MoesTemperatureHumidtySensorWithScreen'>
+2025-10-20 13:26:15.730 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:26:15.730 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.tag_v4.SmartThingsTagV4'>
+2025-10-20 13:26:15.730 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:26:15.730 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.multi.SmartthingsMultiPurposeSensor'>
+2025-10-20 13:26:15.731 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:26:15.731 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.netvox.z308e3ed.Z308E3ED'>
+2025-10-20 13:26:15.731 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:26:15.731 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.gledopto.soposhgu10.SoposhGU10'>
+2025-10-20 13:26:15.731 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {11, 13} {1, 2}
+2025-10-20 13:26:15.747 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:26:15.747 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:26:15.775 DEBUG (MainThread) [zigpy.backups] Adding a new backup NetworkBackup(version=1, backup_time=datetime.datetime(2025, 10, 20, 11, 14, 48, 301739, tzinfo=datetime.timezone.utc), network_info=NetworkInfo(extended_pan_id=13:40:9a:6d:d0:c0:2f:73, pan_id=0xA829, nwk_update_id=0, nwk_manager_id=0x0000, channel=25, channel_mask=<Channels.CHANNEL_25: 33554432>, security_level=5, network_key=Key(key=ac:0a:ae:f5:11:97:8f:d1:bc:e2:d4:64:09:f0:25:a4, tx_counter=1250, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), tc_link_key=Key(key=5a:69:67:42:65:65:41:6c:6c:69:61:6e:63:65:30:39, tx_counter=0, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), key_table=[], children=[], nwk_addresses={}, stack_specific={'zstack': {'tclk_seed': '59bf3deba2c4f65d2fe6651c95b0f20b'}}, metadata={'zstack': {'TransportRev': 2, 'ProductId': 1, 'MajorRel': 2, 'MinorRel': 7, 'MaintRel': 1, 'CodeRevision': 20221226, 'BootloaderBuildType': 0, 'BootloaderRevision': None}}, source='zigpy-znp@0.14.1'), node_info=NodeInfo(nwk=0x0000, ieee=00:12:4b:00:25:8c:ec:61, logical_type=<LogicalType.Coordinator: 0>, model='CC2652', manufacturer='Texas Instruments', version='Z-Stack 20221226'))
+2025-10-20 13:26:15.776 DEBUG (MainThread) [zigpy.serial] Opening a serial connection to 'socket://192.168.50.130:6638' (baudrate=115200, xonxoff=False, rtscts=False)
+2025-10-20 13:26:15.781 DEBUG (MainThread) [zigpy_znp.api] Connection to socket://192.168.50.130:6638 failed, cleaning up
+2025-10-20 13:26:15.782 DEBUG (MainThread) [zha.application.helpers] stopping global updater
+2025-10-20 13:26:15.782 DEBUG (MainThread) [zha.application.helpers] global updater stopped
+2025-10-20 13:26:15.782 DEBUG (MainThread) [zha.application.helpers] stopping device availability checker
+2025-10-20 13:26:15.782 DEBUG (MainThread) [zha.application.helpers] device availability checker stopped
+2025-10-20 13:26:15.782 DEBUG (MainThread) [zha.application.gateway] Shutting down ZHA ControllerApplication
+2025-10-20 13:26:26.189 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Ledvance(url='https://api.update.ledvance.com/v1/zigbee/firmwares', manufacturer_ids=(4489, 4364))
+2025-10-20 13:26:26.189 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Sonoff(url=None, manufacturer_ids=(4742,))
+2025-10-20 13:26:26.189 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Inovelli(url=None, manufacturer_ids=(4655,))
+2025-10-20 13:26:26.190 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: ThirdReality(url=None, manufacturer_ids=(4659, 4877, 5127))
+2025-10-20 13:26:26.219 DEBUG (MainThread) [zigpy.appdb] Current database version is v13 (table version v13)
+2025-10-20 13:26:26.223 DEBUG (MainThread) [zigpy.appdb] Loading application state
+2025-10-20 13:26:26.243 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:26:26.243 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:26:26.249 DEBUG (MainThread) [zigpy.quirks.registry] Checking quirks for Texas Instruments Coordinator (00:12:4b:00:25:8c:ec:61)
+2025-10-20 13:26:26.250 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee_io.XBeeSensor'>
+2025-10-20 13:26:26.250 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:26:26.250 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee3_io.XBee3Sensor'>
+2025-10-20 13:26:26.250 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:26:26.251 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.tuya.ts0201.MoesTemperatureHumidtySensorWithScreen'>
+2025-10-20 13:26:26.251 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:26:26.251 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.tag_v4.SmartThingsTagV4'>
+2025-10-20 13:26:26.251 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:26:26.251 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.multi.SmartthingsMultiPurposeSensor'>
+2025-10-20 13:26:26.252 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:26:26.252 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.netvox.z308e3ed.Z308E3ED'>
+2025-10-20 13:26:26.252 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:26:26.252 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.gledopto.soposhgu10.SoposhGU10'>
+2025-10-20 13:26:26.252 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {11, 13} {1, 2}
+2025-10-20 13:26:26.261 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:26:26.261 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:26:26.292 DEBUG (MainThread) [zigpy.backups] Adding a new backup NetworkBackup(version=1, backup_time=datetime.datetime(2025, 10, 20, 11, 14, 48, 301739, tzinfo=datetime.timezone.utc), network_info=NetworkInfo(extended_pan_id=13:40:9a:6d:d0:c0:2f:73, pan_id=0xA829, nwk_update_id=0, nwk_manager_id=0x0000, channel=25, channel_mask=<Channels.CHANNEL_25: 33554432>, security_level=5, network_key=Key(key=ac:0a:ae:f5:11:97:8f:d1:bc:e2:d4:64:09:f0:25:a4, tx_counter=1250, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), tc_link_key=Key(key=5a:69:67:42:65:65:41:6c:6c:69:61:6e:63:65:30:39, tx_counter=0, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), key_table=[], children=[], nwk_addresses={}, stack_specific={'zstack': {'tclk_seed': '59bf3deba2c4f65d2fe6651c95b0f20b'}}, metadata={'zstack': {'TransportRev': 2, 'ProductId': 1, 'MajorRel': 2, 'MinorRel': 7, 'MaintRel': 1, 'CodeRevision': 20221226, 'BootloaderBuildType': 0, 'BootloaderRevision': None}}, source='zigpy-znp@0.14.1'), node_info=NodeInfo(nwk=0x0000, ieee=00:12:4b:00:25:8c:ec:61, logical_type=<LogicalType.Coordinator: 0>, model='CC2652', manufacturer='Texas Instruments', version='Z-Stack 20221226'))
+2025-10-20 13:26:27.301 DEBUG (MainThread) [homeassistant.components.zha] Trigger cache: {'3fd49b59f2fe9c2c02152eaa20101f39': ('00:12:4b:00:25:8c:ec:61', {('device_offline', 'device_offline'): {'device_event_type': 'device_offline'}})}
+2025-10-20 13:26:27.304 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Ledvance(url='https://api.update.ledvance.com/v1/zigbee/firmwares', manufacturer_ids=(4489, 4364))
+2025-10-20 13:26:27.304 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Sonoff(url=None, manufacturer_ids=(4742,))
+2025-10-20 13:26:27.304 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Inovelli(url=None, manufacturer_ids=(4655,))
+2025-10-20 13:26:27.305 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: ThirdReality(url=None, manufacturer_ids=(4659, 4877, 5127))
+2025-10-20 13:26:27.327 DEBUG (MainThread) [zigpy.appdb] Current database version is v13 (table version v13)
+2025-10-20 13:26:27.332 DEBUG (MainThread) [zigpy.appdb] Loading application state
+2025-10-20 13:26:27.355 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:26:27.355 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:26:27.361 DEBUG (MainThread) [zigpy.quirks.registry] Checking quirks for Texas Instruments Coordinator (00:12:4b:00:25:8c:ec:61)
+2025-10-20 13:26:27.362 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee_io.XBeeSensor'>
+2025-10-20 13:26:27.362 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:26:27.362 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee3_io.XBee3Sensor'>
+2025-10-20 13:26:27.362 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:26:27.363 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.tuya.ts0201.MoesTemperatureHumidtySensorWithScreen'>
+2025-10-20 13:26:27.363 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:26:27.363 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.tag_v4.SmartThingsTagV4'>
+2025-10-20 13:26:27.363 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:26:27.364 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.multi.SmartthingsMultiPurposeSensor'>
+2025-10-20 13:26:27.364 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:26:27.364 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.netvox.z308e3ed.Z308E3ED'>
+2025-10-20 13:26:27.365 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:26:27.365 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.gledopto.soposhgu10.SoposhGU10'>
+2025-10-20 13:26:27.365 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {11, 13} {1, 2}
+2025-10-20 13:26:27.382 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:26:27.382 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:26:27.407 DEBUG (MainThread) [zigpy.backups] Adding a new backup NetworkBackup(version=1, backup_time=datetime.datetime(2025, 10, 20, 11, 14, 48, 301739, tzinfo=datetime.timezone.utc), network_info=NetworkInfo(extended_pan_id=13:40:9a:6d:d0:c0:2f:73, pan_id=0xA829, nwk_update_id=0, nwk_manager_id=0x0000, channel=25, channel_mask=<Channels.CHANNEL_25: 33554432>, security_level=5, network_key=Key(key=ac:0a:ae:f5:11:97:8f:d1:bc:e2:d4:64:09:f0:25:a4, tx_counter=1250, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), tc_link_key=Key(key=5a:69:67:42:65:65:41:6c:6c:69:61:6e:63:65:30:39, tx_counter=0, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), key_table=[], children=[], nwk_addresses={}, stack_specific={'zstack': {'tclk_seed': '59bf3deba2c4f65d2fe6651c95b0f20b'}}, metadata={'zstack': {'TransportRev': 2, 'ProductId': 1, 'MajorRel': 2, 'MinorRel': 7, 'MaintRel': 1, 'CodeRevision': 20221226, 'BootloaderBuildType': 0, 'BootloaderRevision': None}}, source='zigpy-znp@0.14.1'), node_info=NodeInfo(nwk=0x0000, ieee=00:12:4b:00:25:8c:ec:61, logical_type=<LogicalType.Coordinator: 0>, model='CC2652', manufacturer='Texas Instruments', version='Z-Stack 20221226'))
+2025-10-20 13:26:27.408 DEBUG (MainThread) [zigpy.serial] Opening a serial connection to 'socket://192.168.50.130:6638' (baudrate=115200, xonxoff=False, rtscts=False)
+2025-10-20 13:26:27.413 DEBUG (MainThread) [zigpy_znp.api] Connection to socket://192.168.50.130:6638 failed, cleaning up
+2025-10-20 13:26:27.414 DEBUG (MainThread) [zha.application.helpers] stopping global updater
+2025-10-20 13:26:27.414 DEBUG (MainThread) [zha.application.helpers] global updater stopped
+2025-10-20 13:26:27.414 DEBUG (MainThread) [zha.application.helpers] stopping device availability checker
+2025-10-20 13:26:27.414 DEBUG (MainThread) [zha.application.helpers] device availability checker stopped
+2025-10-20 13:26:27.414 DEBUG (MainThread) [zha.application.gateway] Shutting down ZHA ControllerApplication
+2025-10-20 13:26:47.752 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Ledvance(url='https://api.update.ledvance.com/v1/zigbee/firmwares', manufacturer_ids=(4489, 4364))
+2025-10-20 13:26:47.753 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Sonoff(url=None, manufacturer_ids=(4742,))
+2025-10-20 13:26:47.753 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Inovelli(url=None, manufacturer_ids=(4655,))
+2025-10-20 13:26:47.753 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: ThirdReality(url=None, manufacturer_ids=(4659, 4877, 5127))
+2025-10-20 13:26:47.783 DEBUG (MainThread) [zigpy.appdb] Current database version is v13 (table version v13)
+2025-10-20 13:26:47.787 DEBUG (MainThread) [zigpy.appdb] Loading application state
+2025-10-20 13:26:47.810 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:26:47.811 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:26:47.813 DEBUG (MainThread) [zigpy.quirks.registry] Checking quirks for Texas Instruments Coordinator (00:12:4b:00:25:8c:ec:61)
+2025-10-20 13:26:47.813 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee_io.XBeeSensor'>
+2025-10-20 13:26:47.814 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:26:47.814 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.xbee.xbee3_io.XBee3Sensor'>
+2025-10-20 13:26:47.814 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {232, 230} {1, 2}
+2025-10-20 13:26:47.814 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.tuya.ts0201.MoesTemperatureHumidtySensorWithScreen'>
+2025-10-20 13:26:47.814 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:26:47.815 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.tag_v4.SmartThingsTagV4'>
+2025-10-20 13:26:47.815 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:26:47.815 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.smartthings.multi.SmartthingsMultiPurposeSensor'>
+2025-10-20 13:26:47.815 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:26:47.815 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.netvox.z308e3ed.Z308E3ED'>
+2025-10-20 13:26:47.816 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {1} {1, 2}
+2025-10-20 13:26:47.816 DEBUG (MainThread) [zigpy.quirks.registry] Considering <class 'zhaquirks.gledopto.soposhgu10.SoposhGU10'>
+2025-10-20 13:26:47.816 DEBUG (MainThread) [zigpy.quirks] Fail because endpoint list mismatch: {11, 13} {1, 2}
+2025-10-20 13:26:47.832 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 5 value: Coordinator
+2025-10-20 13:26:47.833 DEBUG (MainThread) [zigpy.appdb] [0x0000:1:0x0000] Attribute id: 4 value: Texas Instruments
+2025-10-20 13:26:47.861 DEBUG (MainThread) [zigpy.backups] Adding a new backup NetworkBackup(version=1, backup_time=datetime.datetime(2025, 10, 20, 11, 14, 48, 301739, tzinfo=datetime.timezone.utc), network_info=NetworkInfo(extended_pan_id=13:40:9a:6d:d0:c0:2f:73, pan_id=0xA829, nwk_update_id=0, nwk_manager_id=0x0000, channel=25, channel_mask=<Channels.CHANNEL_25: 33554432>, security_level=5, network_key=Key(key=ac:0a:ae:f5:11:97:8f:d1:bc:e2:d4:64:09:f0:25:a4, tx_counter=1250, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), tc_link_key=Key(key=5a:69:67:42:65:65:41:6c:6c:69:61:6e:63:65:30:39, tx_counter=0, rx_counter=0, seq=0, partner_ieee=00:12:4b:00:25:8c:ec:61), key_table=[], children=[], nwk_addresses={}, stack_specific={'zstack': {'tclk_seed': '59bf3deba2c4f65d2fe6651c95b0f20b'}}, metadata={'zstack': {'TransportRev': 2, 'ProductId': 1, 'MajorRel': 2, 'MinorRel': 7, 'MaintRel': 1, 'CodeRevision': 20221226, 'BootloaderBuildType': 0, 'BootloaderRevision': None}}, source='zigpy-znp@0.14.1'), node_info=NodeInfo(nwk=0x0000, ieee=00:12:4b:00:25:8c:ec:61, logical_type=<LogicalType.Coordinator: 0>, model='CC2652', manufacturer='Texas Instruments', version='Z-Stack 20221226'))
+2025-10-20 13:26:54.762 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Ledvance(url='https://api.update.ledvance.com/v1/zigbee/firmwares', manufacturer_ids=(4489, 4364))
+2025-10-20 13:26:54.762 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Sonoff(url=None, manufacturer_ids=(4742,))
+2025-10-20 13:26:54.763 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Inovelli(url=None, manufacturer_ids=(4655,))
+2025-10-20 13:26:54.763 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: ThirdReality(url=None, manufacturer_ids=(4659, 4877, 5127))
+2025-10-20 13:26:54.763 DEBUG (MainThread) [zigpy.serial] Opening a serial connection to 'socket://192.168.50.130:6638' (baudrate=115200, xonxoff=False, rtscts=False)
+2025-10-20 13:26:54.772 DEBUG (MainThread) [zigpy_znp.api] Connection to socket://192.168.50.130:6638 failed, cleaning up
+2025-10-20 13:26:55.773 ERROR (MainThread) [aiohttp.server] Error handling request from 192.168.50.9
+Traceback (most recent call last):
+  File "/usr/src/homeassistant/homeassistant/components/zha/radio_manager.py", line 206, in create_zigpy_app
+    await app.connect()
+  File "/usr/local/lib/python3.13/site-packages/zigpy_znp/zigbee/application.py", line 73, in connect
+    await znp.connect()
+  File "/usr/local/lib/python3.13/site-packages/zigpy_znp/api.py", line 737, in connect
+    self._uart = await uart.connect(self._config[conf.CONF_DEVICE], self)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/zigpy_znp/uart.py", line 148, in connect
+    _, protocol = await zigpy.serial.create_serial_connection(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/usr/local/lib/python3.13/site-packages/zigpy/serial.py", line 117, in create_serial_connection
+    transport, protocol = await loop.create_connection(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/usr/local/lib/python3.13/asyncio/base_events.py", line 1171, in create_connection
+    raise exceptions[0]
+  File "/usr/local/lib/python3.13/asyncio/base_events.py", line 1146, in create_connection
+    sock = await self._connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+        exceptions, addrinfo, laddr_infos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/asyncio/base_events.py", line 1045, in _connect_sock
+    await self.sock_connect(sock, address)
+  File "/usr/local/lib/python3.13/asyncio/selector_events.py", line 641, in sock_connect
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.13/asyncio/selector_events.py", line 681, in _sock_connect_cb
+    raise OSError(err, f'Connect call failed {address}')
+ConnectionRefusedError: [Errno 111] Connect call failed ('192.168.50.130', 6638)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/site-packages/aiohttp/web_protocol.py", line 510, in _handle_request
+    resp = await request_handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/aiohttp/web_app.py", line 569, in _handle
+    return await handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/aiohttp/web_middlewares.py", line 117, in impl
+    return await handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/security_filter.py", line 92, in security_filter_middleware
+    return await handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/forwarded.py", line 83, in forwarded_middleware
+    return await handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/request_context.py", line 26, in request_context_middleware
+    return await handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/ban.py", line 86, in ban_middleware
+    return await handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/auth.py", line 242, in auth_middleware
+    return await handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/headers.py", line 41, in headers_middleware
+    response = await handler(request)
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/helpers/http.py", line 73, in handle
+    result = await handler(request, **request.match_info)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/decorators.py", line 83, in with_admin
+    return await func(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/config/config_entries.py", line 225, in post
+    return await super().post(request, flow_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/data_validator.py", line 74, in wrapper
+    return await method(view, request, data, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/helpers/data_entry_flow.py", line 121, in post
+    result = await self._flow_mgr.async_configure(flow_id, data)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/data_entry_flow.py", line 346, in async_configure
+    result = await self._async_configure(flow_id, user_input)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/data_entry_flow.py", line 389, in _async_configure
+    result = await self._async_handle_step(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        flow, user_input["next_step_id"], None
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/src/homeassistant/homeassistant/data_entry_flow.py", line 497, in _async_handle_step
+    result: _FlowResultT = await getattr(flow, method)(user_input)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/zha/config_flow.py", line 414, in async_step_setup_strategy_recommended
+    return await self.async_step_form_new_network()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/zha/config_flow.py", line 546, in async_step_form_new_network
+    await self._radio_mgr.async_form_network()
+  File "/usr/src/homeassistant/homeassistant/components/zha/radio_manager.py", line 333, in async_form_network
+    async with self.create_zigpy_app() as app:
+               ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/zha/radio_manager.py", line 208, in create_zigpy_app
+    raise HomeAssistantError(
+        f"Failed to connect to Zigbee adapter: {error}"
+    ) from error
+homeassistant.exceptions.HomeAssistantError: Failed to connect to Zigbee adapter: [Errno 111] Connect call failed ('192.168.50.130', 6638)
+2025-10-20 13:27:03.914 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Ledvance(url='https://api.update.ledvance.com/v1/zigbee/firmwares', manufacturer_ids=(4489, 4364))
+2025-10-20 13:27:03.915 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Sonoff(url=None, manufacturer_ids=(4742,))
+2025-10-20 13:27:03.915 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Inovelli(url=None, manufacturer_ids=(4655,))
+2025-10-20 13:27:03.915 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: ThirdReality(url=None, manufacturer_ids=(4659, 4877, 5127))
+2025-10-20 13:27:03.916 DEBUG (MainThread) [zigpy.serial] Opening a serial connection to 'socket://192.168.50.130:6638' (baudrate=115200, xonxoff=False, rtscts=False)
+2025-10-20 13:27:03.922 DEBUG (MainThread) [zigpy_znp.api] Connection to socket://192.168.50.130:6638 failed, cleaning up
+2025-10-20 13:27:04.925 ERROR (MainThread) [aiohttp.server] Error handling request from 192.168.50.9
+Traceback (most recent call last):
+  File "/usr/src/homeassistant/homeassistant/components/zha/radio_manager.py", line 206, in create_zigpy_app
+    await app.connect()
+  File "/usr/local/lib/python3.13/site-packages/zigpy_znp/zigbee/application.py", line 73, in connect
+    await znp.connect()
+  File "/usr/local/lib/python3.13/site-packages/zigpy_znp/api.py", line 737, in connect
+    self._uart = await uart.connect(self._config[conf.CONF_DEVICE], self)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/zigpy_znp/uart.py", line 148, in connect
+    _, protocol = await zigpy.serial.create_serial_connection(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/usr/local/lib/python3.13/site-packages/zigpy/serial.py", line 117, in create_serial_connection
+    transport, protocol = await loop.create_connection(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/usr/local/lib/python3.13/asyncio/base_events.py", line 1171, in create_connection
+    raise exceptions[0]
+  File "/usr/local/lib/python3.13/asyncio/base_events.py", line 1146, in create_connection
+    sock = await self._connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+        exceptions, addrinfo, laddr_infos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/asyncio/base_events.py", line 1045, in _connect_sock
+    await self.sock_connect(sock, address)
+  File "/usr/local/lib/python3.13/asyncio/selector_events.py", line 641, in sock_connect
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.13/asyncio/selector_events.py", line 681, in _sock_connect_cb
+    raise OSError(err, f'Connect call failed {address}')
+ConnectionRefusedError: [Errno 111] Connect call failed ('192.168.50.130', 6638)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/site-packages/aiohttp/web_protocol.py", line 510, in _handle_request
+    resp = await request_handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/aiohttp/web_app.py", line 569, in _handle
+    return await handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/aiohttp/web_middlewares.py", line 117, in impl
+    return await handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/security_filter.py", line 92, in security_filter_middleware
+    return await handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/forwarded.py", line 83, in forwarded_middleware
+    return await handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/request_context.py", line 26, in request_context_middleware
+    return await handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/ban.py", line 86, in ban_middleware
+    return await handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/auth.py", line 242, in auth_middleware
+    return await handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/headers.py", line 41, in headers_middleware
+    response = await handler(request)
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/helpers/http.py", line 73, in handle
+    result = await handler(request, **request.match_info)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/decorators.py", line 83, in with_admin
+    return await func(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/config/config_entries.py", line 225, in post
+    return await super().post(request, flow_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/data_validator.py", line 74, in wrapper
+    return await method(view, request, data, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/helpers/data_entry_flow.py", line 121, in post
+    result = await self._flow_mgr.async_configure(flow_id, data)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/data_entry_flow.py", line 346, in async_configure
+    result = await self._async_configure(flow_id, user_input)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/data_entry_flow.py", line 389, in _async_configure
+    result = await self._async_handle_step(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        flow, user_input["next_step_id"], None
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/src/homeassistant/homeassistant/data_entry_flow.py", line 497, in _async_handle_step
+    result: _FlowResultT = await getattr(flow, method)(user_input)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/zha/config_flow.py", line 420, in async_step_setup_strategy_advanced
+    return await self.async_step_choose_formation_strategy()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/zha/config_flow.py", line 490, in async_step_choose_formation_strategy
+    await self._radio_mgr.async_load_network_settings()
+  File "/usr/src/homeassistant/homeassistant/components/zha/radio_manager.py", line 304, in async_load_network_settings
+    async with self.create_zigpy_app() as app:
+               ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/zha/radio_manager.py", line 208, in create_zigpy_app
+    raise HomeAssistantError(
+        f"Failed to connect to Zigbee adapter: {error}"
+    ) from error
+homeassistant.exceptions.HomeAssistantError: Failed to connect to Zigbee adapter: [Errno 111] Connect call failed ('192.168.50.130', 6638)
+2025-10-20 13:30:40.797 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Ledvance(url='https://api.update.ledvance.com/v1/zigbee/firmwares', manufacturer_ids=(4489, 4364))
+2025-10-20 13:30:40.797 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Sonoff(url=None, manufacturer_ids=(4742,))
+2025-10-20 13:30:40.798 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: Inovelli(url=None, manufacturer_ids=(4655,))
+2025-10-20 13:30:40.798 DEBUG (MainThread) [zigpy.ota] Registering new OTA provider: ThirdReality(url=None, manufacturer_ids=(4659, 4877, 5127))
+2025-10-20 13:30:40.798 DEBUG (MainThread) [zigpy.serial] Opening a serial connection to 'socket://192.168.50.130:6638' (baudrate=115200, xonxoff=False, rtscts=False)
+2025-10-20 13:30:40.805 DEBUG (MainThread) [zigpy_znp.api] Connection to socket://192.168.50.130:6638 failed, cleaning up
+2025-10-20 13:30:41.807 ERROR (MainThread) [aiohttp.server] Error handling request from 192.168.50.9
+Traceback (most recent call last):
+  File "/usr/src/homeassistant/homeassistant/components/zha/radio_manager.py", line 206, in create_zigpy_app
+    await app.connect()
+  File "/usr/local/lib/python3.13/site-packages/zigpy_znp/zigbee/application.py", line 73, in connect
+    await znp.connect()
+  File "/usr/local/lib/python3.13/site-packages/zigpy_znp/api.py", line 737, in connect
+    self._uart = await uart.connect(self._config[conf.CONF_DEVICE], self)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/zigpy_znp/uart.py", line 148, in connect
+    _, protocol = await zigpy.serial.create_serial_connection(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/usr/local/lib/python3.13/site-packages/zigpy/serial.py", line 117, in create_serial_connection
+    transport, protocol = await loop.create_connection(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/usr/local/lib/python3.13/asyncio/base_events.py", line 1171, in create_connection
+    raise exceptions[0]
+  File "/usr/local/lib/python3.13/asyncio/base_events.py", line 1146, in create_connection
+    sock = await self._connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+        exceptions, addrinfo, laddr_infos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/asyncio/base_events.py", line 1045, in _connect_sock
+    await self.sock_connect(sock, address)
+  File "/usr/local/lib/python3.13/asyncio/selector_events.py", line 641, in sock_connect
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.13/asyncio/selector_events.py", line 681, in _sock_connect_cb
+    raise OSError(err, f'Connect call failed {address}')
+ConnectionRefusedError: [Errno 111] Connect call failed ('192.168.50.130', 6638)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/site-packages/aiohttp/web_protocol.py", line 510, in _handle_request
+    resp = await request_handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/aiohttp/web_app.py", line 569, in _handle
+    return await handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/aiohttp/web_middlewares.py", line 117, in impl
+    return await handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/security_filter.py", line 92, in security_filter_middleware
+    return await handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/forwarded.py", line 83, in forwarded_middleware
+    return await handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/request_context.py", line 26, in request_context_middleware
+    return await handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/ban.py", line 86, in ban_middleware
+    return await handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/auth.py", line 242, in auth_middleware
+    return await handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/headers.py", line 41, in headers_middleware
+    response = await handler(request)
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/helpers/http.py", line 73, in handle
+    result = await handler(request, **request.match_info)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/decorators.py", line 83, in with_admin
+    return await func(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/config/config_entries.py", line 225, in post
+    return await super().post(request, flow_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/data_validator.py", line 74, in wrapper
+    return await method(view, request, data, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/helpers/data_entry_flow.py", line 121, in post
+    result = await self._flow_mgr.async_configure(flow_id, data)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/data_entry_flow.py", line 346, in async_configure
+    result = await self._async_configure(flow_id, user_input)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/data_entry_flow.py", line 389, in _async_configure
+    result = await self._async_handle_step(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        flow, user_input["next_step_id"], None
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/src/homeassistant/homeassistant/data_entry_flow.py", line 497, in _async_handle_step
+    result: _FlowResultT = await getattr(flow, method)(user_input)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/zha/config_flow.py", line 420, in async_step_setup_strategy_advanced
+    return await self.async_step_choose_formation_strategy()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/zha/config_flow.py", line 490, in async_step_choose_formation_strategy
+    await self._radio_mgr.async_load_network_settings()
+  File "/usr/src/homeassistant/homeassistant/components/zha/radio_manager.py", line 304, in async_load_network_settings
+    async with self.create_zigpy_app() as app:
+               ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/zha/radio_manager.py", line 208, in create_zigpy_app
+    raise HomeAssistantError(
+        f"Failed to connect to Zigbee adapter: {error}"
+    ) from error
+homeassistant.exceptions.HomeAssistantError: Failed to connect to Zigbee adapter: [Errno 111] Connect call failed ('192.168.50.130', 6638)
+2025-10-20 13:34:09.947 WARNING (MainThread) [homeassistant.components.hassio.coordinator] Could not fetch info for core_mosquitto: Timeout connecting to Supervisor
+2025-10-20 13:34:12.118 ERROR (MainThread) [homeassistant.components.hassio.handler] Timeout on /core/info request
+2025-10-20 13:34:12.171 ERROR (MainThread) [homeassistant.components.hassio.handler] Timeout on /supervisor/info request
+2025-10-20 13:34:12.302 ERROR (MainThread) [homeassistant.components.hassio.handler] Timeout on /os/info request
+2025-10-20 13:34:12.335 WARNING (MainThread) [homeassistant.components.hassio] Can't read Supervisor data: 
+2025-10-20 13:38:52.488 WARNING (Thread-31 (_do_shutdown)) [homeassistant.util.executor] Thread[SyncWorker_3] is still running at shutdown: File "/usr/local/lib/python3.13/threading.py", line 1014, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/local/lib/python3.13/threading.py", line 1047, in _bootstrap_inner
+    self._delete()
+  File "/usr/local/lib/python3.13/threading.py", line 998, in run
+    del self._target, self._args, self._kwargs
+  File "/usr/local/lib/python3.13/concurrent/futures/thread.py", line 110, in _worker
+    return

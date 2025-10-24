@@ -4,219 +4,694 @@
   "key": "core.restore_state",
   "data": [
     {
-      "state": {"entity_id":"update.home_assistant_supervisor_update","state":"off","attributes":{"auto_update":true,"display_precision":0,"installed_version":"2025.10.0","in_progress":false,"latest_version":"2025.10.0","release_summary":null,"release_url":"https://github.com/home-assistant/supervisor/releases/tag/2025.10.0","skipped_version":null,"title":"Home Assistant Supervisor","update_percentage":null,"entity_picture":"https://brands.home-assistant.io/hassio/icon.png","friendly_name":"Home Assistant Supervisor Uppdatering","supported_features":1},"last_changed":"2025-10-17T06:44:55.743085+00:00","last_reported":"2025-10-17T06:44:55.743085+00:00","last_updated":"2025-10-17T06:44:55.743085+00:00","context":{"id":"01K7REM49ZWFJ8GKQZFD8FR194","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"conversation.home_assistant","state":"2025-10-17T05:46:57.466781+00:00","attributes":{"friendly_name":"Home Assistant","supported_features":1},"last_changed":"2025-10-20T11:41:31.618726+00:00","last_reported":"2025-10-20T11:41:31.618726+00:00","last_updated":"2025-10-20T11:41:31.618726+00:00","context":{"id":"01K80PSC324DE48VNJHC4SVGMB","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
     },
     {
-      "state": {"entity_id":"update.home_assistant_core_update","state":"off","attributes":{"auto_update":false,"display_precision":0,"installed_version":"2025.10.2","in_progress":false,"latest_version":"2025.10.2","release_summary":null,"release_url":"https://www.home-assistant.io/latest-release-notes/","skipped_version":null,"title":"Home Assistant Core","update_percentage":null,"entity_picture":"https://brands.home-assistant.io/homeassistant/icon.png","friendly_name":"Home Assistant Core Uppdatering","supported_features":11},"last_changed":"2025-10-17T06:44:55.744653+00:00","last_reported":"2025-10-17T06:44:55.744653+00:00","last_updated":"2025-10-17T06:44:55.744653+00:00","context":{"id":"01K7REM4A0ZQX7XXXMZVTC67B9","parent_id":null,"user_id":null}},
-      "extra_data": null,
-      "last_seen": "2025-10-17T08:31:44.636046+00:00"
-    },
-    {
-      "state": {"entity_id":"update.advanced_ssh_web_terminal_uppdatering","state":"off","attributes":{"auto_update":false,"display_precision":0,"installed_version":"21.0.4","in_progress":false,"latest_version":"21.0.4","release_summary":null,"release_url":null,"skipped_version":null,"title":"Advanced SSH & Web Terminal","update_percentage":null,"entity_picture":"/api/hassio/addons/a0d7b954_ssh/icon","friendly_name":"Advanced SSH & Web Terminal Uppdatering","supported_features":25},"last_changed":"2025-10-17T06:44:55.745759+00:00","last_reported":"2025-10-17T06:44:55.745759+00:00","last_updated":"2025-10-17T06:44:55.745759+00:00","context":{"id":"01K7REM4A1NJ9Z212XMPNEEM53","parent_id":null,"user_id":null}},
-      "extra_data": null,
-      "last_seen": "2025-10-17T08:31:44.636046+00:00"
-    },
-    {
-      "state": {"entity_id":"update.home_assistant_operating_system_update","state":"off","attributes":{"auto_update":false,"display_precision":0,"installed_version":"16.2","in_progress":false,"latest_version":"16.2","release_summary":null,"release_url":"https://github.com/home-assistant/operating-system/releases/tag/16.2","skipped_version":null,"title":"Home Assistant Operating System","update_percentage":null,"entity_picture":"https://brands.home-assistant.io/homeassistant/icon.png","friendly_name":"Home Assistant Operating System Uppdatering","supported_features":11},"last_changed":"2025-10-17T06:44:55.746770+00:00","last_reported":"2025-10-17T06:44:55.746770+00:00","last_updated":"2025-10-17T06:44:55.746770+00:00","context":{"id":"01K7REM4A2JWXXMAZP88PAQNQA","parent_id":null,"user_id":null}},
-      "extra_data": null,
-      "last_seen": "2025-10-17T08:31:44.636046+00:00"
-    },
-    {
-      "state": {"entity_id":"conversation.home_assistant","state":"2025-10-17T05:46:57.466781+00:00","attributes":{"friendly_name":"Home Assistant","supported_features":1},"last_changed":"2025-10-17T06:46:14.150651+00:00","last_reported":"2025-10-17T06:46:14.150651+00:00","last_updated":"2025-10-17T06:46:14.150651+00:00","context":{"id":"01K7REPGW6NPVAZECH0JJ1S2NE","parent_id":null,"user_id":null}},
-      "extra_data": null,
-      "last_seen": "2025-10-17T08:31:44.636046+00:00"
-    },
-    {
-      "state": {"entity_id":"event.backup_automatic_backup","state":"unknown","attributes":{"event_types":["completed","failed","in_progress"],"event_type":null,"friendly_name":"Backup Automatisk säkerhetskopiering"},"last_changed":"2025-10-17T06:46:14.462426+00:00","last_reported":"2025-10-17T06:46:14.462426+00:00","last_updated":"2025-10-17T06:46:14.462426+00:00","context":{"id":"01K7REPH5YW14B7APJRR9KMZ74","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"event.backup_automatic_backup","state":"unknown","attributes":{"event_types":["completed","failed","in_progress"],"event_type":null,"friendly_name":"Backup Automatisk säkerhetskopiering"},"last_changed":"2025-10-20T11:41:31.945529+00:00","last_reported":"2025-10-20T11:41:31.945529+00:00","last_updated":"2025-10-20T11:41:31.945529+00:00","context":{"id":"01K80PSCD92JB67FX3AZCC40PV","parent_id":null,"user_id":null}},
       "extra_data": {
         "last_event_type": null,
         "last_event_attributes": null
       },
-      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
     },
     {
-      "state": {"entity_id":"person.patrik_hollstrom","state":"unknown","attributes":{"editable":true,"id":"patrik_hollstrom","device_trackers":[],"user_id":"620012969b7147528d5ccddfca7a0726","friendly_name":"Patrik Hollström"},"last_changed":"2025-10-17T06:46:22.415638+00:00","last_reported":"2025-10-17T06:46:40.393779+00:00","last_updated":"2025-10-17T06:46:40.393779+00:00","context":{"id":"01K7REQAG9Q662TTVCXPSKR1ZK","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"person.patrik_hollstrom","state":"unknown","attributes":{"editable":true,"id":"patrik_hollstrom","device_trackers":[],"user_id":"620012969b7147528d5ccddfca7a0726","friendly_name":"Patrik Hollström"},"last_changed":"2025-10-20T11:41:41.108397+00:00","last_reported":"2025-10-20T11:41:48.283618+00:00","last_updated":"2025-10-20T11:41:48.283618+00:00","context":{"id":"01K80PSWBV25EVTFV5G8K6SGN5","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
     },
     {
-      "state": {"entity_id":"person.pathol","state":"not_home","attributes":{"editable":true,"id":"pathol","device_trackers":["device_tracker.palles_iphone_14"],"latitude":64.74049798657661,"longitude":20.910848136167772,"gps_accuracy":10,"source":"device_tracker.palles_iphone_14","user_id":"47c70e94428543dc9b12348baead1c73","friendly_name":"pathol"},"last_changed":"2025-10-17T06:46:22.418141+00:00","last_reported":"2025-10-17T07:37:12.405071+00:00","last_updated":"2025-10-17T07:37:12.405071+00:00","context":{"id":"01K7RHKVEN6NYYWZN20PMG20CM","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"person.pathol","state":"not_home","attributes":{"editable":true,"id":"pathol","device_trackers":["device_tracker.palles_iphone_14"],"latitude":64.74043065285989,"longitude":20.910709552590713,"gps_accuracy":3,"source":"device_tracker.palles_iphone_14","user_id":"47c70e94428543dc9b12348baead1c73","friendly_name":"pathol"},"last_changed":"2025-10-24T04:53:27.291240+00:00","last_reported":"2025-10-24T04:53:30.593213+00:00","last_updated":"2025-10-24T04:53:30.593213+00:00","context":{"id":"01K8A914V19EN56710EEAQXCA4","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
     },
     {
-      "state": {"entity_id":"person.annhol","state":"unknown","attributes":{"editable":true,"id":"annhol","device_trackers":[],"user_id":"f1327453d87e476181f60ad4250bf746","friendly_name":"annhol"},"last_changed":"2025-10-17T06:46:22.419156+00:00","last_reported":"2025-10-17T06:46:40.396326+00:00","last_updated":"2025-10-17T06:46:40.396326+00:00","context":{"id":"01K7REQAGC9H000XK3W261V6Y7","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"person.annhol","state":"not_home","attributes":{"editable":true,"id":"annhol","device_trackers":["device_tracker.annesiphone1"],"latitude":64.74049984980229,"longitude":20.910832270103935,"gps_accuracy":17,"source":"device_tracker.annesiphone1","user_id":"f1327453d87e476181f60ad4250bf746","friendly_name":"annhol"},"last_changed":"2025-10-24T04:57:41.475128+00:00","last_reported":"2025-10-24T05:00:04.925257+00:00","last_updated":"2025-10-24T05:00:04.925257+00:00","context":{"id":"01K8A9D5XXXRMVQ2XYN4DDSFME","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
     },
     {
-      "state": {"entity_id":"device_tracker.palles_iphone_14","state":"not_home","attributes":{"source_type":"gps","battery_level":85,"latitude":64.74049798657661,"longitude":20.910848136167772,"gps_accuracy":10,"altitude":36.817757902441215,"vertical_accuracy":30,"friendly_name":"Palles-iphone-14"},"last_changed":"2025-10-17T07:37:12.404047+00:00","last_reported":"2025-10-17T07:37:12.404047+00:00","last_updated":"2025-10-17T07:37:12.404047+00:00","context":{"id":"01K7RHKVEMRMFQ800X2PNZY239","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"person.mqott","state":"unknown","attributes":{"editable":true,"id":"mqott","device_trackers":[],"user_id":"e70220dce3cf439d85c6cbc16458f602","friendly_name":"mqott"},"last_changed":"2025-10-20T11:41:41.232223+00:00","last_reported":"2025-10-20T11:41:48.285436+00:00","last_updated":"2025-10-20T11:41:48.285436+00:00","context":{"id":"01K80PSWBXW87NVBW70VYWKDCM","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
     },
     {
-      "state": {"entity_id":"sensor.palles_iphone_14_activity","state":"Unknown","attributes":{"Confidence":"High","Types":["Unknown"],"icon":"mdi:help-circle","friendly_name":"Palles-iphone-14 Activity"},"last_changed":"2025-10-17T07:24:19.229366+00:00","last_reported":"2025-10-17T07:24:19.310896+00:00","last_updated":"2025-10-17T07:24:19.229366+00:00","context":{"id":"01K7RGW8CXGPN36WC1YAK2PTA4","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"device_tracker.palles_iphone_14","state":"not_home","attributes":{"source_type":"gps","battery_level":100,"latitude":64.74043065285989,"longitude":20.910709552590713,"gps_accuracy":3,"altitude":27.56195068359375,"speed":0,"vertical_accuracy":6,"friendly_name":"Palles-iphone-14"},"last_changed":"2025-10-24T04:53:30.592607+00:00","last_reported":"2025-10-24T04:53:30.592607+00:00","last_updated":"2025-10-24T04:53:30.592607+00:00","context":{"id":"01K8A914V0ZXESJJG0CDRD1GRM","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.palles_iphone_14_activity","state":"Unknown","attributes":{"Confidence":"High","Types":["Unknown"],"icon":"mdi:help-circle","friendly_name":"Palles-iphone-14 Activity"},"last_changed":"2025-10-24T04:44:05.235132+00:00","last_reported":"2025-10-24T04:44:05.235132+00:00","last_updated":"2025-10-24T04:44:05.235132+00:00","context":{"id":"01K8A8FWQKGJW842RCE92CRK09","parent_id":null,"user_id":null}},
       "extra_data": {
         "native_value": "Unknown",
         "native_unit_of_measurement": null
       },
-      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
     },
     {
-      "state": {"entity_id":"sensor.palles_iphone_14_floors_ascended","state":"3","attributes":{"unit_of_measurement":"floors","icon":"mdi:stairs-up","friendly_name":"Palles-iphone-14 Floors Ascended"},"last_changed":"2025-10-17T07:37:12.495705+00:00","last_reported":"2025-10-17T07:37:12.495705+00:00","last_updated":"2025-10-17T07:37:12.495705+00:00","context":{"id":"01K7RHKVHFPYZ1P0TH7P1ZM4CD","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"sensor.palles_iphone_14_floors_ascended","state":"1","attributes":{"unit_of_measurement":"floors","icon":"mdi:stairs-up","friendly_name":"Palles-iphone-14 Floors Ascended"},"last_changed":"2025-10-24T04:44:05.267565+00:00","last_reported":"2025-10-24T04:44:05.267565+00:00","last_updated":"2025-10-24T04:44:05.267565+00:00","context":{"id":"01K8A8FWRK16GGHEYBZNEFQCAB","parent_id":null,"user_id":null}},
       "extra_data": {
-        "native_value": 3,
+        "native_value": 1,
         "native_unit_of_measurement": "floors"
       },
-      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
     },
     {
-      "state": {"entity_id":"sensor.palles_iphone_14_steps","state":"1616","attributes":{"unit_of_measurement":"steps","icon":"mdi:walk","friendly_name":"Palles-iphone-14 Steps"},"last_changed":"2025-10-17T07:37:12.496656+00:00","last_reported":"2025-10-17T07:37:12.496656+00:00","last_updated":"2025-10-17T07:37:12.496656+00:00","context":{"id":"01K7RHKVHGX5BKP14XX7A1J0R8","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"sensor.palles_iphone_14_steps","state":"380","attributes":{"unit_of_measurement":"steps","icon":"mdi:walk","friendly_name":"Palles-iphone-14 Steps"},"last_changed":"2025-10-24T04:51:02.144963+00:00","last_reported":"2025-10-24T04:51:10.381089+00:00","last_updated":"2025-10-24T04:51:02.144963+00:00","context":{"id":"01K8A8WKW0JWNG6KCWBDYNQ11F","parent_id":null,"user_id":null}},
       "extra_data": {
-        "native_value": 1616,
+        "native_value": 380,
         "native_unit_of_measurement": "steps"
       },
-      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
     },
     {
-      "state": {"entity_id":"sensor.palles_iphone_14_floors_descended","state":"2","attributes":{"unit_of_measurement":"floors","icon":"mdi:stairs-down","friendly_name":"Palles-iphone-14 Floors Descended"},"last_changed":"2025-10-17T07:22:22.948717+00:00","last_reported":"2025-10-17T07:24:19.311829+00:00","last_updated":"2025-10-17T07:22:22.948717+00:00","context":{"id":"01K7RGRPV4ESHRSSXPGPAMWXH2","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"sensor.palles_iphone_14_floors_descended","state":"1","attributes":{"unit_of_measurement":"floors","icon":"mdi:stairs-down","friendly_name":"Palles-iphone-14 Floors Descended"},"last_changed":"2025-10-24T04:44:05.270459+00:00","last_reported":"2025-10-24T04:44:05.270459+00:00","last_updated":"2025-10-24T04:44:05.270459+00:00","context":{"id":"01K8A8FWRPFC8J4HBCY08X2DW4","parent_id":null,"user_id":null}},
       "extra_data": {
-        "native_value": 2,
+        "native_value": 1,
         "native_unit_of_measurement": "floors"
       },
-      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
     },
     {
-      "state": {"entity_id":"sensor.palles_iphone_14_battery_level","state":"85","attributes":{"unit_of_measurement":"%","device_class":"battery","icon":"mdi:battery-80","friendly_name":"Palles-iphone-14 Battery Level"},"last_changed":"2025-10-17T07:22:22.950159+00:00","last_reported":"2025-10-17T07:24:19.312709+00:00","last_updated":"2025-10-17T07:22:22.950159+00:00","context":{"id":"01K7RGRPV61M2CPZWF8NJ0YD57","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"sensor.palles_iphone_14_battery_level","state":"100","attributes":{"unit_of_measurement":"%","device_class":"battery","icon":"mdi:battery","friendly_name":"Palles-iphone-14 Battery Level"},"last_changed":"2025-10-24T04:44:05.583158+00:00","last_reported":"2025-10-24T04:44:49.115844+00:00","last_updated":"2025-10-24T04:44:05.583158+00:00","context":{"id":"01K8A8FX2FZKVW8RFMWKB9B7PQ","parent_id":null,"user_id":null}},
       "extra_data": {
-        "native_value": 85,
+        "native_value": 100,
         "native_unit_of_measurement": "%"
       },
-      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
     },
     {
-      "state": {"entity_id":"sensor.palles_iphone_14_battery_state","state":"Not Charging","attributes":{"Low Power Mode":false,"icon":"mdi:battery-80","friendly_name":"Palles-iphone-14 Battery State"},"last_changed":"2025-10-17T06:46:39.892369+00:00","last_reported":"2025-10-17T07:24:19.312984+00:00","last_updated":"2025-10-17T07:22:22.950687+00:00","context":{"id":"01K7RGRPV6Z0QMF1J5BVSQV19G","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"sensor.palles_iphone_14_battery_state","state":"Not Charging","attributes":{"Low Power Mode":false,"icon":"mdi:battery","friendly_name":"Palles-iphone-14 Battery State"},"last_changed":"2025-10-21T06:24:39.783086+00:00","last_reported":"2025-10-24T04:44:49.116228+00:00","last_updated":"2025-10-24T04:44:05.583933+00:00","context":{"id":"01K8A8FX2FAG31WFAN2Y7PKX1H","parent_id":null,"user_id":null}},
       "extra_data": {
         "native_value": "Not Charging",
         "native_unit_of_measurement": null
       },
-      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
     },
     {
-      "state": {"entity_id":"sensor.palles_iphone_14_storage","state":"11.88","attributes":{"Available":"7,24 GB","Available (Important)":"25,34 GB","Available (Opportunistic)":"7,59 GB","Total":"63,87 GB","unit_of_measurement":"% available","icon":"mdi:database","friendly_name":"Palles-iphone-14 Storage"},"last_changed":"2025-10-17T07:37:12.498452+00:00","last_reported":"2025-10-17T07:37:12.498452+00:00","last_updated":"2025-10-17T07:37:12.498452+00:00","context":{"id":"01K7RHKVHJ2QX1CVQ6KE4MTKZB","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"sensor.palles_iphone_14_storage","state":"11.99","attributes":{"Available":"7,02 GB","Available (Important)":"24,48 GB","Available (Opportunistic)":"7,66 GB","Total":"63,87 GB","unit_of_measurement":"% available","icon":"mdi:database","friendly_name":"Palles-iphone-14 Storage"},"last_changed":"2025-10-24T04:53:27.444673+00:00","last_reported":"2025-10-24T04:53:30.983775+00:00","last_updated":"2025-10-24T04:53:30.707841+00:00","context":{"id":"01K8A914YKGG5VP5A2W2EKBMRY","parent_id":null,"user_id":null}},
       "extra_data": {
-        "native_value": "11.88",
+        "native_value": "11.99",
         "native_unit_of_measurement": "% available"
       },
-      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
     },
     {
-      "state": {"entity_id":"sensor.palles_iphone_14_ssid","state":"hollstrom_private","attributes":{"icon":"mdi:wifi","friendly_name":"Palles-iphone-14 SSID"},"last_changed":"2025-10-17T07:24:19.313680+00:00","last_reported":"2025-10-17T07:24:19.313680+00:00","last_updated":"2025-10-17T07:24:19.313680+00:00","context":{"id":"01K7RGW8FH3K2WGCHZB70E7Y74","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"sensor.palles_iphone_14_ssid","state":"Not Connected","attributes":{"icon":"mdi:wifi-off","friendly_name":"Palles-iphone-14 SSID"},"last_changed":"2025-10-24T04:51:01.974412+00:00","last_reported":"2025-10-24T04:51:10.383153+00:00","last_updated":"2025-10-24T04:51:01.974412+00:00","context":{"id":"01K8A8WKPPGJ8NBXW7RGK1GZTG","parent_id":null,"user_id":null}},
       "extra_data": {
-        "native_value": "hollstrom_private",
+        "native_value": "Not Connected",
         "native_unit_of_measurement": null
       },
-      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
     },
     {
-      "state": {"entity_id":"sensor.palles_iphone_14_bssid","state":"7c:10:c9:cd:f6:3c","attributes":{"icon":"mdi:wifi-star","friendly_name":"Palles-iphone-14 BSSID"},"last_changed":"2025-10-17T07:24:19.314134+00:00","last_reported":"2025-10-17T07:24:19.314134+00:00","last_updated":"2025-10-17T07:24:19.314134+00:00","context":{"id":"01K7RGW8FJZC1M7P6GFTHW671A","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"sensor.palles_iphone_14_bssid","state":"Not Connected","attributes":{"icon":"mdi:wifi-off","friendly_name":"Palles-iphone-14 BSSID"},"last_changed":"2025-10-24T04:51:01.974822+00:00","last_reported":"2025-10-24T04:51:10.383494+00:00","last_updated":"2025-10-24T04:51:01.974822+00:00","context":{"id":"01K8A8WKPPXVPX4X6YQF967TN0","parent_id":null,"user_id":null}},
       "extra_data": {
-        "native_value": "7c:10:c9:cd:f6:3c",
+        "native_value": "Not Connected",
         "native_unit_of_measurement": null
       },
-      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
     },
     {
-      "state": {"entity_id":"sensor.palles_iphone_14_connection_type","state":"Wi-Fi","attributes":{"icon":"mdi:wifi","friendly_name":"Palles-iphone-14 Connection Type"},"last_changed":"2025-10-17T07:24:19.241927+00:00","last_reported":"2025-10-17T07:24:19.314586+00:00","last_updated":"2025-10-17T07:24:19.241927+00:00","context":{"id":"01K7RGW8D9DZ7EJCPJ2EYA3HAZ","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"sensor.palles_iphone_14_connection_type","state":"Cellular","attributes":{"Cellular Technology":"5G","icon":"mdi:signal","friendly_name":"Palles-iphone-14 Connection Type"},"last_changed":"2025-10-24T04:52:51.270381+00:00","last_reported":"2025-10-24T04:52:56.460768+00:00","last_updated":"2025-10-24T04:52:51.270381+00:00","context":{"id":"01K8A8ZYE640EVVV5SENZYC92C","parent_id":null,"user_id":null}},
       "extra_data": {
-        "native_value": "Wi-Fi",
+        "native_value": "Cellular",
         "native_unit_of_measurement": null
       },
-      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
     },
     {
-      "state": {"entity_id":"sensor.palles_iphone_14_sim_2","state":"--","attributes":{"Allows VoIP":true,"Carrier ID":"0000000100000002","Carrier Name":"--","ISO Country Code":"--","Mobile Country Code":"65535","Mobile Network Code":"65535","icon":"mdi:sim","friendly_name":"Palles-iphone-14 SIM 2"},"last_changed":"2025-10-17T06:46:39.896717+00:00","last_reported":"2025-10-17T06:46:39.896717+00:00","last_updated":"2025-10-17T06:46:39.896717+00:00","context":{"id":"01K7REQA0RPE00ZSCZDDSFQRK0","parent_id":null,"user_id":null}},
-      "extra_data": {
-        "native_value": "--",
-        "native_unit_of_measurement": null
-      },
-      "last_seen": "2025-10-17T08:31:44.636046+00:00"
-    },
-    {
-      "state": {"entity_id":"sensor.palles_iphone_14_sim_1","state":"--","attributes":{"Allows VoIP":true,"Carrier ID":"0000000100000001","Carrier Name":"--","Current Radio Technology":"5G Non-Standalone","ISO Country Code":"--","Mobile Country Code":"65535","Mobile Network Code":"65535","icon":"mdi:sim","friendly_name":"Palles-iphone-14 SIM 1"},"last_changed":"2025-10-17T06:46:39.897927+00:00","last_reported":"2025-10-17T06:46:39.897927+00:00","last_updated":"2025-10-17T06:46:39.897927+00:00","context":{"id":"01K7REQA0SPVGSAGC92B6DKCKJ","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"sensor.palles_iphone_14_sim_2","state":"--","attributes":{"Allows VoIP":true,"Carrier ID":"0000000100000002","Carrier Name":"--","ISO Country Code":"--","Mobile Country Code":"65535","Mobile Network Code":"65535","icon":"mdi:sim","friendly_name":"Palles-iphone-14 SIM 2"},"last_changed":"2025-10-20T11:41:46.547616+00:00","last_reported":"2025-10-20T11:41:46.547616+00:00","last_updated":"2025-10-20T11:41:46.547616+00:00","context":{"id":"01K80PSTNKKY7DG4P9JMSSMS6V","parent_id":null,"user_id":null}},
       "extra_data": {
         "native_value": "--",
         "native_unit_of_measurement": null
       },
-      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
     },
     {
-      "state": {"entity_id":"sensor.palles_iphone_14_geocoded_location","state":"Balettgatan 28\n931 65 Skellefteå\nSverige","attributes":{"Administrative Area":"Västerbottens län","Areas Of Interest":"N/A","Country":"Sverige","Inland Water":"N/A","ISO Country Code":"SE","Locality":"Skellefteå","Location":[64.74049798657661,20.910848136167772],"Name":"Balettgatan 28","Ocean":"N/A","Postal Code":"931 65","Sub Administrative Area":"Skellefteå","Sub Locality":"Skellefteå Landsdistrikt","Sub Thoroughfare":"28","Thoroughfare":"Balettgatan","Time Zone":"Europe/Stockholm","Zones":[],"icon":"mdi:map","friendly_name":"Palles-iphone-14 Geocoded Location"},"last_changed":"2025-10-17T06:46:39.898762+00:00","last_reported":"2025-10-17T07:37:12.500852+00:00","last_updated":"2025-10-17T07:37:12.500852+00:00","context":{"id":"01K7RHKVHM2ZWQRYP5JD3FPCTD","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"sensor.palles_iphone_14_sim_1","state":"--","attributes":{"Allows VoIP":true,"Carrier ID":"0000000100000001","Carrier Name":"--","Current Radio Technology":"5G Non-Standalone","ISO Country Code":"--","Mobile Country Code":"65535","Mobile Network Code":"65535","icon":"mdi:sim","friendly_name":"Palles-iphone-14 SIM 1"},"last_changed":"2025-10-20T11:41:46.548656+00:00","last_reported":"2025-10-20T11:41:46.548656+00:00","last_updated":"2025-10-20T11:41:46.548656+00:00","context":{"id":"01K80PSTNMNJ9WBMZCNP5DS724","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "--",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.palles_iphone_14_geocoded_location","state":"Balettgatan 28\n931 65 Skellefteå\nSverige","attributes":{"Administrative Area":"Västerbottens län","Areas Of Interest":"N/A","Country":"Sverige","Inland Water":"N/A","ISO Country Code":"SE","Locality":"Skellefteå","Location":[64.74043065285989,20.910709552590713],"Name":"Balettgatan 28","Ocean":"N/A","Postal Code":"931 65","Sub Administrative Area":"Skellefteå","Sub Locality":"Skellefteå Landsdistrikt","Sub Thoroughfare":"28","Thoroughfare":"Balettgatan","Time Zone":"Europe/Stockholm","Zones":[],"icon":"mdi:map","friendly_name":"Palles-iphone-14 Geocoded Location"},"last_changed":"2025-10-21T07:05:40.303828+00:00","last_reported":"2025-10-24T04:53:30.985838+00:00","last_updated":"2025-10-24T04:53:30.985838+00:00","context":{"id":"01K8A91579AWP20DSV3A911Y7A","parent_id":null,"user_id":null}},
       "extra_data": {
         "native_value": "Balettgatan 28\n931 65 Skellefteå\nSverige",
         "native_unit_of_measurement": null
       },
-      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
     },
     {
-      "state": {"entity_id":"sensor.palles_iphone_14_last_update_trigger","state":"Background Fetch","attributes":{"icon":"mdi:cellphone-wireless","friendly_name":"Palles-iphone-14 Last Update Trigger"},"last_changed":"2025-10-17T07:37:12.509032+00:00","last_reported":"2025-10-17T07:37:12.509032+00:00","last_updated":"2025-10-17T07:37:12.509032+00:00","context":{"id":"01K7RHKVHXHVJP1Q9NKEESTKWQ","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"sensor.palles_iphone_14_last_update_trigger","state":"Launch","attributes":{"icon":"mdi:cellphone-wireless","friendly_name":"Palles-iphone-14 Last Update Trigger"},"last_changed":"2025-10-24T04:52:53.054077+00:00","last_reported":"2025-10-24T04:52:56.461820+00:00","last_updated":"2025-10-24T04:52:53.054077+00:00","context":{"id":"01K8A9005Y0FGAF7C6D43PMZPW","parent_id":null,"user_id":null}},
       "extra_data": {
-        "native_value": "Background Fetch",
+        "native_value": "Launch",
         "native_unit_of_measurement": null
       },
-      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
     },
     {
-      "state": {"entity_id":"sensor.palles_iphone_14_app_version","state":"2025.10.0","attributes":{"icon":"mdi:cellphone","friendly_name":"Palles-iphone-14 App Version"},"last_changed":"2025-10-17T06:46:39.901148+00:00","last_reported":"2025-10-17T06:46:39.901148+00:00","last_updated":"2025-10-17T06:46:39.901148+00:00","context":{"id":"01K7REQA0XVRBDCE8JPEJB331F","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"sensor.palles_iphone_14_app_version","state":"2025.10.0","attributes":{"icon":"mdi:cellphone","friendly_name":"Palles-iphone-14 App Version"},"last_changed":"2025-10-20T11:41:46.551659+00:00","last_reported":"2025-10-20T11:41:46.551659+00:00","last_updated":"2025-10-20T11:41:46.551659+00:00","context":{"id":"01K80PSTNQMAA2NKC2Z1SE0THJ","parent_id":null,"user_id":null}},
       "extra_data": {
         "native_value": "2025.10.0",
         "native_unit_of_measurement": null
       },
-      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
     },
     {
-      "state": {"entity_id":"sensor.palles_iphone_14_location_permission","state":"Authorized Always","attributes":{"icon":"mdi:map","friendly_name":"Palles-iphone-14 Location permission"},"last_changed":"2025-10-17T06:46:39.903937+00:00","last_reported":"2025-10-17T06:46:39.903937+00:00","last_updated":"2025-10-17T06:46:39.903937+00:00","context":{"id":"01K7REQA0ZVP70CQVFP2FXT3M1","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"sensor.palles_iphone_14_location_permission","state":"Authorized Always","attributes":{"icon":"mdi:map","friendly_name":"Palles-iphone-14 Location permission"},"last_changed":"2025-10-20T11:41:46.552648+00:00","last_reported":"2025-10-20T11:41:46.552648+00:00","last_updated":"2025-10-20T11:41:46.552648+00:00","context":{"id":"01K80PSTNR3TRGMP3W0TQMRNY3","parent_id":null,"user_id":null}},
       "extra_data": {
         "native_value": "Authorized Always",
         "native_unit_of_measurement": null
       },
-      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
     },
     {
-      "state": {"entity_id":"sensor.palles_iphone_14_audio_output","state":"Built-in Speaker","attributes":{"icon":"mdi:volume-high","friendly_name":"Palles-iphone-14 Audio Output"},"last_changed":"2025-10-17T07:22:52.264684+00:00","last_reported":"2025-10-17T07:24:19.316901+00:00","last_updated":"2025-10-17T07:22:52.264684+00:00","context":{"id":"01K7RGSKF8AVQNQ62CSRQDTS79","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"sensor.palles_iphone_14_audio_output","state":"Built-in Speaker","attributes":{"icon":"mdi:volume-high","friendly_name":"Palles-iphone-14 Audio Output"},"last_changed":"2025-10-24T04:44:05.339316+00:00","last_reported":"2025-10-24T04:44:05.339316+00:00","last_updated":"2025-10-24T04:44:05.339316+00:00","context":{"id":"01K8A8FWTVJBW92V9GWAW409TZ","parent_id":null,"user_id":null}},
       "extra_data": {
         "native_value": "Built-in Speaker",
         "native_unit_of_measurement": null
       },
-      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
     },
     {
-      "state": {"entity_id":"sensor.palles_iphone_14_average_active_pace","state":"2","attributes":{"unit_of_measurement":"m/s","icon":"mdi:speedometer","friendly_name":"Palles-iphone-14 Average Active Pace"},"last_changed":"2025-10-17T07:37:12.497034+00:00","last_reported":"2025-10-17T07:37:12.497034+00:00","last_updated":"2025-10-17T07:37:12.497034+00:00","context":{"id":"01K7RHKVHHNY8Y9CEAMCCQD9WM","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"sensor.palles_iphone_14_average_active_pace","state":"3","attributes":{"unit_of_measurement":"m/s","icon":"mdi:speedometer","friendly_name":"Palles-iphone-14 Average Active Pace"},"last_changed":"2025-10-24T04:44:05.287925+00:00","last_reported":"2025-10-24T04:44:05.287925+00:00","last_updated":"2025-10-24T04:44:05.287925+00:00","context":{"id":"01K8A8FWS721W7XABD9E95N4BD","parent_id":null,"user_id":null}},
       "extra_data": {
-        "native_value": 2,
+        "native_value": 3,
         "native_unit_of_measurement": "m/s"
       },
-      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
     },
     {
-      "state": {"entity_id":"sensor.palles_iphone_14_distance","state":"1030","attributes":{"unit_of_measurement":"m","icon":"mdi:hiking","friendly_name":"Palles-iphone-14 Distance"},"last_changed":"2025-10-17T07:37:12.495047+00:00","last_reported":"2025-10-17T07:37:12.495047+00:00","last_updated":"2025-10-17T07:37:12.495047+00:00","context":{"id":"01K7RHKVHFJBN5E9M561STXY3E","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"sensor.palles_iphone_14_distance","state":"245","attributes":{"unit_of_measurement":"m","icon":"mdi:hiking","friendly_name":"Palles-iphone-14 Distance"},"last_changed":"2025-10-24T04:51:02.143303+00:00","last_reported":"2025-10-24T04:51:10.380171+00:00","last_updated":"2025-10-24T04:51:02.143303+00:00","context":{"id":"01K8A8WKVZTJAA8ZRWEYGJDHP1","parent_id":null,"user_id":null}},
       "extra_data": {
-        "native_value": 1030,
+        "native_value": 245,
         "native_unit_of_measurement": "m"
       },
-      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
     },
     {
-      "state": {"entity_id":"tts.google_translate_en_com","state":"unknown","attributes":{"friendly_name":"Google Translate en com"},"last_changed":"2025-10-17T06:46:40.134270+00:00","last_reported":"2025-10-17T06:46:40.134270+00:00","last_updated":"2025-10-17T06:46:40.134270+00:00","context":{"id":"01K7REQA86DEM3EN21XD66RZA2","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"tts.google_translate_en_com","state":"unknown","attributes":{"friendly_name":"Google Translate en com"},"last_changed":"2025-10-20T11:41:48.261766+00:00","last_reported":"2025-10-20T11:41:48.261766+00:00","last_updated":"2025-10-20T11:41:48.261766+00:00","context":{"id":"01K80PSWB5XHHY85Q31P5VKECD","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2025-10-17T08:31:44.636046+00:00"
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
     },
     {
-      "state": {"entity_id":"input_boolean.sdgf","state":"off","attributes":{"editable":true,"icon":"mdi:account","friendly_name":"sdgf"},"last_changed":"2025-10-15T18:07:47.294166+00:00","last_reported":"2025-10-15T18:08:22.354603+00:00","last_updated":"2025-10-15T18:07:47.294166+00:00","context":{"id":"01K7MGX1JXKTQK9XSDZKEMPPGY","parent_id":null,"user_id":"620012969b7147528d5ccddfca7a0726"}},
+      "state": {"entity_id":"button.slzb_06_omstart_av_core","state":"unknown","attributes":{"device_class":"restart","friendly_name":"SLZB-06 Omstart av core"},"last_changed":"2025-10-20T12:59:57.771132+00:00","last_reported":"2025-10-20T13:09:57.561398+00:00","last_updated":"2025-10-20T12:59:57.771132+00:00","context":{"id":"01K80V8ZYBFWZBS5H7AJ5VXEA2","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2025-10-16T05:16:44.644628+00:00"
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"button.slzb_06_zigbee_omstart","state":"unknown","attributes":{"device_class":"restart","friendly_name":"SLZB-06 Zigbee omstart"},"last_changed":"2025-10-20T12:59:57.773430+00:00","last_reported":"2025-10-20T13:09:57.561461+00:00","last_updated":"2025-10-20T12:59:57.773430+00:00","context":{"id":"01K80V8ZYDVM3C5YQRJ2MMPB0S","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"update.slzb_06_inbyggd_programvara","state":"off","attributes":{"auto_update":false,"display_precision":0,"installed_version":"v3.0.8","in_progress":false,"latest_version":"v3.0.8","release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/smlight/icon.png","friendly_name":"SLZB-06 Inbyggd programvara","supported_features":21},"last_changed":"2025-10-23T05:36:57.303694+00:00","last_reported":"2025-10-23T05:36:58.305564+00:00","last_updated":"2025-10-23T05:36:57.303694+00:00","context":{"id":"01K87S3ZEQHFBKXG2W6Z3D3BT3","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"update.slzb_06_zigbee_firmware","state":"unknown","attributes":{"auto_update":false,"display_precision":0,"installed_version":"20221226","in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/smlight/icon.png","friendly_name":"SLZB-06 Zigbee-firmware","supported_features":21},"last_changed":"2025-10-20T12:59:57.958652+00:00","last_reported":"2025-10-20T12:59:57.959515+00:00","last_updated":"2025-10-20T12:59:57.958652+00:00","context":{"id":"01K80V9046MWZRXYKDEE0WTBPY","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"update.home_assistant_supervisor_update","state":"off","attributes":{"auto_update":true,"display_precision":0,"installed_version":"2025.10.0","in_progress":false,"latest_version":"2025.10.0","release_summary":null,"release_url":"https://github.com/home-assistant/supervisor/releases/tag/2025.10.0","skipped_version":null,"title":"Home Assistant Supervisor","update_percentage":null,"entity_picture":"https://brands.home-assistant.io/hassio/icon.png","friendly_name":"Home Assistant Supervisor Uppdatering","supported_features":1},"last_changed":"2025-10-23T12:41:17.784176+00:00","last_reported":"2025-10-23T12:41:17.784176+00:00","last_updated":"2025-10-23T12:41:17.784176+00:00","context":{"id":"01K88HCZ6RH3XS126VD69GAHWR","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"update.home_assistant_core_update","state":"off","attributes":{"auto_update":false,"display_precision":0,"installed_version":"2025.10.3","in_progress":false,"latest_version":"2025.10.3","release_summary":null,"release_url":"https://www.home-assistant.io/latest-release-notes/","skipped_version":null,"title":"Home Assistant Core","update_percentage":null,"entity_picture":"https://brands.home-assistant.io/homeassistant/icon.png","friendly_name":"Home Assistant Core Uppdatering","supported_features":11},"last_changed":"2025-10-23T12:41:17.785840+00:00","last_reported":"2025-10-23T12:41:17.785840+00:00","last_updated":"2025-10-23T12:41:17.785840+00:00","context":{"id":"01K88HCZ6SA7FQ9GJXED8YFHZV","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"update.advanced_ssh_web_terminal_uppdatering","state":"off","attributes":{"auto_update":false,"display_precision":0,"installed_version":"21.0.4","in_progress":false,"latest_version":"21.0.4","release_summary":null,"release_url":null,"skipped_version":null,"title":"Advanced SSH & Web Terminal","update_percentage":null,"entity_picture":"/api/hassio/addons/a0d7b954_ssh/icon","friendly_name":"Advanced SSH & Web Terminal Uppdatering","supported_features":25},"last_changed":"2025-10-23T12:41:17.787200+00:00","last_reported":"2025-10-23T12:41:17.787200+00:00","last_updated":"2025-10-23T12:41:17.787200+00:00","context":{"id":"01K88HCZ6VZWG65SZ4N8J8WRWY","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"update.mosquitto_broker_uppdatering","state":"off","attributes":{"auto_update":false,"display_precision":0,"installed_version":"6.5.2","in_progress":false,"latest_version":"6.5.2","release_summary":null,"release_url":null,"skipped_version":null,"title":"Mosquitto broker","update_percentage":null,"entity_picture":"/api/hassio/addons/core_mosquitto/icon","friendly_name":"Mosquitto broker Uppdatering","supported_features":25},"last_changed":"2025-10-23T12:41:17.788239+00:00","last_reported":"2025-10-23T12:41:17.788239+00:00","last_updated":"2025-10-23T12:41:17.788239+00:00","context":{"id":"01K88HCZ6W9ZEJ9AFY808K88WC","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"update.zigbee2mqtt_uppdatering","state":"off","attributes":{"auto_update":false,"display_precision":0,"installed_version":"2.6.2-1","in_progress":false,"latest_version":"2.6.2-1","release_summary":null,"release_url":null,"skipped_version":null,"title":"Zigbee2MQTT","update_percentage":null,"entity_picture":"/api/hassio/addons/45df7312_zigbee2mqtt/icon","friendly_name":"Zigbee2MQTT Uppdatering","supported_features":25},"last_changed":"2025-10-23T12:41:17.790071+00:00","last_reported":"2025-10-23T12:41:17.796639+00:00","last_updated":"2025-10-23T12:41:17.790071+00:00","context":{"id":"01K88HCZ6YRJ8H3SDYK0VB9S9T","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"update.home_assistant_operating_system_update","state":"off","attributes":{"auto_update":false,"display_precision":0,"installed_version":"16.2","in_progress":false,"latest_version":"16.2","release_summary":null,"release_url":"https://github.com/home-assistant/operating-system/releases/tag/16.2","skipped_version":null,"title":"Home Assistant Operating System","update_percentage":null,"entity_picture":"https://brands.home-assistant.io/homeassistant/icon.png","friendly_name":"Home Assistant Operating System Uppdatering","supported_features":11},"last_changed":"2025-10-23T12:41:17.798244+00:00","last_reported":"2025-10-23T12:41:17.798244+00:00","last_updated":"2025-10-23T12:41:17.798244+00:00","context":{"id":"01K88HCZ76TW37V1MX8SJBMBAP","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"binary_sensor.zigbee2mqtt_bridge_connection_state","state":"on","attributes":{"device_class":"connectivity","friendly_name":"Zigbee2MQTT Bridge Connection state"},"last_changed":"2025-10-24T03:33:30.037563+00:00","last_reported":"2025-10-24T03:33:30.037563+00:00","last_updated":"2025-10-24T03:33:30.037563+00:00","context":{"id":"01K8A4EMSNMH6VFHMNT7Z3S6WF","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"button.zigbee2mqtt_bridge_restart","state":"unknown","attributes":{"device_class":"restart","friendly_name":"Zigbee2MQTT Bridge Restart"},"last_changed":"2025-10-24T03:33:30.038154+00:00","last_reported":"2025-10-24T03:33:30.038154+00:00","last_updated":"2025-10-24T03:33:30.038154+00:00","context":{"id":"01K8A4EMSP7VTSTK8DVT6CTANC","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"select.zigbee2mqtt_bridge_log_level","state":"info","attributes":{"options":["error","warning","info","debug"],"friendly_name":"Zigbee2MQTT Bridge Log level"},"last_changed":"2025-10-24T03:42:41.134563+00:00","last_reported":"2025-10-24T03:42:41.134563+00:00","last_updated":"2025-10-24T03:42:41.134563+00:00","context":{"id":"01K8A4ZET8QDMCVH4KCPX613GW","parent_id":null,"user_id":"620012969b7147528d5ccddfca7a0726"}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.zigbee2mqtt_bridge_version","state":"2.6.2","attributes":{"icon":"mdi:zigbee","friendly_name":"Zigbee2MQTT Bridge Version"},"last_changed":"2025-10-24T03:33:30.120348+00:00","last_reported":"2025-10-24T03:33:30.120348+00:00","last_updated":"2025-10-24T03:33:30.120348+00:00","context":{"id":"01K8A4EMW8D5RQHG7QJW4TD9M6","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "2.6.2",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"switch.zigbee2mqtt_bridge_permit_join","state":"off","attributes":{"icon":"mdi:human-greeting-proximity","friendly_name":"Zigbee2MQTT Bridge Permit join"},"last_changed":"2025-10-24T04:39:36.225643+00:00","last_reported":"2025-10-24T04:39:36.225643+00:00","last_updated":"2025-10-24T04:39:36.225643+00:00","context":{"id":"01K8A87P11TN0J8Y8WHDSYFC06","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"light.lamp_whiteboard","state":"on","attributes":{"min_color_temp_kelvin":2202,"max_color_temp_kelvin":4000,"min_mireds":250,"max_mireds":454,"effect_list":["blink","breathe","okay","channel_change","finish_effect","stop_effect"],"supported_color_modes":["color_temp"],"effect":null,"color_mode":"color_temp","brightness":255,"color_temp_kelvin":2702,"color_temp":370,"hs_color":[28.391,65.659],"rgb_color":[255,167,88],"xy_color":[0.524,0.388],"friendly_name":"Lamp-WhiteBoard","supported_features":44},"last_changed":"2025-10-24T04:59:51.103660+00:00","last_reported":"2025-10-24T04:59:51.103660+00:00","last_updated":"2025-10-24T04:59:51.103660+00:00","context":{"id":"01K8A9CRC22V91EE7P3NV589MW","parent_id":null,"user_id":"f1327453d87e476181f60ad4250bf746"}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"select.lamp_whiteboard_power_on_behavior","state":"unknown","attributes":{"options":["off","on","toggle","previous"],"icon":"mdi:power-settings","friendly_name":"Lamp-WhiteBoard Power-on behavior"},"last_changed":"2025-10-24T03:46:44.718797+00:00","last_reported":"2025-10-24T03:46:44.718797+00:00","last_updated":"2025-10-24T03:46:44.718797+00:00","context":{"id":"01K8A56WVETBRAM3JM1PF58NDM","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.lamp_whiteboard_color_options","state":"","attributes":{"icon":"mdi:palette","friendly_name":"Lamp-WhiteBoard Color options"},"last_changed":"2025-10-24T03:48:22.541326+00:00","last_reported":"2025-10-24T03:48:22.541326+00:00","last_updated":"2025-10-24T03:48:22.541326+00:00","context":{"id":"01K8A59WCDR4B4NPY2GC6JGNF9","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"button.lamp_whiteboard_identify","state":"unknown","attributes":{"device_class":"identify","friendly_name":"Lamp-WhiteBoard Identifiera"},"last_changed":"2025-10-24T03:46:44.717583+00:00","last_reported":"2025-10-24T03:46:44.717583+00:00","last_updated":"2025-10-24T03:46:44.717583+00:00","context":{"id":"01K8A56WVDPRY8HDH8F4KXRFTR","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"update.lamp_whiteboard","state":"off","attributes":{"auto_update":false,"display_precision":0,"installed_version":"50331681","in_progress":false,"latest_version":"50331681","release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://github.com/Koenkk/zigbee2mqtt/raw/master/images/logo.png","friendly_name":"Lamp-WhiteBoard","supported_features":5},"last_changed":"2025-10-24T05:10:19.515098+00:00","last_reported":"2025-10-24T05:10:19.515098+00:00","last_updated":"2025-10-24T05:10:19.515098+00:00","context":{"id":"01K8A9ZY3VD5W2MVN4E9HHB4WV","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"light.windowlamp_west_left","state":"on","attributes":{"min_color_temp_kelvin":2202,"max_color_temp_kelvin":4000,"min_mireds":250,"max_mireds":454,"effect_list":["blink","breathe","okay","channel_change","finish_effect","stop_effect"],"supported_color_modes":["color_temp"],"effect":null,"color_mode":"color_temp","brightness":192,"color_temp_kelvin":2702,"color_temp":370,"hs_color":[28.391,65.659],"rgb_color":[255,167,88],"xy_color":[0.524,0.388],"friendly_name":"WindowLamp-West-Left","supported_features":44},"last_changed":"2025-10-24T04:59:51.144755+00:00","last_reported":"2025-10-24T04:59:51.144755+00:00","last_updated":"2025-10-24T04:59:51.144755+00:00","context":{"id":"01K8A9CRC22V91EE7P3NV589MW","parent_id":null,"user_id":"f1327453d87e476181f60ad4250bf746"}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"select.windowlamp_west_left_power_on_behavior","state":"previous","attributes":{"options":["off","on","toggle","previous"],"icon":"mdi:power-settings","friendly_name":"WindowLamp-West-Left Power-on behavior"},"last_changed":"2025-10-24T04:07:41.610875+00:00","last_reported":"2025-10-24T04:07:41.610875+00:00","last_updated":"2025-10-24T04:07:41.610875+00:00","context":{"id":"01K8A6D89ANWJMPZ7CTNW5VS1W","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.windowlamp_west_left_color_options","state":"","attributes":{"icon":"mdi:palette","friendly_name":"WindowLamp-West-Left Color options"},"last_changed":"2025-10-24T04:02:26.700237+00:00","last_reported":"2025-10-24T04:02:26.700237+00:00","last_updated":"2025-10-24T04:02:26.700237+00:00","context":{"id":"01K8A63MRCHDTH00D4AQPA6AB5","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"button.windowlamp_west_left_identify","state":"unknown","attributes":{"device_class":"identify","friendly_name":"WindowLamp-West-Left Identifiera"},"last_changed":"2025-10-24T04:02:15.719141+00:00","last_reported":"2025-10-24T04:02:15.719141+00:00","last_updated":"2025-10-24T04:02:15.719141+00:00","context":{"id":"01K8A63A17XE62JBMYTADTH3SC","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"update.windowlamp_west_left","state":"on","attributes":{"auto_update":false,"display_precision":0,"installed_version":"50331681","in_progress":false,"latest_version":"50331683","release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://github.com/Koenkk/zigbee2mqtt/raw/master/images/logo.png","friendly_name":"WindowLamp-West-Left","supported_features":5},"last_changed":"2025-10-24T04:02:26.701732+00:00","last_reported":"2025-10-24T04:02:26.701732+00:00","last_updated":"2025-10-24T04:02:26.701732+00:00","context":{"id":"01K8A63MRDMZV2D0EFKQXMYECY","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"light.windowlamp_west_right","state":"on","attributes":{"min_color_temp_kelvin":2202,"max_color_temp_kelvin":4000,"min_mireds":250,"max_mireds":454,"effect_list":["blink","breathe","okay","channel_change","finish_effect","stop_effect"],"supported_color_modes":["color_temp"],"effect":null,"color_mode":"color_temp","brightness":192,"color_temp_kelvin":null,"color_temp":null,"hs_color":null,"rgb_color":null,"xy_color":null,"friendly_name":"WindowLamp-West-Right","supported_features":44},"last_changed":"2025-10-24T04:59:51.233737+00:00","last_reported":"2025-10-24T04:59:51.233737+00:00","last_updated":"2025-10-24T04:59:51.233737+00:00","context":{"id":"01K8A9CRC22V91EE7P3NV589MW","parent_id":null,"user_id":"f1327453d87e476181f60ad4250bf746"}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"select.windowlamp_west_right_power_on_behavior","state":"unknown","attributes":{"options":["off","on","toggle","previous"],"icon":"mdi:power-settings","friendly_name":"WindowLamp-West-Right Power-on behavior"},"last_changed":"2025-10-24T04:03:50.512300+00:00","last_reported":"2025-10-24T04:03:50.512300+00:00","last_updated":"2025-10-24T04:03:50.512300+00:00","context":{"id":"01K8A666KGZBGB6CYHP8BG93PN","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.windowlamp_west_right_color_options","state":"","attributes":{"icon":"mdi:palette","friendly_name":"WindowLamp-West-Right Color options"},"last_changed":"2025-10-24T04:04:09.951525+00:00","last_reported":"2025-10-24T04:04:09.951525+00:00","last_updated":"2025-10-24T04:04:09.951525+00:00","context":{"id":"01K8A66SJZPAZNHTVMB27DYVWH","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"button.windowlamp_west_right_identify","state":"unknown","attributes":{"device_class":"identify","friendly_name":"WindowLamp-West-Right Identifiera"},"last_changed":"2025-10-24T04:03:50.511961+00:00","last_reported":"2025-10-24T04:03:50.511961+00:00","last_updated":"2025-10-24T04:03:50.511961+00:00","context":{"id":"01K8A666KFX46XNBMACK3EAKJ9","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"update.windowlamp_west_right","state":"on","attributes":{"auto_update":false,"display_precision":0,"installed_version":"50331681","in_progress":false,"latest_version":"50331683","release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://github.com/Koenkk/zigbee2mqtt/raw/master/images/logo.png","friendly_name":"WindowLamp-West-Right","supported_features":5},"last_changed":"2025-10-24T04:04:09.950461+00:00","last_reported":"2025-10-24T04:04:09.950461+00:00","last_updated":"2025-10-24T04:04:09.950461+00:00","context":{"id":"01K8A66SJY9KRRX69GBBMCY1C4","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"light.0x781c9dfffeee1b5f","state":"on","attributes":{"min_color_temp_kelvin":2202,"max_color_temp_kelvin":4000,"min_mireds":250,"max_mireds":454,"effect_list":["blink","breathe","okay","channel_change","finish_effect","stop_effect"],"supported_color_modes":["color_temp"],"effect":null,"color_mode":"color_temp","brightness":192,"color_temp_kelvin":null,"color_temp":null,"hs_color":null,"rgb_color":null,"xy_color":null,"friendly_name":"WindowLamp-East-Right","supported_features":44},"last_changed":"2025-10-24T04:59:51.229174+00:00","last_reported":"2025-10-24T04:59:51.229174+00:00","last_updated":"2025-10-24T04:59:51.229174+00:00","context":{"id":"01K8A9CRC22V91EE7P3NV589MW","parent_id":null,"user_id":"f1327453d87e476181f60ad4250bf746"}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"select.0x781c9dfffeee1b5f_power_on_behavior","state":"unknown","attributes":{"options":["off","on","toggle","previous"],"icon":"mdi:power-settings","friendly_name":"WindowLamp-East-Right Power-on behavior"},"last_changed":"2025-10-24T04:13:03.388066+00:00","last_reported":"2025-10-24T04:15:35.059541+00:00","last_updated":"2025-10-24T04:15:35.008210+00:00","context":{"id":"01K8A6VPK0ST3GNHVQASS967P9","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.0x781c9dfffeee1b5f_color_options","state":"","attributes":{"icon":"mdi:palette","friendly_name":"WindowLamp-East-Right Color options"},"last_changed":"2025-10-24T04:14:17.542603+00:00","last_reported":"2025-10-24T04:15:35.079581+00:00","last_updated":"2025-10-24T04:15:35.008501+00:00","context":{"id":"01K8A6VPK03K7WPP4WC4JRZK2B","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"button.0x781c9dfffeee1b5f_identify","state":"unknown","attributes":{"device_class":"identify","friendly_name":"WindowLamp-East-Right Identifiera"},"last_changed":"2025-10-24T04:13:03.388657+00:00","last_reported":"2025-10-24T04:15:35.134876+00:00","last_updated":"2025-10-24T04:15:35.008698+00:00","context":{"id":"01K8A6VPK0T6R7TF4HPQ9HTAYR","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"update.0x781c9dfffeee1b5f","state":"on","attributes":{"auto_update":false,"display_precision":0,"installed_version":"50331656","in_progress":false,"latest_version":"50331681","release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://github.com/Koenkk/zigbee2mqtt/raw/master/images/logo.png","friendly_name":"WindowLamp-East-Right","supported_features":5},"last_changed":"2025-10-24T04:17:16.614422+00:00","last_reported":"2025-10-24T04:17:16.614422+00:00","last_updated":"2025-10-24T04:17:16.614422+00:00","context":{"id":"01K8A6YST6SB9ST3J0AHE5M2BA","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"light.windowlamp_east_left","state":"on","attributes":{"min_color_temp_kelvin":2202,"max_color_temp_kelvin":4000,"min_mireds":250,"max_mireds":454,"effect_list":["blink","breathe","okay","channel_change","finish_effect","stop_effect"],"supported_color_modes":["color_temp"],"effect":null,"color_mode":"color_temp","brightness":64,"color_temp_kelvin":null,"color_temp":null,"hs_color":null,"rgb_color":null,"xy_color":null,"friendly_name":"WindowLamp-East-Left","supported_features":44},"last_changed":"2025-10-24T04:40:28.136911+00:00","last_reported":"2025-10-24T04:40:28.136911+00:00","last_updated":"2025-10-24T04:40:28.136911+00:00","context":{"id":"01K8A898NEF0ASSE28CP4PHVGA","parent_id":null,"user_id":"620012969b7147528d5ccddfca7a0726"}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"select.windowlamp_east_left_power_on_behavior","state":"unknown","attributes":{"options":["off","on","toggle","previous"],"icon":"mdi:power-settings","friendly_name":"WindowLamp-East-Left Power-on behavior"},"last_changed":"2025-10-24T04:19:29.858425+00:00","last_reported":"2025-10-24T04:19:29.858425+00:00","last_updated":"2025-10-24T04:19:29.858425+00:00","context":{"id":"01K8A72VY25HZ4W2AJEXQ7Y4D9","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.windowlamp_east_left_color_options","state":"","attributes":{"icon":"mdi:palette","friendly_name":"WindowLamp-East-Left Color options"},"last_changed":"2025-10-24T04:40:23.509361+00:00","last_reported":"2025-10-24T04:40:23.509361+00:00","last_updated":"2025-10-24T04:40:23.509361+00:00","context":{"id":"01K8A8946NSPYCTH6WM5NAYSDQ","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"button.windowlamp_east_left_identify","state":"unknown","attributes":{"device_class":"identify","friendly_name":"WindowLamp-East-Left Identifiera"},"last_changed":"2025-10-24T04:19:29.857607+00:00","last_reported":"2025-10-24T04:19:29.857607+00:00","last_updated":"2025-10-24T04:19:29.857607+00:00","context":{"id":"01K8A72VY1NEKJ2924VKD2G1MY","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"update.windowlamp_east_left","state":"on","attributes":{"auto_update":false,"display_precision":0,"installed_version":"50331656","in_progress":false,"latest_version":"50331681","release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://github.com/Koenkk/zigbee2mqtt/raw/master/images/logo.png","friendly_name":"WindowLamp-East-Left","supported_features":5},"last_changed":"2025-10-24T04:40:23.508871+00:00","last_reported":"2025-10-24T04:40:23.508871+00:00","last_updated":"2025-10-24T04:40:23.508871+00:00","context":{"id":"01K8A8946MRVTECV8WKNVFSYGG","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"light.lamp_window_south","state":"on","attributes":{"min_color_temp_kelvin":2202,"max_color_temp_kelvin":4000,"min_mireds":250,"max_mireds":454,"effect_list":["blink","breathe","okay","channel_change","finish_effect","stop_effect"],"supported_color_modes":["color_temp"],"effect":null,"color_mode":"color_temp","brightness":null,"color_temp_kelvin":null,"color_temp":null,"hs_color":null,"rgb_color":null,"xy_color":null,"friendly_name":"Lamp-Window-South","supported_features":44},"last_changed":"2025-10-24T04:59:51.091711+00:00","last_reported":"2025-10-24T04:59:51.091711+00:00","last_updated":"2025-10-24T04:59:51.091711+00:00","context":{"id":"01K8A9CRC22V91EE7P3NV589MW","parent_id":null,"user_id":"f1327453d87e476181f60ad4250bf746"}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"select.lamp_window_south_power_on_behavior","state":"unknown","attributes":{"options":["off","on","toggle","previous"],"icon":"mdi:power-settings","friendly_name":"Lamp-Window-South Power-on behavior"},"last_changed":"2025-10-24T04:36:12.507718+00:00","last_reported":"2025-10-24T04:36:12.507718+00:00","last_updated":"2025-10-24T04:36:12.507718+00:00","context":{"id":"01K8A81F2VXJCH7G2YN4B30699","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.lamp_window_south_color_options","state":"","attributes":{"icon":"mdi:palette","friendly_name":"Lamp-Window-South Color options"},"last_changed":"2025-10-24T04:39:11.157221+00:00","last_reported":"2025-10-24T04:39:11.157221+00:00","last_updated":"2025-10-24T04:39:11.157221+00:00","context":{"id":"01K8A86XHNSFB700BYMAHWDG8B","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"button.lamp_window_south_identify","state":"unknown","attributes":{"device_class":"identify","friendly_name":"Lamp-Window-South Identifiera"},"last_changed":"2025-10-24T04:36:12.508604+00:00","last_reported":"2025-10-24T04:36:12.508604+00:00","last_updated":"2025-10-24T04:36:12.508604+00:00","context":{"id":"01K8A81F2WZY4MTG4WQ4RN81VR","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"update.lamp_window_south","state":"on","attributes":{"auto_update":false,"display_precision":0,"installed_version":"50331681","in_progress":false,"latest_version":"50331683","release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://github.com/Koenkk/zigbee2mqtt/raw/master/images/logo.png","friendly_name":"Lamp-Window-South","supported_features":5},"last_changed":"2025-10-24T04:39:11.157798+00:00","last_reported":"2025-10-24T04:39:11.157798+00:00","last_updated":"2025-10-24T04:39:11.157798+00:00","context":{"id":"01K8A86XHNX174T716TM10MWS0","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"device_tracker.annesiphone1","state":"not_home","attributes":{"source_type":"gps","battery_level":10,"latitude":64.74049984980229,"longitude":20.910832270103935,"gps_accuracy":17,"altitude":34.937635975557896,"vertical_accuracy":30,"friendly_name":"AnnesiPhone1"},"last_changed":"2025-10-24T05:00:04.924453+00:00","last_reported":"2025-10-24T05:00:04.924453+00:00","last_updated":"2025-10-24T05:00:04.924453+00:00","context":{"id":"01K8A9D5XWS7EM6S500R9BFMNA","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.annesiphone1_battery_level","state":"10","attributes":{"unit_of_measurement":"%","device_class":"battery","icon":"mdi:battery-10","friendly_name":"AnnesiPhone1 Battery Level"},"last_changed":"2025-10-24T04:57:21.098671+00:00","last_reported":"2025-10-24T04:57:26.081255+00:00","last_updated":"2025-10-24T04:57:21.098671+00:00","context":{"id":"01K8A985YACA8CWS5DZZQGXDW5","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": 10,
+        "native_unit_of_measurement": "%"
+      },
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.annesiphone1_bssid","state":"7c:10:c9:cd:f6:3c","attributes":{"icon":"mdi:wifi-star","friendly_name":"AnnesiPhone1 BSSID"},"last_changed":"2025-10-24T04:57:41.659445+00:00","last_reported":"2025-10-24T04:57:41.659445+00:00","last_updated":"2025-10-24T04:57:41.659445+00:00","context":{"id":"01K8A98T0VT752WS6X1J5V0G4Y","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "7c:10:c9:cd:f6:3c",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.annesiphone1_connection_type","state":"unavailable","attributes":{"icon":"mdi:dots-square","friendly_name":"AnnesiPhone1 Connection Type"},"last_changed":"2025-10-24T04:57:21.485368+00:00","last_reported":"2025-10-24T04:57:26.083097+00:00","last_updated":"2025-10-24T04:57:21.485368+00:00","context":{"id":"01K8A986ADYGCSF8NDWXRPZTCE","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "unavailable",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.annesiphone1_sim_2","state":"unavailable","attributes":{"icon":"mdi:dots-square","friendly_name":"AnnesiPhone1 SIM 2"},"last_changed":"2025-10-24T04:57:21.486725+00:00","last_reported":"2025-10-24T04:57:26.083714+00:00","last_updated":"2025-10-24T04:57:21.486725+00:00","context":{"id":"01K8A986AE7D78Y4B6WG6TP29S","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "unavailable",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.annesiphone1_ssid","state":"hollstrom_private","attributes":{"icon":"mdi:wifi","friendly_name":"AnnesiPhone1 SSID"},"last_changed":"2025-10-24T04:57:41.658529+00:00","last_reported":"2025-10-24T04:57:41.658529+00:00","last_updated":"2025-10-24T04:57:41.658529+00:00","context":{"id":"01K8A98T0TE9TP4BMW5K8G1D3J","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "hollstrom_private",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.annesiphone1_battery_state","state":"Not Charging","attributes":{"Low Power Mode":false,"icon":"mdi:battery-10","friendly_name":"AnnesiPhone1 Battery State"},"last_changed":"2025-10-24T04:57:21.196566+00:00","last_reported":"2025-10-24T04:57:26.081613+00:00","last_updated":"2025-10-24T04:57:21.196566+00:00","context":{"id":"01K8A9861CNSEGX38F9034F0KP","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "Not Charging",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.annesiphone1_storage","state":"unavailable","attributes":{"unit_of_measurement":"% available","icon":"mdi:dots-square","friendly_name":"AnnesiPhone1 Storage"},"last_changed":"2025-10-24T04:57:21.483206+00:00","last_reported":"2025-10-24T04:57:26.081945+00:00","last_updated":"2025-10-24T04:57:21.483206+00:00","context":{"id":"01K8A986AB9QVQR112XDYFQZQG","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "unavailable",
+        "native_unit_of_measurement": "% available"
+      },
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.annesiphone1_sim_1","state":"unavailable","attributes":{"icon":"mdi:dots-square","friendly_name":"AnnesiPhone1 SIM 1"},"last_changed":"2025-10-24T04:57:21.486104+00:00","last_reported":"2025-10-24T04:57:26.083417+00:00","last_updated":"2025-10-24T04:57:21.486104+00:00","context":{"id":"01K8A986AENWD2JSTJZQGC0Y48","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "unavailable",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.annesiphone1_geocoded_location","state":"Balettgatan 28\n931 65 Skellefteå\nSverige","attributes":{"Administrative Area":"Västerbottens län","Areas Of Interest":"N/A","Country":"Sverige","Inland Water":"N/A","ISO Country Code":"SE","Locality":"Skellefteå","Location":[64.74049984980229,20.910832270103935],"Name":"Balettgatan 28","Ocean":"N/A","Postal Code":"931 65","Sub Administrative Area":"Skellefteå","Sub Locality":"Skellefteå Landsdistrikt","Sub Thoroughfare":"28","Thoroughfare":"Balettgatan","Time Zone":"Europe/Stockholm","Zones":[],"icon":"mdi:map","friendly_name":"AnnesiPhone1 Geocoded Location"},"last_changed":"2025-10-24T04:57:41.661353+00:00","last_reported":"2025-10-24T05:00:05.106139+00:00","last_updated":"2025-10-24T05:00:05.106139+00:00","context":{"id":"01K8A9D63JPRAVR05Y319AVZJD","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "Balettgatan 28\n931 65 Skellefteå\nSverige",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.annesiphone1_last_update_trigger","state":"unavailable","attributes":{"icon":"mdi:dots-square","friendly_name":"AnnesiPhone1 Last Update Trigger"},"last_changed":"2025-10-24T04:57:21.487422+00:00","last_reported":"2025-10-24T04:57:26.084165+00:00","last_updated":"2025-10-24T04:57:21.487422+00:00","context":{"id":"01K8A986AFF48RE57PKP5PAX66","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "unavailable",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.annesiphone1_app_version","state":"2025.10.0","attributes":{"icon":"mdi:cellphone","friendly_name":"AnnesiPhone1 App Version"},"last_changed":"2025-10-24T04:57:21.297604+00:00","last_reported":"2025-10-24T04:57:26.084512+00:00","last_updated":"2025-10-24T04:57:21.297604+00:00","context":{"id":"01K8A9864H8QDQC28FABCRT4Q3","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "2025.10.0",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.annesiphone1_location_permission","state":"Authorized when in use","attributes":{"icon":"mdi:map","friendly_name":"AnnesiPhone1 Location permission"},"last_changed":"2025-10-24T04:57:41.662858+00:00","last_reported":"2025-10-24T04:57:41.662858+00:00","last_updated":"2025-10-24T04:57:41.662858+00:00","context":{"id":"01K8A98T0YN7TSRMMXGT2N6W9K","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "Authorized when in use",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.annesiphone1_audio_output","state":"unavailable","attributes":{"icon":"mdi:dots-square","friendly_name":"AnnesiPhone1 Audio Output"},"last_changed":"2025-10-24T04:57:21.513152+00:00","last_reported":"2025-10-24T04:57:26.085233+00:00","last_updated":"2025-10-24T04:57:21.513152+00:00","context":{"id":"01K8A986B9T6CRA15T4AN519RK","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "unavailable",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-24T05:11:50.683356+00:00"
+    },
+    {
+      "state": {"entity_id":"light.0x781c9dfffe58b400","state":"unknown","attributes":{"min_color_temp_kelvin":2202,"max_color_temp_kelvin":4000,"min_mireds":250,"max_mireds":454,"effect_list":["blink","breathe","okay","channel_change","finish_effect","stop_effect"],"supported_color_modes":["color_temp"],"effect":null,"color_mode":null,"brightness":null,"color_temp_kelvin":null,"color_temp":null,"hs_color":null,"rgb_color":null,"xy_color":null,"friendly_name":"0x781c9dfffe58b400","supported_features":44},"last_changed":"2025-10-24T03:45:05.152032+00:00","last_reported":"2025-10-24T03:45:05.152032+00:00","last_updated":"2025-10-24T03:45:05.152032+00:00","context":{"id":"01K8A53VM0SSTFPZWG9VS6DA6J","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T03:46:44.016946+00:00"
+    },
+    {
+      "state": {"entity_id":"select.0x781c9dfffe58b400_power_on_behavior","state":"unknown","attributes":{"options":["off","on","toggle","previous"],"icon":"mdi:power-settings","friendly_name":"0x781c9dfffe58b400 Power-on behavior"},"last_changed":"2025-10-24T03:45:04.464475+00:00","last_reported":"2025-10-24T03:45:04.464475+00:00","last_updated":"2025-10-24T03:45:04.464475+00:00","context":{"id":"01K8A53TYGFS7E159D34XAPWJ5","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T03:46:44.227893+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.0x781c9dfffe58b400_color_options","state":"unknown","attributes":{"icon":"mdi:palette","friendly_name":"0x781c9dfffe58b400 Color options"},"last_changed":"2025-10-24T03:45:04.464755+00:00","last_reported":"2025-10-24T03:45:04.464755+00:00","last_updated":"2025-10-24T03:45:04.464755+00:00","context":{"id":"01K8A53TYGCEBYQDV7HZCCM69K","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": null,
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-24T03:46:44.236899+00:00"
+    },
+    {
+      "state": {"entity_id":"button.0x781c9dfffe58b400_identify","state":"unknown","attributes":{"device_class":"identify","friendly_name":"0x781c9dfffe58b400 Identifiera"},"last_changed":"2025-10-24T03:45:04.464172+00:00","last_reported":"2025-10-24T03:45:04.464172+00:00","last_updated":"2025-10-24T03:45:04.464172+00:00","context":{"id":"01K8A53TYG5ASDX8H1NB8QPEP3","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T03:46:44.248491+00:00"
+    },
+    {
+      "state": {"entity_id":"update.0x781c9dfffe58b400","state":"unknown","attributes":{"auto_update":false,"display_precision":0,"installed_version":null,"in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://github.com/Koenkk/zigbee2mqtt/raw/master/images/logo.png","friendly_name":"0x781c9dfffe58b400","supported_features":5},"last_changed":"2025-10-24T03:45:05.172041+00:00","last_reported":"2025-10-24T03:45:05.172041+00:00","last_updated":"2025-10-24T03:45:05.172041+00:00","context":{"id":"01K8A53VMMTYYQ3G2S6NC89M85","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T03:46:44.264143+00:00"
+    },
+    {
+      "state": {"entity_id":"light.0x08fd52fffe0ee64f","state":"on","attributes":{"min_color_temp_kelvin":2202,"max_color_temp_kelvin":4000,"min_mireds":250,"max_mireds":454,"effect_list":["blink","breathe","okay","channel_change","finish_effect","stop_effect"],"supported_color_modes":["color_temp"],"effect":null,"color_mode":"color_temp","brightness":192,"color_temp_kelvin":null,"color_temp":null,"hs_color":null,"rgb_color":null,"xy_color":null,"friendly_name":"0x08fd52fffe0ee64f","supported_features":44},"last_changed":"2025-10-24T03:59:15.151083+00:00","last_reported":"2025-10-24T04:00:57.458372+00:00","last_updated":"2025-10-24T04:00:57.458372+00:00","context":{"id":"01K8A60XKJVCZV6WRWRQ6BWAH0","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T04:02:13.149769+00:00"
+    },
+    {
+      "state": {"entity_id":"select.0x08fd52fffe0ee64f_power_on_behavior","state":"unknown","attributes":{"options":["off","on","toggle","previous"],"icon":"mdi:power-settings","friendly_name":"0x08fd52fffe0ee64f Power-on behavior"},"last_changed":"2025-10-24T03:58:44.580093+00:00","last_reported":"2025-10-24T03:58:44.580093+00:00","last_updated":"2025-10-24T03:58:44.580093+00:00","context":{"id":"01K8A5WVV48FGJM0KYYGJHPGJZ","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T04:02:13.181517+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.0x08fd52fffe0ee64f_color_options","state":"","attributes":{"icon":"mdi:palette","friendly_name":"0x08fd52fffe0ee64f Color options"},"last_changed":"2025-10-24T03:59:12.931096+00:00","last_reported":"2025-10-24T03:59:12.931096+00:00","last_updated":"2025-10-24T03:59:12.931096+00:00","context":{"id":"01K8A5XQH3F57ZF2CCTTXCJ8AM","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-24T04:02:13.188522+00:00"
+    },
+    {
+      "state": {"entity_id":"button.0x08fd52fffe0ee64f_identify","state":"unknown","attributes":{"device_class":"identify","friendly_name":"0x08fd52fffe0ee64f Identifiera"},"last_changed":"2025-10-24T03:58:44.580293+00:00","last_reported":"2025-10-24T03:58:44.580293+00:00","last_updated":"2025-10-24T03:58:44.580293+00:00","context":{"id":"01K8A5WVV4V71C5MCA7E33CE90","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T04:02:13.195552+00:00"
+    },
+    {
+      "state": {"entity_id":"update.0x08fd52fffe0ee64f","state":"off","attributes":{"auto_update":false,"display_precision":0,"installed_version":"-1","in_progress":false,"latest_version":"-1","release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://github.com/Koenkk/zigbee2mqtt/raw/master/images/logo.png","friendly_name":"0x08fd52fffe0ee64f","supported_features":5},"last_changed":"2025-10-24T03:59:12.931623+00:00","last_reported":"2025-10-24T03:59:12.931623+00:00","last_updated":"2025-10-24T03:59:12.931623+00:00","context":{"id":"01K8A5XQH37Z45C677W1V0VBSB","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T04:02:13.258050+00:00"
+    },
+    {
+      "state": {"entity_id":"light.0x08fd52fffe0ee5be","state":"unknown","attributes":{"min_color_temp_kelvin":2202,"max_color_temp_kelvin":4000,"min_mireds":250,"max_mireds":454,"effect_list":["blink","breathe","okay","channel_change","finish_effect","stop_effect"],"supported_color_modes":["color_temp"],"effect":null,"color_mode":null,"brightness":null,"color_temp_kelvin":null,"color_temp":null,"hs_color":null,"rgb_color":null,"xy_color":null,"friendly_name":"0x08fd52fffe0ee5be","supported_features":44},"last_changed":"2025-10-24T03:58:44.578549+00:00","last_reported":"2025-10-24T03:58:44.578549+00:00","last_updated":"2025-10-24T03:58:44.578549+00:00","context":{"id":"01K8A5WVV2Z26R9TZBMREMSHH1","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T04:03:47.928926+00:00"
+    },
+    {
+      "state": {"entity_id":"select.0x08fd52fffe0ee5be_power_on_behavior","state":"unknown","attributes":{"options":["off","on","toggle","previous"],"icon":"mdi:power-settings","friendly_name":"0x08fd52fffe0ee5be Power-on behavior"},"last_changed":"2025-10-24T03:58:44.579445+00:00","last_reported":"2025-10-24T03:58:44.579445+00:00","last_updated":"2025-10-24T03:58:44.579445+00:00","context":{"id":"01K8A5WVV39AAFCBVVS9D42WNZ","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T04:03:47.990157+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.0x08fd52fffe0ee5be_color_options","state":"","attributes":{"icon":"mdi:palette","friendly_name":"0x08fd52fffe0ee5be Color options"},"last_changed":"2025-10-24T04:02:20.532211+00:00","last_reported":"2025-10-24T04:02:20.532211+00:00","last_updated":"2025-10-24T04:02:20.532211+00:00","context":{"id":"01K8A63EQM597PQ2N9CPT25KM7","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-24T04:03:47.996434+00:00"
+    },
+    {
+      "state": {"entity_id":"button.0x08fd52fffe0ee5be_identify","state":"unknown","attributes":{"device_class":"identify","friendly_name":"0x08fd52fffe0ee5be Identifiera"},"last_changed":"2025-10-24T03:58:44.579647+00:00","last_reported":"2025-10-24T03:58:44.579647+00:00","last_updated":"2025-10-24T03:58:44.579647+00:00","context":{"id":"01K8A5WVV307FZZS149WW0H0CK","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T04:03:48.038335+00:00"
+    },
+    {
+      "state": {"entity_id":"update.0x08fd52fffe0ee5be","state":"on","attributes":{"auto_update":false,"display_precision":0,"installed_version":"50331681","in_progress":false,"latest_version":"50331683","release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://github.com/Koenkk/zigbee2mqtt/raw/master/images/logo.png","friendly_name":"0x08fd52fffe0ee5be","supported_features":5},"last_changed":"2025-10-24T04:02:20.531612+00:00","last_reported":"2025-10-24T04:02:20.531612+00:00","last_updated":"2025-10-24T04:02:20.531612+00:00","context":{"id":"01K8A63EQKJ34G9AHVQ5EHNG8R","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T04:03:48.134095+00:00"
+    },
+    {
+      "state": {"entity_id":"light.0x781c9dfffe583a93","state":"on","attributes":{"min_color_temp_kelvin":2202,"max_color_temp_kelvin":4000,"min_mireds":250,"max_mireds":454,"effect_list":["blink","breathe","okay","channel_change","finish_effect","stop_effect"],"supported_color_modes":["color_temp"],"effect":null,"color_mode":"color_temp","brightness":64,"color_temp_kelvin":null,"color_temp":null,"hs_color":null,"rgb_color":null,"xy_color":null,"friendly_name":"0x781c9dfffe583a93","supported_features":44},"last_changed":"2025-10-24T04:13:35.298608+00:00","last_reported":"2025-10-24T04:13:35.298608+00:00","last_updated":"2025-10-24T04:13:35.298608+00:00","context":{"id":"01K8A6R1P29THP61RFZ6T9HP29","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T04:19:27.142682+00:00"
+    },
+    {
+      "state": {"entity_id":"select.0x781c9dfffe583a93_power_on_behavior","state":"unknown","attributes":{"options":["off","on","toggle","previous"],"icon":"mdi:power-settings","friendly_name":"0x781c9dfffe583a93 Power-on behavior"},"last_changed":"2025-10-24T04:13:13.462327+00:00","last_reported":"2025-10-24T04:13:13.462327+00:00","last_updated":"2025-10-24T04:13:13.462327+00:00","context":{"id":"01K8A6QCBPGDT8Y2A1EJMJ0JC5","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T04:19:27.198525+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.0x781c9dfffe583a93_color_options","state":"","attributes":{"icon":"mdi:palette","friendly_name":"0x781c9dfffe583a93 Color options"},"last_changed":"2025-10-24T04:13:35.299350+00:00","last_reported":"2025-10-24T04:13:35.299350+00:00","last_updated":"2025-10-24T04:13:35.299350+00:00","context":{"id":"01K8A6R1P30V69C86RFS00Q8QE","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "",
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-24T04:19:27.246863+00:00"
+    },
+    {
+      "state": {"entity_id":"button.0x781c9dfffe583a93_identify","state":"unknown","attributes":{"device_class":"identify","friendly_name":"0x781c9dfffe583a93 Identifiera"},"last_changed":"2025-10-24T04:13:13.463371+00:00","last_reported":"2025-10-24T04:13:13.463371+00:00","last_updated":"2025-10-24T04:13:13.463371+00:00","context":{"id":"01K8A6QCBQRKV2N8EGEESX86M2","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T04:19:27.302378+00:00"
+    },
+    {
+      "state": {"entity_id":"update.0x781c9dfffe583a93","state":"on","attributes":{"auto_update":false,"display_precision":0,"installed_version":"50331656","in_progress":false,"latest_version":"50331681","release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://github.com/Koenkk/zigbee2mqtt/raw/master/images/logo.png","friendly_name":"0x781c9dfffe583a93","supported_features":5},"last_changed":"2025-10-24T04:16:57.613351+00:00","last_reported":"2025-10-24T04:16:57.613351+00:00","last_updated":"2025-10-24T04:16:57.613351+00:00","context":{"id":"01K8A6Y78D393SAHPMTV26NWF4","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T04:19:27.385419+00:00"
+    },
+    {
+      "state": {"entity_id":"light.0x08fd52fffe0ee2b5","state":"unknown","attributes":{"min_color_temp_kelvin":2202,"max_color_temp_kelvin":4000,"min_mireds":250,"max_mireds":454,"effect_list":["blink","breathe","okay","channel_change","finish_effect","stop_effect"],"supported_color_modes":["color_temp"],"effect":null,"color_mode":null,"brightness":null,"color_temp_kelvin":null,"color_temp":null,"hs_color":null,"rgb_color":null,"xy_color":null,"friendly_name":"0x08fd52fffe0ee2b5","supported_features":44},"last_changed":"2025-10-24T04:35:32.979899+00:00","last_reported":"2025-10-24T04:35:32.979899+00:00","last_updated":"2025-10-24T04:35:32.979899+00:00","context":{"id":"01K8A808FKP7D10WTKHDGEES59","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T04:36:09.902719+00:00"
+    },
+    {
+      "state": {"entity_id":"select.0x08fd52fffe0ee2b5_power_on_behavior","state":"unknown","attributes":{"options":["off","on","toggle","previous"],"icon":"mdi:power-settings","friendly_name":"0x08fd52fffe0ee2b5 Power-on behavior"},"last_changed":"2025-10-24T04:35:32.980820+00:00","last_reported":"2025-10-24T04:35:32.980820+00:00","last_updated":"2025-10-24T04:35:32.980820+00:00","context":{"id":"01K8A808FMKWGS6QXR2GB3TRGW","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T04:36:09.922453+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.0x08fd52fffe0ee2b5_color_options","state":"unknown","attributes":{"icon":"mdi:palette","friendly_name":"0x08fd52fffe0ee2b5 Color options"},"last_changed":"2025-10-24T04:35:32.980524+00:00","last_reported":"2025-10-24T04:35:32.980524+00:00","last_updated":"2025-10-24T04:35:32.980524+00:00","context":{"id":"01K8A808FM95RRDM7AFP879AV6","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": null,
+        "native_unit_of_measurement": null
+      },
+      "last_seen": "2025-10-24T04:36:09.978439+00:00"
+    },
+    {
+      "state": {"entity_id":"button.0x08fd52fffe0ee2b5_identify","state":"unknown","attributes":{"device_class":"identify","friendly_name":"0x08fd52fffe0ee2b5 Identifiera"},"last_changed":"2025-10-24T04:35:32.978663+00:00","last_reported":"2025-10-24T04:35:32.978663+00:00","last_updated":"2025-10-24T04:35:32.978663+00:00","context":{"id":"01K8A808FJT4CF2EPZFY3SPV0Y","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T04:36:10.008449+00:00"
+    },
+    {
+      "state": {"entity_id":"update.0x08fd52fffe0ee2b5","state":"unknown","attributes":{"auto_update":false,"display_precision":0,"installed_version":null,"in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://github.com/Koenkk/zigbee2mqtt/raw/master/images/logo.png","friendly_name":"0x08fd52fffe0ee2b5","supported_features":5},"last_changed":"2025-10-24T04:35:33.283932+00:00","last_reported":"2025-10-24T04:35:33.283932+00:00","last_updated":"2025-10-24T04:35:33.283932+00:00","context":{"id":"01K8A808S3NRWK1DXY6PQKXZ3P","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2025-10-24T04:36:10.100873+00:00"
     }
   ]
 }

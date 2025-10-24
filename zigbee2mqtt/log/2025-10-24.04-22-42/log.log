@@ -1,0 +1,288 @@
+[2025-10-24 04:22:42] info: 	z2m: Logging to console, file (filename: log.log)
+[2025-10-24 04:22:43] debug: 	z2m: Can't load state from file /config/zigbee2mqtt/state.json (doesn't exist)
+[2025-10-24 04:22:43] info: 	z2m: Starting Zigbee2MQTT version 2.6.2 (commit #unknown)
+[2025-10-24 04:22:43] info: 	z2m: Starting zigbee-herdsman (6.1.5)
+[2025-10-24 04:22:43] debug: 	z2m: Using zigbee-herdsman with settings: '"{\"network\":{\"panID\":57876,\"extendedPanID\":[123,11,114,56,153,202,23,90],\"channelList\":[11],\"networkKey\":\"HIDDEN\"},\"databasePath\":\"/config/zigbee2mqtt/database.db\",\"databaseBackupPath\":\"/config/zigbee2mqtt/database.db.backup\",\"backupPath\":\"/config/zigbee2mqtt/coordinator_backup.json\",\"serialPort\":{\"baudRate\":115200,\"rtscts\":false,\"path\":\"tcp://192.168.50.130:6638\",\"adapter\":\"ember\"},\"adapter\":{\"disableLED\":false}}"'
+[2025-10-24 04:22:44] info: 	zh:ember: Using default stack config.
+[2025-10-24 04:22:44] debug: 	zh:controller: Starting with options '{"network":{"networkKeyDistribute":false,"networkKey":"HIDDEN","panID":57876,"extendedPanID":[123,11,114,56,153,202,23,90],"channelList":[11]},"serialPort":{"baudRate":115200,"rtscts":false,"path":"tcp://192.168.50.130:6638","adapter":"ember"},"adapter":{"disableLED":false},"databasePath":"/config/zigbee2mqtt/database.db","databaseBackupPath":"/config/zigbee2mqtt/database.db.backup","backupPath":"/config/zigbee2mqtt/coordinator_backup.json"}'
+[2025-10-24 04:22:44] info: 	zh:ember: ======== Ember Adapter Starting ========
+[2025-10-24 04:22:44] info: 	zh:ember:ezsp: ======== EZSP starting ========
+[2025-10-24 04:22:44] info: 	zh:ember:uart:ash: ======== ASH Adapter reset ========
+[2025-10-24 04:22:44] debug: 	zh:ember:uart:ash: Opening TCP socket with 192.168.50.130:6638
+[2025-10-24 04:22:44] debug: 	zh:ember:uart:ash: Socket connected
+[2025-10-24 04:22:44] info: 	zh:ember:uart:ash: Socket ready
+[2025-10-24 04:22:44] info: 	zh:ember:uart:ash: ======== ASH starting ========
+[2025-10-24 04:22:44] debug: 	zh:ember:uart:ash: ---> [FRAME type=RST]
+[2025-10-24 04:22:44] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 0/5000
+[2025-10-24 04:22:44] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 100/5000
+[2025-10-24 04:22:44] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 200/5000
+[2025-10-24 04:22:44] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 300/5000
+[2025-10-24 04:22:44] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 400/5000
+[2025-10-24 04:22:44] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 500/5000
+[2025-10-24 04:22:44] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 600/5000
+[2025-10-24 04:22:44] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 700/5000
+[2025-10-24 04:22:44] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 800/5000
+[2025-10-24 04:22:45] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 900/5000
+[2025-10-24 04:22:45] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1000/5000
+[2025-10-24 04:22:45] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1100/5000
+[2025-10-24 04:22:45] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1200/5000
+[2025-10-24 04:22:45] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1300/5000
+[2025-10-24 04:22:45] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1400/5000
+[2025-10-24 04:22:45] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1500/5000
+[2025-10-24 04:22:45] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1600/5000
+[2025-10-24 04:22:45] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1700/5000
+[2025-10-24 04:22:46] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1800/5000
+[2025-10-24 04:22:46] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1900/5000
+[2025-10-24 04:22:46] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2000/5000
+[2025-10-24 04:22:46] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2100/5000
+[2025-10-24 04:22:46] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2200/5000
+[2025-10-24 04:22:46] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2300/5000
+[2025-10-24 04:22:46] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2400/5000
+[2025-10-24 04:22:46] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2500/5000
+[2025-10-24 04:22:46] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2600/5000
+[2025-10-24 04:22:46] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2700/5000
+[2025-10-24 04:22:47] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2800/5000
+[2025-10-24 04:22:47] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2900/5000
+[2025-10-24 04:22:47] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3000/5000
+[2025-10-24 04:22:47] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3100/5000
+[2025-10-24 04:22:47] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3200/5000
+[2025-10-24 04:22:47] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3300/5000
+[2025-10-24 04:22:47] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3400/5000
+[2025-10-24 04:22:47] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3500/5000
+[2025-10-24 04:22:47] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3600/5000
+[2025-10-24 04:22:47] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3700/5000
+[2025-10-24 04:22:48] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3800/5000
+[2025-10-24 04:22:48] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3900/5000
+[2025-10-24 04:22:48] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4000/5000
+[2025-10-24 04:22:48] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4100/5000
+[2025-10-24 04:22:48] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4200/5000
+[2025-10-24 04:22:48] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4300/5000
+[2025-10-24 04:22:48] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4400/5000
+[2025-10-24 04:22:48] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4500/5000
+[2025-10-24 04:22:48] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4600/5000
+[2025-10-24 04:22:48] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4700/5000
+[2025-10-24 04:22:49] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4800/5000
+[2025-10-24 04:22:49] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4900/5000
+[2025-10-24 04:22:49] info: 	zh:ember:uart:ash: ======== ASH Adapter reset ========
+[2025-10-24 04:22:49] info: 	zh:ember:uart:ash: ======== ASH starting ========
+[2025-10-24 04:22:49] debug: 	zh:ember:uart:ash: ---> [FRAME type=RST]
+[2025-10-24 04:22:49] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 0/5000
+[2025-10-24 04:22:49] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 100/5000
+[2025-10-24 04:22:49] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 200/5000
+[2025-10-24 04:22:49] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 300/5000
+[2025-10-24 04:22:49] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 400/5000
+[2025-10-24 04:22:49] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 500/5000
+[2025-10-24 04:22:49] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 600/5000
+[2025-10-24 04:22:50] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 700/5000
+[2025-10-24 04:22:50] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 800/5000
+[2025-10-24 04:22:50] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 900/5000
+[2025-10-24 04:22:50] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1000/5000
+[2025-10-24 04:22:50] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1100/5000
+[2025-10-24 04:22:50] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1200/5000
+[2025-10-24 04:22:50] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1300/5000
+[2025-10-24 04:22:50] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1400/5000
+[2025-10-24 04:22:50] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1500/5000
+[2025-10-24 04:22:50] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1600/5000
+[2025-10-24 04:22:51] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1700/5000
+[2025-10-24 04:22:51] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1800/5000
+[2025-10-24 04:22:51] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1900/5000
+[2025-10-24 04:22:51] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2000/5000
+[2025-10-24 04:22:51] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2100/5000
+[2025-10-24 04:22:51] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2200/5000
+[2025-10-24 04:22:51] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2300/5000
+[2025-10-24 04:22:51] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2400/5000
+[2025-10-24 04:22:51] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2500/5000
+[2025-10-24 04:22:51] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2600/5000
+[2025-10-24 04:22:52] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2700/5000
+[2025-10-24 04:22:52] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2800/5000
+[2025-10-24 04:22:52] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2900/5000
+[2025-10-24 04:22:52] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3000/5000
+[2025-10-24 04:22:52] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3100/5000
+[2025-10-24 04:22:52] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3200/5000
+[2025-10-24 04:22:52] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3300/5000
+[2025-10-24 04:22:52] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3400/5000
+[2025-10-24 04:22:52] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3500/5000
+[2025-10-24 04:22:53] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3600/5000
+[2025-10-24 04:22:53] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3700/5000
+[2025-10-24 04:22:53] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3800/5000
+[2025-10-24 04:22:53] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3900/5000
+[2025-10-24 04:22:53] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4000/5000
+[2025-10-24 04:22:53] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4100/5000
+[2025-10-24 04:22:53] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4200/5000
+[2025-10-24 04:22:53] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4300/5000
+[2025-10-24 04:22:53] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4400/5000
+[2025-10-24 04:22:53] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4500/5000
+[2025-10-24 04:22:54] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4600/5000
+[2025-10-24 04:22:54] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4700/5000
+[2025-10-24 04:22:54] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4800/5000
+[2025-10-24 04:22:54] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4900/5000
+[2025-10-24 04:22:54] info: 	zh:ember:uart:ash: ======== ASH Adapter reset ========
+[2025-10-24 04:22:54] info: 	zh:ember:uart:ash: ======== ASH starting ========
+[2025-10-24 04:22:54] debug: 	zh:ember:uart:ash: ---> [FRAME type=RST]
+[2025-10-24 04:22:54] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 0/5000
+[2025-10-24 04:22:54] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 100/5000
+[2025-10-24 04:22:54] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 200/5000
+[2025-10-24 04:22:54] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 300/5000
+[2025-10-24 04:22:54] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 400/5000
+[2025-10-24 04:22:54] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 500/5000
+[2025-10-24 04:22:55] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 600/5000
+[2025-10-24 04:22:55] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 700/5000
+[2025-10-24 04:22:55] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 800/5000
+[2025-10-24 04:22:55] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 900/5000
+[2025-10-24 04:22:55] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1000/5000
+[2025-10-24 04:22:55] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1100/5000
+[2025-10-24 04:22:55] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1200/5000
+[2025-10-24 04:22:55] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1300/5000
+[2025-10-24 04:22:55] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1400/5000
+[2025-10-24 04:22:56] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1500/5000
+[2025-10-24 04:22:56] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1600/5000
+[2025-10-24 04:22:56] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1700/5000
+[2025-10-24 04:22:56] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1800/5000
+[2025-10-24 04:22:56] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1900/5000
+[2025-10-24 04:22:56] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2000/5000
+[2025-10-24 04:22:56] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2100/5000
+[2025-10-24 04:22:56] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2200/5000
+[2025-10-24 04:22:56] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2300/5000
+[2025-10-24 04:22:56] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2400/5000
+[2025-10-24 04:22:57] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2500/5000
+[2025-10-24 04:22:57] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2600/5000
+[2025-10-24 04:22:57] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2700/5000
+[2025-10-24 04:22:57] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2800/5000
+[2025-10-24 04:22:57] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2900/5000
+[2025-10-24 04:22:57] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3000/5000
+[2025-10-24 04:22:57] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3100/5000
+[2025-10-24 04:22:57] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3200/5000
+[2025-10-24 04:22:57] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3300/5000
+[2025-10-24 04:22:57] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3400/5000
+[2025-10-24 04:22:58] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3500/5000
+[2025-10-24 04:22:58] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3600/5000
+[2025-10-24 04:22:58] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3700/5000
+[2025-10-24 04:22:58] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3800/5000
+[2025-10-24 04:22:58] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3900/5000
+[2025-10-24 04:22:58] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4000/5000
+[2025-10-24 04:22:58] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4100/5000
+[2025-10-24 04:22:58] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4200/5000
+[2025-10-24 04:22:58] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4300/5000
+[2025-10-24 04:22:58] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4400/5000
+[2025-10-24 04:22:59] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4500/5000
+[2025-10-24 04:22:59] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4600/5000
+[2025-10-24 04:22:59] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4700/5000
+[2025-10-24 04:22:59] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4800/5000
+[2025-10-24 04:22:59] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4900/5000
+[2025-10-24 04:22:59] info: 	zh:ember:uart:ash: ======== ASH Adapter reset ========
+[2025-10-24 04:22:59] info: 	zh:ember:uart:ash: ======== ASH starting ========
+[2025-10-24 04:22:59] debug: 	zh:ember:uart:ash: ---> [FRAME type=RST]
+[2025-10-24 04:22:59] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 0/5000
+[2025-10-24 04:22:59] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 100/5000
+[2025-10-24 04:22:59] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 200/5000
+[2025-10-24 04:22:59] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 300/5000
+[2025-10-24 04:23:00] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 400/5000
+[2025-10-24 04:23:00] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 500/5000
+[2025-10-24 04:23:00] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 600/5000
+[2025-10-24 04:23:00] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 700/5000
+[2025-10-24 04:23:00] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 800/5000
+[2025-10-24 04:23:00] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 900/5000
+[2025-10-24 04:23:00] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1000/5000
+[2025-10-24 04:23:00] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1100/5000
+[2025-10-24 04:23:00] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1200/5000
+[2025-10-24 04:23:00] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1300/5000
+[2025-10-24 04:23:01] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1400/5000
+[2025-10-24 04:23:01] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1500/5000
+[2025-10-24 04:23:01] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1600/5000
+[2025-10-24 04:23:01] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1700/5000
+[2025-10-24 04:23:01] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1800/5000
+[2025-10-24 04:23:01] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1900/5000
+[2025-10-24 04:23:01] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2000/5000
+[2025-10-24 04:23:01] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2100/5000
+[2025-10-24 04:23:01] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2200/5000
+[2025-10-24 04:23:01] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2300/5000
+[2025-10-24 04:23:02] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2400/5000
+[2025-10-24 04:23:02] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2500/5000
+[2025-10-24 04:23:02] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2600/5000
+[2025-10-24 04:23:02] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2700/5000
+[2025-10-24 04:23:02] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2800/5000
+[2025-10-24 04:23:02] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2900/5000
+[2025-10-24 04:23:02] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3000/5000
+[2025-10-24 04:23:02] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3100/5000
+[2025-10-24 04:23:02] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3200/5000
+[2025-10-24 04:23:02] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3300/5000
+[2025-10-24 04:23:03] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3400/5000
+[2025-10-24 04:23:03] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3500/5000
+[2025-10-24 04:23:03] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3600/5000
+[2025-10-24 04:23:03] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3700/5000
+[2025-10-24 04:23:03] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3800/5000
+[2025-10-24 04:23:03] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3900/5000
+[2025-10-24 04:23:03] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4000/5000
+[2025-10-24 04:23:03] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4100/5000
+[2025-10-24 04:23:03] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4200/5000
+[2025-10-24 04:23:04] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4300/5000
+[2025-10-24 04:23:04] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4400/5000
+[2025-10-24 04:23:04] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4500/5000
+[2025-10-24 04:23:04] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4600/5000
+[2025-10-24 04:23:04] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4700/5000
+[2025-10-24 04:23:04] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4800/5000
+[2025-10-24 04:23:04] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4900/5000
+[2025-10-24 04:23:04] info: 	zh:ember:uart:ash: ======== ASH Adapter reset ========
+[2025-10-24 04:23:04] info: 	zh:ember:uart:ash: ======== ASH starting ========
+[2025-10-24 04:23:04] debug: 	zh:ember:uart:ash: ---> [FRAME type=RST]
+[2025-10-24 04:23:04] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 0/5000
+[2025-10-24 04:23:04] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 100/5000
+[2025-10-24 04:23:04] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 200/5000
+[2025-10-24 04:23:05] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 300/5000
+[2025-10-24 04:23:05] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 400/5000
+[2025-10-24 04:23:05] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 500/5000
+[2025-10-24 04:23:05] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 600/5000
+[2025-10-24 04:23:05] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 700/5000
+[2025-10-24 04:23:05] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 800/5000
+[2025-10-24 04:23:05] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 900/5000
+[2025-10-24 04:23:05] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1000/5000
+[2025-10-24 04:23:05] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1100/5000
+[2025-10-24 04:23:05] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1200/5000
+[2025-10-24 04:23:06] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1300/5000
+[2025-10-24 04:23:06] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1400/5000
+[2025-10-24 04:23:06] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1500/5000
+[2025-10-24 04:23:06] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1600/5000
+[2025-10-24 04:23:06] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1700/5000
+[2025-10-24 04:23:06] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1800/5000
+[2025-10-24 04:23:06] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 1900/5000
+[2025-10-24 04:23:06] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2000/5000
+[2025-10-24 04:23:06] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2100/5000
+[2025-10-24 04:23:06] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2200/5000
+[2025-10-24 04:23:07] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2300/5000
+[2025-10-24 04:23:07] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2400/5000
+[2025-10-24 04:23:07] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2500/5000
+[2025-10-24 04:23:07] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2600/5000
+[2025-10-24 04:23:07] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2700/5000
+[2025-10-24 04:23:07] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2800/5000
+[2025-10-24 04:23:08] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 2900/5000
+[2025-10-24 04:23:08] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3000/5000
+[2025-10-24 04:23:08] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3100/5000
+[2025-10-24 04:23:08] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3200/5000
+[2025-10-24 04:23:08] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3300/5000
+[2025-10-24 04:23:08] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3400/5000
+[2025-10-24 04:23:08] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3500/5000
+[2025-10-24 04:23:08] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3600/5000
+[2025-10-24 04:23:08] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3700/5000
+[2025-10-24 04:23:09] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3800/5000
+[2025-10-24 04:23:09] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 3900/5000
+[2025-10-24 04:23:09] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4000/5000
+[2025-10-24 04:23:09] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4100/5000
+[2025-10-24 04:23:09] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4200/5000
+[2025-10-24 04:23:09] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4300/5000
+[2025-10-24 04:23:09] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4400/5000
+[2025-10-24 04:23:09] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4500/5000
+[2025-10-24 04:23:09] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4600/5000
+[2025-10-24 04:23:09] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4700/5000
+[2025-10-24 04:23:10] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4800/5000
+[2025-10-24 04:23:10] debug: 	zh:ember:uart:ash: Waiting for RSTACK... 4900/5000
+[2025-10-24 04:23:10] error: 	z2m: Error while starting zigbee-herdsman
+[2025-10-24 04:23:10] error: 	z2m: Failed to start zigbee-herdsman
+[2025-10-24 04:23:10] error: 	z2m: Check https://www.zigbee2mqtt.io/guide/installation/20_zigbee2mqtt-fails-to-start_crashes-runtime.html for possible solutions
+[2025-10-24 04:23:10] error: 	z2m: Exiting...
+[2025-10-24 04:23:10] error: 	z2m: Error: Failed to start EZSP layer with status=HOST_FATAL_ERROR.
+    at EmberAdapter.initEzsp (/app/node_modules/.pnpm/zigbee-herdsman@6.1.5/node_modules/zigbee-herdsman/src/adapter/ember/adapter/emberAdapter.ts:665:19)
+    at EmberAdapter.start (/app/node_modules/.pnpm/zigbee-herdsman@6.1.5/node_modules/zigbee-herdsman/src/adapter/ember/adapter/emberAdapter.ts:1547:24)
+    at Controller.start (/app/node_modules/.pnpm/zigbee-herdsman@6.1.5/node_modules/zigbee-herdsman/src/controller/controller.ts:133:29)
+    at Zigbee.start (/app/lib/zigbee.ts:67:27)
+    at Controller.start (/app/lib/controller.ts:101:13)
+    at start (/app/index.js:149:5)

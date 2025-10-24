@@ -1,0 +1,59 @@
+version: 4
+mqtt:
+  base_topic: zigbee2mqtt
+  server: mqtt://core-mosquitto
+  user: zig
+  password: hejhej
+serial:
+  baudrate: 115200
+  rtscts: false
+  port: tcp://192.168.50.130:6638
+  adapter: zstack
+advanced:
+  log_level: info
+  channel: 11
+  network_key:
+    - 161
+    - 107
+    - 5
+    - 190
+    - 91
+    - 35
+    - 214
+    - 183
+    - 183
+    - 43
+    - 230
+    - 221
+    - 186
+    - 71
+    - 76
+    - 151
+  pan_id: 57876
+  ext_pan_id:
+    - 123
+    - 11
+    - 114
+    - 56
+    - 153
+    - 202
+    - 23
+    - 90
+frontend:
+  enabled: true
+  port: 8099
+homeassistant:
+  enabled: true
+devices:
+  '0x781c9dfffe58b400':
+    friendly_name: Lamp-WhiteBoard
+  '0x08fd52fffe0ee64f':
+    friendly_name: WindowLamp-West-Left
+  '0x08fd52fffe0ee5be':
+    friendly_name: WindowLamp-West-Right
+  '0x781c9dfffe583a93':
+    friendly_name: WindowLamp-East-Left
+  '0x781c9dfffeee1b5f':
+    friendly_name: WindowLamp-East-Right
+  '0x08fd52fffe0ee2b5':
+    friendly_name: Lamp-Window-South

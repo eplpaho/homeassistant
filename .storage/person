@@ -22,8 +22,17 @@
       {
         "id": "annhol",
         "name": "annhol",
-        "device_trackers": [],
+        "device_trackers": [
+          "device_tracker.annesiphone1"
+        ],
         "user_id": "f1327453d87e476181f60ad4250bf746",
+        "picture": null
+      },
+      {
+        "id": "mqott",
+        "name": "mqott",
+        "device_trackers": [],
+        "user_id": "e70220dce3cf439d85c6cbc16458f602",
         "picture": null
       }
     ]

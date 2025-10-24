@@ -1,3 +1,249 @@
-2025-10-17 08:46:32.843 WARNING (MainThread) [homeassistant.setup] Setup of stream is taking over 10 seconds.
-2025-10-17 10:32:15.146 ERROR (MainThread) [homeassistant.components.hassio.handler] Timeout on /ingress/validate_session request
-2025-10-17 10:32:19.403 ERROR (MainThread) [homeassistant.components.hassio] Failed to to call /ingress/validate_session - 
+2025-10-20 14:59:05.012 ERROR (MainThread) [aiohttp.server] Error handling request from 192.168.50.9
+Traceback (most recent call last):
+  File "/usr/src/homeassistant/homeassistant/components/zha/radio_manager.py", line 206, in create_zigpy_app
+    await app.connect()
+  File "/usr/local/lib/python3.13/site-packages/zigpy_znp/zigbee/application.py", line 73, in connect
+    await znp.connect()
+  File "/usr/local/lib/python3.13/site-packages/zigpy_znp/api.py", line 737, in connect
+    self._uart = await uart.connect(self._config[conf.CONF_DEVICE], self)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/zigpy_znp/uart.py", line 148, in connect
+    _, protocol = await zigpy.serial.create_serial_connection(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/usr/local/lib/python3.13/site-packages/zigpy/serial.py", line 117, in create_serial_connection
+    transport, protocol = await loop.create_connection(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/usr/local/lib/python3.13/asyncio/base_events.py", line 1171, in create_connection
+    raise exceptions[0]
+  File "/usr/local/lib/python3.13/asyncio/base_events.py", line 1146, in create_connection
+    sock = await self._connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+        exceptions, addrinfo, laddr_infos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/asyncio/base_events.py", line 1045, in _connect_sock
+    await self.sock_connect(sock, address)
+  File "/usr/local/lib/python3.13/asyncio/selector_events.py", line 641, in sock_connect
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.13/asyncio/selector_events.py", line 681, in _sock_connect_cb
+    raise OSError(err, f'Connect call failed {address}')
+ConnectionRefusedError: [Errno 111] Connect call failed ('192.168.50.130', 6638)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/site-packages/aiohttp/web_protocol.py", line 510, in _handle_request
+    resp = await request_handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/aiohttp/web_app.py", line 569, in _handle
+    return await handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/aiohttp/web_middlewares.py", line 117, in impl
+    return await handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/security_filter.py", line 92, in security_filter_middleware
+    return await handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/forwarded.py", line 83, in forwarded_middleware
+    return await handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/request_context.py", line 26, in request_context_middleware
+    return await handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/ban.py", line 86, in ban_middleware
+    return await handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/auth.py", line 242, in auth_middleware
+    return await handler(request)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/headers.py", line 41, in headers_middleware
+    response = await handler(request)
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/helpers/http.py", line 73, in handle
+    result = await handler(request, **request.match_info)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/decorators.py", line 83, in with_admin
+    return await func(self, request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/config/config_entries.py", line 225, in post
+    return await super().post(request, flow_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/http/data_validator.py", line 74, in wrapper
+    return await method(view, request, data, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/helpers/data_entry_flow.py", line 121, in post
+    result = await self._flow_mgr.async_configure(flow_id, data)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/data_entry_flow.py", line 346, in async_configure
+    result = await self._async_configure(flow_id, user_input)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/data_entry_flow.py", line 389, in _async_configure
+    result = await self._async_handle_step(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        flow, user_input["next_step_id"], None
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/src/homeassistant/homeassistant/data_entry_flow.py", line 497, in _async_handle_step
+    result: _FlowResultT = await getattr(flow, method)(user_input)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/zha/config_flow.py", line 414, in async_step_setup_strategy_recommended
+    return await self.async_step_form_new_network()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/zha/config_flow.py", line 546, in async_step_form_new_network
+    await self._radio_mgr.async_form_network()
+  File "/usr/src/homeassistant/homeassistant/components/zha/radio_manager.py", line 333, in async_form_network
+    async with self.create_zigpy_app() as app:
+               ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/zha/radio_manager.py", line 208, in create_zigpy_app
+    raise HomeAssistantError(
+        f"Failed to connect to Zigbee adapter: {error}"
+    ) from error
+homeassistant.exceptions.HomeAssistantError: Failed to connect to Zigbee adapter: [Errno 111] Connect call failed ('192.168.50.130', 6638)
+2025-10-23 08:43:23.020 WARNING (MainThread) [homeassistant.components.mqtt.client] Error returned from MQTT server: The connection was lost.
+2025-10-23 14:21:59.188 WARNING (MainThread) [homeassistant.helpers.translation] Failed to load integration for translation: Integration 'MQTT' not found.
+2025-10-23 15:05:41.482 WARNING (MainThread) [homeassistant.components.mqtt.client] Error returned from MQTT server: The connection was lost.
+2025-10-23 15:10:50.237 WARNING (MainThread) [homeassistant.components.mqtt.client] Error returned from MQTT server: The connection was lost.
+2025-10-23 15:10:55.303 ERROR (MainThread) [homeassistant.components.hassio] Failed to to call /addons/core_mosquitto/stats - Container addon_core_mosquitto is not running
+2025-10-23 15:15:28.431 WARNING (MainThread) [homeassistant.components.mqtt.client] Error returned from MQTT server: The connection was lost.
+2025-10-23 17:46:07.209 WARNING (MainThread) [homeassistant.components.mqtt.client] Error returned from MQTT server: The connection was lost.
+2025-10-23 17:52:38.817 WARNING (MainThread) [homeassistant.components.mqtt.client] Error returned from MQTT server: The connection was lost.
+2025-10-23 17:54:19.530 WARNING (MainThread) [homeassistant.components.mqtt.client] Error returned from MQTT server: The connection was lost.
+2025-10-23 17:56:15.199 WARNING (MainThread) [homeassistant.components.mqtt.client] Error returned from MQTT server: The connection was lost.
+2025-10-23 17:56:20.185 ERROR (MainThread) [homeassistant.components.hassio] Failed to to call /addons/core_mosquitto/stats - 404 Client Error for http+docker://localhost/v1.51/containers/addon_core_mosquitto/json: Not Found ("No such container: addon_core_mosquitto")
+2025-10-23 17:58:12.697 WARNING (MainThread) [homeassistant.components.mqtt.client] Error returned from MQTT server: The connection was lost.
+2025-10-23 17:58:17.329 ERROR (MainThread) [homeassistant.components.hassio] Failed to to call /addons/core_mosquitto/stats - Container addon_core_mosquitto is not running
+2025-10-23 17:58:56.716 WARNING (MainThread) [homeassistant.components.mqtt.client] Error returned from MQTT server: The connection was lost.
+2025-10-23 18:01:44.680 WARNING (MainThread) [homeassistant.components.mqtt.client] Error returned from MQTT server: The connection was lost.
+2025-10-23 18:05:31.263 WARNING (MainThread) [homeassistant.components.mqtt.client] Error returned from MQTT server: The connection was lost.
+2025-10-23 18:08:48.755 ERROR (MainThread) [homeassistant.components.hassio] Failed to to call /addons/core_mosquitto/stats - Container addon_core_mosquitto is not running
+2025-10-23 18:09:46.143 ERROR (MainThread) [homeassistant.components.hassio] Failed to to call /addons/core_mosquitto/stats - Container addon_core_mosquitto is not running
+2025-10-23 18:38:40.682 WARNING (MainThread) [homeassistant.components.mqtt.client] Error returned from MQTT server: The connection was lost.
+2025-10-23 18:51:20.010 WARNING (MainThread) [homeassistant.components.mqtt.client] Error returned from MQTT server: The connection was lost.
+2025-10-23 18:53:50.813 WARNING (MainThread) [homeassistant.components.mqtt.client] Error returned from MQTT server: The connection was lost.
+2025-10-23 19:00:53.110 ERROR (MainThread) [homeassistant.components.hassio] Failed to to call /addons/45df7312_zigbee2mqtt/stats - Container addon_45df7312_zigbee2mqtt is not running
+2025-10-24 04:00:47.522 ERROR (MainThread) [homeassistant.components.hassio.handler] Client error on /ingress/validate_session request 401, message='Attempt to decode JSON with unexpected mimetype: text/plain; charset=utf-8', url='http://172.30.32.2/ingress/validate_session'
+2025-10-24 04:00:47.524 ERROR (MainThread) [homeassistant.components.hassio] Failed to to call /ingress/validate_session - 
+2025-10-24 05:46:29.186 ERROR (MainThread) [homeassistant.helpers.template] Template variable error: 'value_json' is undefined when rendering '{{ value_json.power_on_behavior }}'
+2025-10-24 05:46:29.612 ERROR (MainThread) [homeassistant.helpers.template] Error parsing value: 'value_json' is undefined (value: , template: {{ value_json.power_on_behavior }})
+2025-10-24 05:46:29.617 ERROR (MainThread) [homeassistant.helpers.template] Template variable error: 'value_json' is undefined when rendering '{{ value_json.color_options | default('',True) | string | truncate(254, True, '', 0) }}'
+2025-10-24 05:46:29.621 WARNING (MainThread) [homeassistant.components.mqtt.update] Unable to process payload '' for topic zigbee2mqtt/0x781c9dfffe58b400, with value template 'Template<template=({"latest_version":"{{ value_json['update']['latest_version'] }}","installed_version":"{{ value_json['update']['installed_version'] }}","update_percentage":{{ value_json['update'].get('progress', 'null') }},"in_progress":{{ (value_json['update']['state'] == 'updating')|lower }}}) renders=1>'
+2025-10-24 05:46:44.013 ERROR (MainThread) [homeassistant.components.mqtt.client] Exception in _state_received when handling msg on 'zigbee2mqtt/0x781c9dfffe58b400': ''
+Traceback (most recent call last):
+  File "/usr/src/homeassistant/homeassistant/components/mqtt/entity.py", line 1662, in _message_callback
+    msg_callback(msg)
+    ~~~~~~~~~~~~^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/mqtt/light/schema_json.py", line 289, in _state_received
+    values = json_loads_object(msg.payload)
+  File "/usr/src/homeassistant/homeassistant/util/json.py", line 56, in json_loads_object
+    value: JsonValueType = json_loads(obj)
+                           ~~~~~~~~~~^^^^^
+  File "/usr/src/homeassistant/homeassistant/util/json.py", line 42, in json_loads
+    return orjson.loads(obj)  # type:ignore[no-any-return]
+           ~~~~~~~~~~~~^^^^^
+orjson.JSONDecodeError: Input is a zero-length, empty document: line 1 column 1 (char 0)
+
+2025-10-24 06:02:13.085 ERROR (MainThread) [homeassistant.components.mqtt.client] Exception in _state_received when handling msg on 'zigbee2mqtt/0x08fd52fffe0ee64f': ''
+Traceback (most recent call last):
+  File "/usr/src/homeassistant/homeassistant/components/mqtt/entity.py", line 1662, in _message_callback
+    msg_callback(msg)
+    ~~~~~~~~~~~~^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/mqtt/light/schema_json.py", line 289, in _state_received
+    values = json_loads_object(msg.payload)
+  File "/usr/src/homeassistant/homeassistant/util/json.py", line 56, in json_loads_object
+    value: JsonValueType = json_loads(obj)
+                           ~~~~~~~~~~^^^^^
+  File "/usr/src/homeassistant/homeassistant/util/json.py", line 42, in json_loads
+    return orjson.loads(obj)  # type:ignore[no-any-return]
+           ~~~~~~~~~~~~^^^^^
+orjson.JSONDecodeError: Input is a zero-length, empty document: line 1 column 1 (char 0)
+
+2025-10-24 06:02:13.086 ERROR (MainThread) [homeassistant.helpers.template] Template variable error: 'value_json' is undefined when rendering '{{ value_json.power_on_behavior }}'
+2025-10-24 06:02:13.088 ERROR (MainThread) [homeassistant.helpers.template] Error parsing value: 'value_json' is undefined (value: , template: {{ value_json.power_on_behavior }})
+2025-10-24 06:02:13.102 WARNING (MainThread) [homeassistant.components.mqtt.update] Unable to process payload '' for topic zigbee2mqtt/0x08fd52fffe0ee64f, with value template 'Template<template=({"latest_version":"{{ value_json['update']['latest_version'] }}","installed_version":"{{ value_json['update']['installed_version'] }}","update_percentage":{{ value_json['update'].get('progress', 'null') }},"in_progress":{{ (value_json['update']['state'] == 'updating')|lower }}}) renders=9>'
+2025-10-24 06:02:13.108 ERROR (MainThread) [homeassistant.helpers.template] Template variable error: 'value_json' is undefined when rendering '{{ value_json.color_options | default('',True) | string | truncate(254, True, '', 0) }}'
+2025-10-24 06:03:47.818 ERROR (MainThread) [homeassistant.helpers.template] Template variable error: 'value_json' is undefined when rendering '{{ value_json.power_on_behavior }}'
+2025-10-24 06:03:47.819 ERROR (MainThread) [homeassistant.helpers.template] Error parsing value: 'value_json' is undefined (value: , template: {{ value_json.power_on_behavior }})
+2025-10-24 06:03:47.822 ERROR (MainThread) [homeassistant.helpers.template] Template variable error: 'value_json' is undefined when rendering '{{ value_json.color_options | default('',True) | string | truncate(254, True, '', 0) }}'
+2025-10-24 06:03:47.827 WARNING (MainThread) [homeassistant.components.mqtt.update] Unable to process payload '' for topic zigbee2mqtt/0x08fd52fffe0ee5be, with value template 'Template<template=({"latest_version":"{{ value_json['update']['latest_version'] }}","installed_version":"{{ value_json['update']['installed_version'] }}","update_percentage":{{ value_json['update'].get('progress', 'null') }},"in_progress":{{ (value_json['update']['state'] == 'updating')|lower }}}) renders=2>'
+2025-10-24 06:03:47.925 ERROR (MainThread) [homeassistant.components.mqtt.client] Exception in _state_received when handling msg on 'zigbee2mqtt/0x08fd52fffe0ee5be': ''
+Traceback (most recent call last):
+  File "/usr/src/homeassistant/homeassistant/components/mqtt/entity.py", line 1662, in _message_callback
+    msg_callback(msg)
+    ~~~~~~~~~~~~^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/mqtt/light/schema_json.py", line 289, in _state_received
+    values = json_loads_object(msg.payload)
+  File "/usr/src/homeassistant/homeassistant/util/json.py", line 56, in json_loads_object
+    value: JsonValueType = json_loads(obj)
+                           ~~~~~~~~~~^^^^^
+  File "/usr/src/homeassistant/homeassistant/util/json.py", line 42, in json_loads
+    return orjson.loads(obj)  # type:ignore[no-any-return]
+           ~~~~~~~~~~~~^^^^^
+orjson.JSONDecodeError: Input is a zero-length, empty document: line 1 column 1 (char 0)
+
+2025-10-24 06:15:34.835 ERROR (MainThread) [homeassistant.helpers.template] Template variable error: 'value_json' is undefined when rendering '{{ value_json.color_options | default('',True) | string | truncate(254, True, '', 0) }}'
+2025-10-24 06:15:34.921 ERROR (MainThread) [homeassistant.components.mqtt.client] Exception in _state_received when handling msg on 'zigbee2mqtt/0x781c9dfffeee1b5f': ''
+Traceback (most recent call last):
+  File "/usr/src/homeassistant/homeassistant/components/mqtt/entity.py", line 1662, in _message_callback
+    msg_callback(msg)
+    ~~~~~~~~~~~~^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/mqtt/light/schema_json.py", line 289, in _state_received
+    values = json_loads_object(msg.payload)
+  File "/usr/src/homeassistant/homeassistant/util/json.py", line 56, in json_loads_object
+    value: JsonValueType = json_loads(obj)
+                           ~~~~~~~~~~^^^^^
+  File "/usr/src/homeassistant/homeassistant/util/json.py", line 42, in json_loads
+    return orjson.loads(obj)  # type:ignore[no-any-return]
+           ~~~~~~~~~~~~^^^^^
+orjson.JSONDecodeError: Input is a zero-length, empty document: line 1 column 1 (char 0)
+
+2025-10-24 06:15:34.922 WARNING (MainThread) [homeassistant.components.mqtt.update] Unable to process payload '' for topic zigbee2mqtt/0x781c9dfffeee1b5f, with value template 'Template<template=({"latest_version":"{{ value_json['update']['latest_version'] }}","installed_version":"{{ value_json['update']['installed_version'] }}","update_percentage":{{ value_json['update'].get('progress', 'null') }},"in_progress":{{ (value_json['update']['state'] == 'updating')|lower }}}) renders=4>'
+2025-10-24 06:15:34.923 ERROR (MainThread) [homeassistant.helpers.template] Template variable error: 'value_json' is undefined when rendering '{{ value_json.power_on_behavior }}'
+2025-10-24 06:15:34.944 ERROR (MainThread) [homeassistant.helpers.template] Error parsing value: 'value_json' is undefined (value: , template: {{ value_json.power_on_behavior }})
+2025-10-24 06:19:27.061 ERROR (MainThread) [homeassistant.helpers.template] Template variable error: 'value_json' is undefined when rendering '{{ value_json.color_options | default('',True) | string | truncate(254, True, '', 0) }}'
+2025-10-24 06:19:27.130 ERROR (MainThread) [homeassistant.components.mqtt.client] Exception in _state_received when handling msg on 'zigbee2mqtt/0x781c9dfffe583a93': ''
+Traceback (most recent call last):
+  File "/usr/src/homeassistant/homeassistant/components/mqtt/entity.py", line 1662, in _message_callback
+    msg_callback(msg)
+    ~~~~~~~~~~~~^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/mqtt/light/schema_json.py", line 289, in _state_received
+    values = json_loads_object(msg.payload)
+  File "/usr/src/homeassistant/homeassistant/util/json.py", line 56, in json_loads_object
+    value: JsonValueType = json_loads(obj)
+                           ~~~~~~~~~~^^^^^
+  File "/usr/src/homeassistant/homeassistant/util/json.py", line 42, in json_loads
+    return orjson.loads(obj)  # type:ignore[no-any-return]
+           ~~~~~~~~~~~~^^^^^
+orjson.JSONDecodeError: Input is a zero-length, empty document: line 1 column 1 (char 0)
+
+2025-10-24 06:19:27.130 ERROR (MainThread) [homeassistant.helpers.template] Template variable error: 'value_json' is undefined when rendering '{{ value_json.power_on_behavior }}'
+2025-10-24 06:19:27.131 ERROR (MainThread) [homeassistant.helpers.template] Error parsing value: 'value_json' is undefined (value: , template: {{ value_json.power_on_behavior }})
+2025-10-24 06:19:27.132 WARNING (MainThread) [homeassistant.components.mqtt.update] Unable to process payload '' for topic zigbee2mqtt/0x781c9dfffe583a93, with value template 'Template<template=({"latest_version":"{{ value_json['update']['latest_version'] }}","installed_version":"{{ value_json['update']['installed_version'] }}","update_percentage":{{ value_json['update'].get('progress', 'null') }},"in_progress":{{ (value_json['update']['state'] == 'updating')|lower }}}) renders=3>'
+2025-10-24 06:36:09.800 ERROR (MainThread) [homeassistant.helpers.template] Template variable error: 'value_json' is undefined when rendering '{{ value_json.power_on_behavior }}'
+2025-10-24 06:36:09.803 ERROR (MainThread) [homeassistant.helpers.template] Error parsing value: 'value_json' is undefined (value: , template: {{ value_json.power_on_behavior }})
+2025-10-24 06:36:09.804 ERROR (MainThread) [homeassistant.helpers.template] Template variable error: 'value_json' is undefined when rendering '{{ value_json.color_options | default('',True) | string | truncate(254, True, '', 0) }}'
+2025-10-24 06:36:09.895 ERROR (MainThread) [homeassistant.components.mqtt.client] Exception in _state_received when handling msg on 'zigbee2mqtt/0x08fd52fffe0ee2b5': ''
+Traceback (most recent call last):
+  File "/usr/src/homeassistant/homeassistant/components/mqtt/entity.py", line 1662, in _message_callback
+    msg_callback(msg)
+    ~~~~~~~~~~~~^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/mqtt/light/schema_json.py", line 289, in _state_received
+    values = json_loads_object(msg.payload)
+  File "/usr/src/homeassistant/homeassistant/util/json.py", line 56, in json_loads_object
+    value: JsonValueType = json_loads(obj)
+                           ~~~~~~~~~~^^^^^
+  File "/usr/src/homeassistant/homeassistant/util/json.py", line 42, in json_loads
+    return orjson.loads(obj)  # type:ignore[no-any-return]
+           ~~~~~~~~~~~~^^^^^
+orjson.JSONDecodeError: Input is a zero-length, empty document: line 1 column 1 (char 0)
+
+2025-10-24 06:36:09.896 WARNING (MainThread) [homeassistant.components.mqtt.update] Unable to process payload '' for topic zigbee2mqtt/0x08fd52fffe0ee2b5, with value template 'Template<template=({"latest_version":"{{ value_json['update']['latest_version'] }}","installed_version":"{{ value_json['update']['installed_version'] }}","update_percentage":{{ value_json['update'].get('progress', 'null') }},"in_progress":{{ (value_json['update']['state'] == 'updating')|lower }}}) renders=1>'

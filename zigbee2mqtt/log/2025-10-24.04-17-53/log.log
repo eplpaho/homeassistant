@@ -1,0 +1,16 @@
+[2025-10-24 04:17:53] info: 	z2m: Logging to console, file (filename: log.log)
+[2025-10-24 04:17:54] debug: 	z2m: Can't load state from file /config/zigbee2mqtt/state.json (doesn't exist)
+[2025-10-24 04:17:54] info: 	z2m: Starting Zigbee2MQTT version 2.6.2 (commit #unknown)
+[2025-10-24 04:17:54] info: 	z2m: Starting zigbee-herdsman (6.1.5)
+[2025-10-24 04:17:54] debug: 	z2m: Using zigbee-herdsman with settings: '"{\"network\":{\"panID\":57876,\"extendedPanID\":[123,11,114,56,153,202,23,90],\"channelList\":[11],\"networkKey\":\"HIDDEN\"},\"databasePath\":\"/config/zigbee2mqtt/database.db\",\"databaseBackupPath\":\"/config/zigbee2mqtt/database.db.backup\",\"backupPath\":\"/config/zigbee2mqtt/coordinator_backup.json\",\"serialPort\":{\"baudRate\":115200,\"rtscts\":false,\"path\":\"tcp://192.168.50.130:6638\",\"adapter\":\"ezsp\"},\"adapter\":{\"disableLED\":false}}"'
+[2025-10-24 04:17:54] debug: 	zh:ezsp: Adapter concurrent: 8
+[2025-10-24 04:17:54] debug: 	zh:controller: Starting with options '{"network":{"networkKeyDistribute":false,"networkKey":"HIDDEN","panID":57876,"extendedPanID":[123,11,114,56,153,202,23,90],"channelList":[11]},"serialPort":{"baudRate":115200,"rtscts":false,"path":"tcp://192.168.50.130:6638","adapter":"ezsp"},"adapter":{"disableLED":false},"databasePath":"/config/zigbee2mqtt/database.db","databaseBackupPath":"/config/zigbee2mqtt/database.db.backup","backupPath":"/config/zigbee2mqtt/coordinator_backup.json"}'
+[2025-10-24 04:17:54] warning: 	zh:ezsp: 'ezsp' driver is deprecated and will only remain to provide support for older firmware (pre 7.4.x). Migration to 'ember' is recommended. If using Zigbee2MQTT see https://github.com/Koenkk/zigbee2mqtt/discussions/21462
+[2025-10-24 04:17:54] debug: 	zh:ezsp:uart: Opening TCP socket with 192.168.50.130:6638
+[2025-10-24 04:17:54] debug: 	zh:ezsp:uart: Socket connected
+[2025-10-24 04:17:54] debug: 	zh:ezsp:uart: Socket ready
+[2025-10-24 04:17:54] debug: 	zh:ezsp:uart: Uart reseting
+[2025-10-24 04:17:54] debug: 	zh:ezsp:uart: --> Write reset
+[2025-10-24 04:17:54] debug: 	zh:ezsp:uart: --> [1ac038bc7e]
+[2025-10-24 04:17:54] debug: 	zh:ezsp:uart: -?- waiting reset
+[2025-10-24 04:18:04] error: 	zh:ezsp:uart: --> Error: Error: {"sequence":-1} after 10000ms

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "minor_version": 2,
+  "key": "core.label_registry",
+  "data": {
+    "labels": [
+      {
+        "color": "primary",
+        "description": null,
+        "icon": "mdi:ceiling-light-multiple",
+        "label_id": "lamp",
+        "name": "Lamp",
+        "created_at": "2025-10-24T04:43:16.159842+00:00",
+        "modified_at": "2025-10-24T04:43:16.159854+00:00"
+      }
+    ]
+  }
+}

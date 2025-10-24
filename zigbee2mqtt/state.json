@@ -1,0 +1,67 @@
+{
+    "0x781c9dfffe58b400": {
+        "update": {
+            "state": "idle",
+            "installed_version": 50331681,
+            "latest_version": 50331681
+        },
+        "brightness": 254,
+        "state": "ON",
+        "linkquality": 61,
+        "color_temp": 370,
+        "color_mode": "color_temp"
+    },
+    "0x08fd52fffe0ee64f": {
+        "brightness": 191.25,
+        "state": "ON",
+        "update": {
+            "state": "available",
+            "installed_version": 50331681,
+            "latest_version": 50331683
+        },
+        "linkquality": 87,
+        "color_mode": "color_temp",
+        "color_temp": 370,
+        "power_on_behavior": "previous",
+        "color_options": {}
+    },
+    "0x08fd52fffe0ee5be": {
+        "update": {
+            "state": "available",
+            "installed_version": 50331681,
+            "latest_version": 50331683
+        },
+        "brightness": 191.25,
+        "state": "ON",
+        "linkquality": 134
+    },
+    "0x781c9dfffe583a93": {
+        "brightness": 63.75,
+        "state": "ON",
+        "update": {
+            "state": "available",
+            "installed_version": 50331656,
+            "latest_version": 50331681
+        },
+        "linkquality": 76
+    },
+    "0x781c9dfffeee1b5f": {
+        "brightness": 191.25,
+        "state": "ON",
+        "update": {
+            "state": "available",
+            "installed_version": 50331656,
+            "latest_version": 50331681
+        },
+        "linkquality": 112
+    },
+    "0x08fd52fffe0ee2b5": {
+        "update": {
+            "state": "available",
+            "installed_version": 50331681,
+            "latest_version": 50331683
+        },
+        "state": "ON",
+        "linkquality": 94
+    }
+}
